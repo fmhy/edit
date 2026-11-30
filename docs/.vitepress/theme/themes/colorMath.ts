@@ -108,10 +108,8 @@ export function parseColor(input?: string | null): Rgb | null {
   // puts the alpha after a slash. Split the slash off first so the alpha is
   // never mistaken for a fourth component (or dropped, as it was before).
   const slashIndex = fn[2].indexOf('/')
-  const componentText =
-    slashIndex === -1 ? fn[2] : fn[2].slice(0, slashIndex)
-  const slashAlpha =
-    slashIndex === -1 ? undefined : fn[2].slice(slashIndex + 1)
+  const componentText = slashIndex === -1 ? fn[2] : fn[2].slice(0, slashIndex)
+  const slashAlpha = slashIndex === -1 ? undefined : fn[2].slice(slashIndex + 1)
   const parts = componentText.split(/[,\s]+/).filter(Boolean)
 
   if (kind === 'rgb' || kind === 'rgba') {

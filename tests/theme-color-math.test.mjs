@@ -29,7 +29,12 @@ describe('parseColor', () => {
   it('reads the formats the site actually ships with', () => {
     assert.deepEqual(parseColor('#ffffff'), { r: 255, g: 255, b: 255, a: 1 })
     assert.deepEqual(parseColor('#fff'), { r: 255, g: 255, b: 255, a: 1 })
-    assert.deepEqual(parseColor('rgb(26, 26, 26)'), { r: 26, g: 26, b: 26, a: 1 })
+    assert.deepEqual(parseColor('rgb(26, 26, 26)'), {
+      r: 26,
+      g: 26,
+      b: 26,
+      a: 1
+    })
     assert.deepEqual(parseColor('rgba(23, 23, 23, 0.8)'), {
       r: 23,
       g: 23,
@@ -143,7 +148,11 @@ describe('meetContrast', () => {
   it('reports failure honestly when the threshold cannot be reached', () => {
     // 20:1 is only achievable with near-black on near-white, so asking for it
     // against a mid surface must fail loudly rather than pretend to succeed.
-    const result = meetContrast(parseColor('#7bc5e4'), parseColor('#808080'), 20)
+    const result = meetContrast(
+      parseColor('#7bc5e4'),
+      parseColor('#808080'),
+      20
+    )
     assert.equal(result.adjusted, false)
     assert.ok(result.ratio < 20)
   })
@@ -151,7 +160,11 @@ describe('meetContrast', () => {
   it('still darkens a grey that looks hopeless at first glance', () => {
     // #808080 on #818181 is about 1:1, but black-on-#818181 clears 4.5:1, so
     // the function is expected to find that, not give up.
-    const result = meetContrast(parseColor('#808080'), parseColor('#818181'), 4.5)
+    const result = meetContrast(
+      parseColor('#808080'),
+      parseColor('#818181'),
+      4.5
+    )
     assert.equal(result.adjusted, true)
     assert.ok(result.ratio >= 4.5)
   })
@@ -159,7 +172,10 @@ describe('meetContrast', () => {
 
 describe('composite and readableOn', () => {
   it('flattens alpha the way a browser paints it', () => {
-    const grey = composite(parseColor('rgba(255, 255, 255, 0.5)'), parseColor('#000000'))
+    const grey = composite(
+      parseColor('rgba(255, 255, 255, 0.5)'),
+      parseColor('#000000')
+    )
     assert.equal(toHex(grey), '#808080')
   })
 

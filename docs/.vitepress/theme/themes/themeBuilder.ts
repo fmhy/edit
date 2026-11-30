@@ -12,6 +12,7 @@
  *  bar. Roles that are purely decorative (borders, soft tints) are left alone
  *  so the palette keeps its character.
  */
+
 import type { Hsl, Rgb } from './colorMath'
 import type { DisplayMode, ModeColors, Theme } from './types'
 import {

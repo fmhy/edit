@@ -21,6 +21,7 @@
  *     never passed or failed on a made-up number.
  *   - pass: measured and clear.
  */
+
 import type { Rgb } from './colorMath'
 import type { DisplayMode, ModeColors, Theme } from './types'
 import { composite, contrastRatio, parseColor } from './colorMath'
