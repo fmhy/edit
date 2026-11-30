@@ -21,6 +21,7 @@
 * [⁠Meiro](https://meiro.elianiva.com/) - YouTube Music Client / [GitHub](https://github.com/elianiva/meiro)
 * [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) - YouTube Music Client
 * [⁠Metrolist](https://metrolist.cc/) - YouTube Music Client / Windows, macOS, Linux
+* [⁠Zenith](https://github.com/tonieninja/zenith-player) - YouTube Music Client / Windows, macOS, Linux
 * [pulse](https://473999.net/pulse), [Kenku FM](https://www.kenku.fm/) / [GitHub](https://github.com/owlbear-rodeo/kenku-fm) or [Beatsync](https://www.beatsync.gg/) / [GitHub](https://github.com/freeman-jiang/beatsync) - Listen Together / Listening Parties
 * [BetterSoundcloud](https://alirezakj.com/bsc/) - Soundcloud Client / Ad-Free / [GitHub](https://github.com/AlirezaKJ/BetterSoundCloud)
 * [Nuclear](https://nuclearplayer.com/) - Streaming / [Discord](https://discord.com/invite/JqPjKxE) / [GitHub](https://github.com/nukeop/nuclear)
@@ -265,7 +266,7 @@
 * [⁠Freeform Radio](https://www.freeformradio.directory/) - Online Radio Directory
 * [⁠Vijay's Radio Vibes](https://vijaysradiovibes.pages.dev/) - Random Radio Stations
 * [Q-3](https://www.q-3.eu/) - Online Radio Directory
-* [⁠DubLab](https://www.dublab.com/) - Online Radio
+* [⁠DubLab](https://www.dublab.com/) - Online Radio / [Mixcloud](https://www.mixcloud.com/dublab/)
 * [⁠BoxRadio](https://boxradio.net/) - Online Radio Directory
 * [ShoutCast](https://directory.shoutcast.com/), [Zeno.fm](https://zeno.fm/) or [Live365](https://live365.com/) - User-Stations
 * [Internet-Radio](https://internet-radio.com/) - Station-Directory
@@ -351,7 +352,6 @@
 * [DevTunes FM](https://radio.madza.dev/) - Lofi Radio
 * [Moss Garden](https://moss.garden/) - Lofi Radio
 * [Lofi Generator](https://lofigenerator.com/) - Generate Lofi Audio
-* [Coding Cat](https://hostrider.com/) - Lofi Radio / Nyan Cat's Cousin
 
 ***
 

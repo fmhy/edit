@@ -141,8 +141,8 @@
 * [Crossing the Uncanny Valley](https://www.sesame.com/blog/crossing-the-uncanny-valley-of-voice#demo) - Realistic AI Voice Chat
 * [⁠your ai slop bores me](https://youraislopbores.me/) - Interactive Human AI Roleplaying
 * [GobboNet](https://goblincorps.com/gobbonet) - Self-Hosted Roleplaying Models / [GitHub](https://github.com/ElodineOfficial/gobbonet)
-* [⁠Lumiverse](https://lumiverse.chat/) - Self-Hosted Roleplaying Models
-* [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) - Self-Hosted Roleplaying Models
+* [⁠Lumiverse](https://lumiverse.chat/) - Self-Hosted Roleplaying Frontend
+* [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) - Self-Hosted Roleplaying Frontend
 
 ***
 
