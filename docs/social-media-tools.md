@@ -318,6 +318,7 @@
 * [Playboard](https://playboard.co) - YouTube Channel Stats
 * [vidIQ](https://vidiq.com/extension/) - YouTube Viewership Data
 * [⁠Thumbs Up](https://thumbsup.tv/) - Preview YouTube Thumbnails / Titles
+* [YouTube Thumbnail Tester](https://youtubethumbnailtester.com/) - Local-Browser YouTube Thumbnail Previewer (Home, Sidebar, Mobile, Dark Mode)
 * [yt2pod](https://github.com/frou/yt2pod) - Create Podcasts from YouTube Channels
 * [SpeechChat](https://speechchat.com/) - Text to Speech Client
 * [songs-to-youtube](https://github.com/7x11x13/songs-to-youtube) - Convert Audio Files and Upload to YouTube
