@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import type { ColorNames } from '../themes/configs/colors'
+import { onMounted, ref } from 'vue'
 import { themeRegistry } from '../themes/configs'
 import { normalizeColorName } from '../themes/configs/colors'
+import { CUSTOM_THEME_NAME, loadThemeSpec } from '../themes/customTheme'
 import { useTheme } from '../themes/themeHandler'
 import { colors } from '../utils/colors'
 
@@ -14,6 +16,11 @@ const emit = defineEmits<{
 }>()
 
 const { setTheme, mode, themeName } = useTheme()
+
+const savedAccent = ref<string | null>(null)
+onMounted(() => {
+  savedAccent.value = loadThemeSpec()?.accent ?? null
+})
 
 const selectTheme = (name: string) => {
   setTheme(name)
@@ -31,6 +38,16 @@ const presetThemeNames = Object.keys(themeRegistry).filter(
 const getThemePreviewStyle = (name: string) => {
   const theme = themeRegistry[name]
   if (!theme) return {}
+
+  // The custom slot is rebuilt from storage once the handler initializes, which
+  // happens after this component renders. Use the accent read on mount so the
+  // swatch matches what the user saved, and so the server render (which has no
+  // storage) stays identical to the first client render.
+  if (name === CUSTOM_THEME_NAME && savedAccent.value) {
+    return {
+      background: `linear-gradient(135deg, ${savedAccent.value} 0%, ${savedAccent.value} 100%)`
+    }
+  }
   const modeKey = (mode.value ?? 'light') as keyof typeof theme.modes
   const modeColors = theme.modes[modeKey]
 

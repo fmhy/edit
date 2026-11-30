@@ -14,16 +14,43 @@
  *  limitations under the License.
  */
 
+import type { ThemeSpec } from './themeBuilder'
 import type { DisplayMode, ModeColors, Theme, ThemeState } from './types'
 import { computed, onMounted, ref } from 'vue'
 import { themeRegistry } from './configs'
+import {
+  applyCustomCss,
+  CUSTOM_THEME_NAME,
+  loadCustomCss,
+  loadThemeSpec,
+  saveThemeSpec
+} from './customTheme'
+import { buildThemeFromSpec } from './themeBuilder'
 
 const STORAGE_KEY_THEME = 'vitepress-theme-name'
 const STORAGE_KEY_MODE = 'vitepress-display-mode'
 const STORAGE_KEY_AMOLED = 'vitepress-amoled-enabled'
 const STORAGE_KEY_VARS = 'vitepress-theme-vars'
 
+/**
+ * Rebuilds the custom slot from the stored recipe, so the registry always
+ * serves the theme the user actually saved rather than the compile-time
+ * default. Returns null when no recipe has been saved yet.
+ */
+function refreshCustomTheme(): Theme | null {
+  const spec = loadThemeSpec()
+  if (!spec) return null
+  const theme = buildThemeFromSpec(spec)
+  themeRegistry[CUSTOM_THEME_NAME] = theme
+  return theme
+}
+
 function resolveThemeName(name?: string | null): string {
+  if (name === CUSTOM_THEME_NAME && !refreshCustomTheme()) {
+    // The slot was selected but the recipe is gone (cleared storage, another
+    // tab). Fall back to the seasonal default instead of an empty theme.
+    return new Date().getMonth() === 9 ? 'halloween' : 'color-swarm'
+  }
   if (name && themeRegistry[name]) return name
   if (name && themeRegistry[`color-${name}`]) return `color-${name}`
   return new Date().getMonth() === 9 ? 'halloween' : 'color-swarm'
@@ -96,6 +123,10 @@ export class ThemeHandler {
 
     this.applyDOMClasses(currentMode)
     root.dataset.theme = currentTheme
+
+    // The custom stylesheet is independent of which theme is active: it is
+    // re-applied here so a route change or a theme switch never drops it.
+    applyCustomCss(loadCustomCss())
 
     if (!theme) return
 
@@ -294,6 +325,37 @@ export class ThemeHandler {
     this.applyTheme()
   }
 
+  /**
+   * Applies a theme the caller has already audited and committed. The recipe is
+   * persisted, the registry slot is refreshed, the sanitized CSS is mounted, and
+   * the theme name is switched, all in one pass so the panel and the page cannot
+   * end up showing different things.
+   */
+  public applyCustomTheme(spec: ThemeSpec, theme: Theme, css: string) {
+    saveThemeSpec(spec)
+    themeRegistry[CUSTOM_THEME_NAME] = theme
+    applyCustomCss(css)
+    this.state.value.currentTheme = CUSTOM_THEME_NAME
+    this.state.value.theme = theme
+    if (typeof window !== 'undefined') {
+      try {
+        window.localStorage.setItem(STORAGE_KEY_THEME, CUSTOM_THEME_NAME)
+      } catch {
+        // Storage may be unavailable; the theme still applies for this view.
+      }
+    }
+    this.applyTheme()
+  }
+
+  /** The stored recipe behind the custom slot, or null when none is saved. */
+  public getCustomSpec(): ThemeSpec | null {
+    return loadThemeSpec()
+  }
+
+  public getCustomTheme(): Theme | null {
+    return refreshCustomTheme()
+  }
+
   public setAppearance(mode: DisplayMode, amoled: boolean) {
     this.state.value.currentMode = mode
     this.amoledEnabled.value = amoled
@@ -331,11 +393,15 @@ export function useTheme() {
   })
 
   return {
-    mode: computed(() => state.value.currentMode),
-    themeName: computed(() => state.value.currentTheme),
     amoledEnabled: handler.getAmoledEnabledRef(),
-    setTheme: (themeName: string) => handler.setTheme(themeName),
+    applyCustomTheme: (spec: ThemeSpec, theme: Theme, css: string) =>
+      handler.applyCustomTheme(spec, theme, css),
+    getCustomSpec: () => handler.getCustomSpec(),
+    getCustomTheme: () => handler.getCustomTheme(),
+    mode: computed(() => state.value.currentMode),
     setAppearance: (mode: DisplayMode, amoled: boolean) =>
-      handler.setAppearance(mode, amoled)
+      handler.setAppearance(mode, amoled),
+    setTheme: (themeName: string) => handler.setTheme(themeName),
+    themeName: computed(() => state.value.currentTheme)
   }
 }

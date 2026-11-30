@@ -4,6 +4,7 @@ import { useData } from 'vitepress'
 import { useTheme } from '../themes/themeHandler'
 import { revealThemeChange } from '../themes/themeTransition'
 import ColorPicker from './ColorPicker.vue'
+import CustomThemePanel from './CustomThemePanel.vue'
 
 const props = withDefaults(defineProps<{ closeOnSelect?: boolean }>(), {
   closeOnSelect: false
@@ -87,6 +88,10 @@ const selectMode = async (choice: ModeChoice, event: MouseEvent) => {
     <div class="appearance-panel-colors">
       <ColorPicker compact @select="requestClose" />
     </div>
+
+    <div class="appearance-panel-divider" />
+
+    <CustomThemePanel @request-close="requestClose" />
   </div>
 </template>
 
@@ -150,5 +155,9 @@ const selectMode = async (choice: ModeChoice, event: MouseEvent) => {
 
 .appearance-panel-colors {
   padding: 4px var(--appearance-panel-inline-padding) 6px;
+}
+
+.appearance-panel :deep(.custom-theme-panel) {
+  margin-bottom: 2px;
 }
 </style>

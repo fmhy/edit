@@ -183,6 +183,18 @@ export default defineConfig({
                 }
               }
             }
+
+            // Replay the saved custom stylesheet too, so a page with user CSS
+            // does not paint once without it and again with it. The value was
+            // sanitized before it was stored; this only re-inserts it.
+            var customCss = localStorage.getItem('vitepress-theme-css');
+            if (customCss && customCss.trim()) {
+              var style = document.createElement('style');
+              style.id = 'fmhy-custom-css';
+              style.setAttribute('data-fmhy-custom', '');
+              style.textContent = customCss;
+              document.head.appendChild(style);
+            }
           } catch (e) {}
         })();
         `
