@@ -83,6 +83,8 @@
 * [Kofi](https://kofi.mov/) - 720p / [Discord](https://discord.com/invite/JsJqRzrjaG)
 * [Screenscape](https://screenscape.me/) - 1080p / Dual Audio / External Subs / [Telegram](https://t.me/ScreenScapee)
 * [Youplex](https://youplex.site/) - 1080p / Dual Audio / [Discord](https://discord.com/invite/5eWu9Vz6tQ)
+* **[Lime](https://lime.sarl/)** - 4k / Ad-Toggle
+* **[Kuromi](https://kuromi.sarl/)** - 4k / Ad-Toggle
 * [All About Movies](https://allaboutmovies.pages.dev/) - 1080p
 
 ***
