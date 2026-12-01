@@ -318,6 +318,7 @@
 * [Steam for Linux](https://github.com/ValveSoftware/steam-for-linux) - Steam Linux Beta Issue Tracker
 * [Minigalaxy](https://wijsman.de/minigalaxy/) - GOG Client
 * [⁠Online-Fix Linux](https://github.com/ZzEdovec/onlinefix-linux) - Launch Games w/ ⁠Online-Fix Patches
+* [⁠Nightcap](https://coderdayton.github.io/nightcap/) - Roblox on Linux / [Vinegar (Studio Only)](https://vinegarhq.org/) / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap)
 * [⁠LVRA Wiki](https://vronlinux.org/) / [Discord](https://discord.gg/EHAYe3tTYa) - Linux VR Gaming Guides
 * [Vice](https://github.com/eklonofficial/Vice) - Game Recording / Clipping
 * [⁠Amethyst Mod Manager](https://github.com/ChrisDKN/Amethyst-Mod-Manager) or [Limo](https://github.com/limo-app/limo) - Mod Managers
@@ -337,7 +338,6 @@
 * [QuickPassthrough](https://github.com/HikariKnight/quickpassthrough) - Simplified GPU Passthrough
 * [⁠WiVRn](https://wivrn.github.io/) - Wirelessly Stream PC VR Games from Linux to Standalone VR Headset
 * [⁠osu-winello](https://github.com/NelloKudo/osu-winello/) - osu! Installer for Linux
-* [⁠Nightcap](https://coderdayton.github.io/nightcap/) - Roblox on Linux / [Vinegar (Studio Only)](https://vinegarhq.org/) / [Discord](https://discord.com/invite/DbAUG9hBFU) / [GitHub](https://github.com/CoderDayton/nightcap)
 * [⁠Touhou Linux Guide](https://daichungus.github.io/touhoulinuxguide/), [2](https://daichungus.codeberg.page/touhoulinuxguide/) - Touhou Game Series Linux Guide / [GitHub](https://github.com/daichungus/touhoulinuxguide)
 
 ***
