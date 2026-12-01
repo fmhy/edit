@@ -640,7 +640,7 @@
 
 # ► TikTok Tools
 
-* ⭐ **[EinzzTools](https://einzzcookie.org/)** - TikTok User Lookup & Archive / Monitor / Viewer / Link Tracker / Comment & Video Exporter & more / [Telegram](https://t.me/tiktracksite)
+* ⭐ **[EinzzTools](https://einzzcookie.org/)** - TikTok User Lookup/Archive/Monitor / Link Tracker / Comment & Video Downloader & more / [Telegram](https://t.me/einzztools)
 * [Urlebird](https://urlebird.com/) or [⁠PeekProfile](https://peekprofile.com/) - TikTok Frontend / Viewers
 * [myfaveTT](https://myfavett.com/), [TokSave](https://toksave.social/), [SSSTik](https://ssstik.io/), [⁠TikWM](https://tikwm.com/originalDownloader.html), or [tiktok-to-ytdlp](https://github.com/Dinoosauro/tiktok-to-ytdlp) - TikTok Video Downloaders
 * [TikTok Tools](https://omar-thing.site/) - TikTok User Finder / Search / Story Viewer / Downloader / Link Tracker & more / [Telegram](https://t.me/tiktokinfosite)
