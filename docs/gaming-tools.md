@@ -1205,6 +1205,7 @@
 * [MKW Texture Hacks](https://mkwiiki.org/wiki/Texture_Hack_Distribution) - Custom MKWii Textures
 * [ShortCat](https://shortcat.pro/) - MK8DX Strategy Guide
 * [Wiicompiled](https://github.com/patchzyy/wiicompiled) - MKW Recompilation w/ Unlocked Framerate / Can Be Install via Wheel Wizard
+* [Mario Kart 8 Deluxe Times](https://mk8dxtimes.com) - MK8D Records times trial / leaderboard / event with cash prize
 
 ***
 
