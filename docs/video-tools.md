@@ -150,7 +150,7 @@
 * ⭐ **[OBS Studio](https://obsproject.com/)** - Live Stream Manager / Windows, macOS, Linux / [Discord](https://discord.com/invite/obsproject) / [GitHub](https://github.com/obsproject/obs-studio)
 * ⭐ **OBS Tools** - [Tweaks](https://ctt.cx/video/obs/) / [Multi-Stream](https://sorayuki.github.io/obs-multi-rtmp/) / [Background Remover](https://github.com/locaal-ai/obs-backgroundremoval) / [Web App](https://github.com/Niek/obs-web) / [Phone Controller](https://github.com/Kounex/obs_blade) / [Smooth Zoom](https://github.com/JustAdumbPrsn/OBS-Smooth-Zoom) / [Plugin Updater](https://ko-fi.com/s/0b5bd4536d) / [Guide](https://www.nvidia.com/en-us/geforce/guides/broadcasting-guide/)
 * ⭐ **[Streamer.bot](https://streamer.bot/)** - Live Stream Manager / [X](https://x.com/streamerdotbot) / [Subreddit](https://www.reddit.com/r/streamerbot) / [Discord](https://discord.com/invite/hYqQGG3puC) / [GitHub](https://github.com/Streamerbot)
-* [⁠TikFinity](https://tikfinity.zerody.one/) / [Discord](https://discord.gg/uthtmVdpy8) or [EinzzTools](https://einzzcookie.org/) / [Telegram](https://t.me/tiktracksite) - TikTok Live Toolkits
+* [⁠TikFinity](https://tikfinity.zerody.one/) / [Discord](https://discord.gg/uthtmVdpy8) or [EinzzTools](https://einzzcookie.org/) / [Telegram](https://t.me/einzztools) - TikTok Live Toolkits
 * [TikTok Chat Reader](https://tiktok-chat-reader.zerody.one/) - Live TikTok Chat Reader
 * [⁠MeldStudio](https://meldstudio.co/) - Live Stream Manager / Windows, macOS
 * [StreamLabs](https://streamlabs.com/) - Live Stream Manager / Windows, macOS / [GitHub](https://github.com/streamlabs/desktop)
