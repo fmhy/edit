@@ -1,3 +1,3 @@
 #### uBlock Origin Lite
 
-Note that the uBO Lite version does NOT work nearly as well as the full version of uBO. We highly recommend using a browser like Firefox or Brave that allows the full version.
+uBlock Origin's lite version **does not** block content/ads as effectively as the complete version of uBlock Origin. We recommend that users choose browsers (**that support the Complete Version of uBlock Origin**).
