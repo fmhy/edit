@@ -2,13 +2,13 @@
 
 > How important is using an adblocker?
 
-Sites generally contain ads, some of which can be harmful, often leading to unwanted pages or fake download buttons. Real download buttons are usually small, often text-based or subtly integrated into the site's design. Fake ones are frequently large, brightly colored, use generic terms like 'Download Now', and may appear multiple times on a page. It can be hard to tell them apart, so it's important to always have an adblocker. Keep in mind some file hosts have fake popups, real downloads happen within the download pages themselves, not redirected pages or popup tabs.
+Sites generally contain ads, some of which can be harmful, often leading to unwanted pages or fake download buttons. While real download buttons are usually small, often text-based or subtly integrated into the site's design, fake ones are frequently large, brightly colored, use generic terms like 'Download Now', and may appear multiple times on a page. Many popular file hosts also have real download buttons that redirect to fake malicious download pages. Read this **[guide](https://rentry.co/is-it-safe-to-download)** to learn what these pages look like and keep in mind that real downloads happen within the download pages themselves, not redirected pages or popup tabs. 
 
-For browsers, we recommend **[uBlock Origin (uBO)](https://github.com/gorhill/uBlock)**, and you can also use a **[Redirect Skipper](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools/#wiki_.25B7_redirect_bypass)** to skip annoying countdowns. Note that uBO alone should be enough for browser adblocking; using DNS alongside it can cause conflicts. Check the section called Browsers below for our recommended ones. Also keep in mind we highly recommend using the full version of uBO rather than the lite version.
+However, it can be hard to tell them apart, which is why we strongly recommend the use of an **[adblocker](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/)**. For browsers, we recommend **[uBlock Origin (uBO)](https://github.com/gorhill/uBlock)**. Keep in mind we highly recommend using the full version of uBO rather than the lite version. Check the Browsers section below for our recommended ones. You can also use a **[Redirect Skipper](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools/#wiki_.25B7_redirect_bypass)** to skip annoying countdowns.
 
-For mobile **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android/#wiki_.25B7_android_adblocking)** / [iOS](https://adguard.com/en/adguard-ios/overview.html), and you can block YouTube and Reddit ads with **[Morphe](https://morphe.software/)**, which you can optionally [set up easily](https://wispydocs.pages.dev/morphe-piko-obtainium/). Note that uBO works on mobile browsers like Firefox too.
+For mobile, we recommend **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android/#wiki_.25B7_android_adblocking)**, which is also compatible with [iOS](https://adguard.com/en/adguard-ios/overview.html), and you can block ads in Android apps like YouTube and Reddit with **[Morphe](https://morphe.software/)**, which you can also [get precompiled](https://wispydocs.pages.dev/morphe-piko-obtainium/). Note that uBO works on mobile browsers like Firefox too.
 
-!!!note Using several ad blockers, like uBO and AdGuard at the same time can [mess things up](https://x.com/gorhill/status/1033706103782170625). This only happens with regular ad blockers, so it's perfectly okay to use uBO alongside something like SponsorBlock.
+!!!note Using several adblockers, like uBO, AdGuard or DNS-level adblockers, at the same time can [mess things up](https://x.com/gorhill/status/1033706103782170625). This only happens with general-purpose adblockers, so it's perfectly okay to use uBO alongside something like SponsorBlock.
 
 ***
 
@@ -16,12 +16,9 @@ For mobile **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/a
 
 > How can I safely scan files, and determine if detections are false positives?
 
-Many popular file hosts have download buttons that redirect to fake malicious download pages. Using the full version of **[uBlock Origin](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking)** can prevent this but it doesn't always work. Read this **[guide](https://rentry.co/is-it-safe-to-download)** to learn what fake malicious download pages look like and how to avoid them. A general rule is to avoid download pages that open in a new tab or a redirected page, real downloads happen within the same page as the file host.
-
-If you're unsure if a file or source is safe you can scan the setup / install with **[VirusTotal](https://www.virustotal.com/)** and run it in **[Triage](https://tria.ge/)** (sandbox). If you're having trouble determining if something is a false positive, refer to the **[Scan Guide](https://clarasguide.valeena.workers.dev/Guides/vtguide/)**, or send it to us in [Discord](https://fmhy.net/other/discord) and we'll take a look for you. For Android Apps, it's best to analyze them in a sandbox like [Triage](https://tria.ge/).
+Adblockers can fail, so if you're unsure if a file or source is safe, you can scan the setup / install with **[VirusTotal](https://www.virustotal.com/)** and run it in **[Triage](https://tria.ge/)** (sandbox). If you're having trouble determining if something is a false positive, refer to the **[Scan Guide](https://clarasguide.valeena.workers.dev/Guides/vtguide/)**, or send it to us in [Discord](https://fmhy.net/other/discord) and we'll take a look for you. For Android apps, it's best to analyze them with Triage.
 
 !!!note Most antivirus programs are unnecessary and can cause slowdowns. If you use trusted websites, Windows Defender should be all you need to stay safe, and you can run a [Malwarebytes](https://www.malwarebytes.com/) scan from time to time for extra protection.
-
 
 ***
 
