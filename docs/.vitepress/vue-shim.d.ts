@@ -38,6 +38,11 @@ declare module 'vitepress/dist/client/theme-default/components/VPNavScreen.vue' 
   export default component
 }
 
+declare module 'vitepress/dist/client/theme-default/components/VPDocOutlineItem.vue' {
+  const component: import('vue').Component
+  export default component
+}
+
 // Vite's HMR API (`import.meta.hot`). Vite isn't hoisted to the root
 // node_modules, so we can't pull in `vite/client` via tsconfig `types`;
 // declare the slice of the API this theme uses instead.

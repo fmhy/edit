@@ -162,6 +162,17 @@ watch(
   { immediate: true }
 )
 
+const sidebarItems: SidebarItem[] = Array.isArray(sidebar)
+  ? sidebar
+  : [
+      ...(Array.isArray(sidebar['/'])
+        ? sidebar['/']
+        : (sidebar['/']?.items ?? [])),
+      ...Object.entries(sidebar)
+        .filter(([key]) => key !== '/')
+        .flatMap(([, group]) => (Array.isArray(group) ? group : group.items))
+    ]
+
 // Categories and labels come from the sidebar, which is static at build time,
 // so this runs once. Wiki and Tools entries pointing at the same page
 // (e.g. /audio#audio-tools) keep the first (Wiki) label.
@@ -184,7 +195,7 @@ const searchCategories = (() => {
       }
     }
   }
-  collect(Array.isArray(sidebar) ? sidebar : [])
+  collect(sidebarItems)
   return entries
 })()
 
@@ -448,7 +459,7 @@ watchDebounced(
           termKeys: loadedIndex.value!.termKeys,
           customMetadata: loadedIndex.value!.customMetadata,
           urlIndex: loadedIndex.value!.urlIndex,
-          sidebar: Array.isArray(sidebar) ? sidebar : []
+          sidebar: sidebarItems
         },
         filterTextValue,
         {

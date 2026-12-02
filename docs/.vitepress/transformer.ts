@@ -103,6 +103,7 @@ export const transformGuide = (text: string): string =>
 
 export function transform(text: string): string {
   let _text = text
+    .replace(/\r\n/g, '\n')
     // Remove extra characters
     .replace(/\/#wiki_/g, '/#')
     .replace(/#wiki_/g, '/#')

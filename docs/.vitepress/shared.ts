@@ -190,7 +190,10 @@ export const nav: DefaultTheme.NavItem[] = [
       { text: '💬 Feedback', link: '/feedback' },
       { text: '💾 Backups', link: '/other/backups' },
       { text: '📖 Piracy Glossary', link: 'https://fluffle.cc/piracyglossary' },
-      { text: '🕊️ SFW FMHY', link: 'https://fmhy.vencat.dev/other/backups#sfw-instances' },
+      {
+        text: '🕊️ SFW FMHY',
+        link: 'https://fmhy.vencat.dev/other/backups#sfw-instances'
+      },
       {
         text: '🏷️ FMHY Badge',
         link: 'https://jmcrafter26.github.io/badges/cozy/?search=fmhy'
@@ -204,7 +207,7 @@ export const nav: DefaultTheme.NavItem[] = [
   }
 ]
 
-export const sidebar: DefaultTheme.Sidebar | DefaultTheme.NavItemWithLink[] = [
+const wikiSidebar: DefaultTheme.SidebarItem[] = [
   {
     text: '<span class="i-twemoji:books"></span> Beginners Guide',
     link: '/beginners-guide'
@@ -350,3 +353,97 @@ export const sidebar: DefaultTheme.Sidebar | DefaultTheme.NavItemWithLink[] = [
     ]
   }
 ]
+
+const otherSidebar: DefaultTheme.SidebarItem[] = [
+  {
+    text: '<span class="i-twemoji:books"></span> Beginners Guide',
+    link: '/beginners-guide'
+  },
+  {
+    text: '<span class="i-twemoji:newspaper"></span> Posts',
+    link: '/posts'
+  },
+  {
+    text: 'Tools',
+    collapsed: false,
+    items: [
+      {
+        text: '<span class="i-twemoji:magnifying-glass-tilted-right"></span> FMHY Search',
+        link: '/posts/search'
+      },
+      {
+        text: '<span class="i-twemoji:rocket"></span> Startpage',
+        link: '/startpage'
+      },
+      {
+        text: '<span class="i-twemoji:magnifying-glass-tilted-left"></span> SearXNG',
+        link: 'https://searx.fmhy.net/'
+      },
+      {
+        text: '<span class="i-twemoji:shield"></span> SafeGuard',
+        link: 'https://github.com/fmhy/FMHY-SafeGuard'
+      },
+      {
+        text: '<span class="i-twemoji:bookmark"></span> Bookmarks',
+        link: 'https://github.com/mian196/fmhy-bookmarks-extension'
+      },
+      {
+        text: '<span class="i-twemoji:desktop-computer"></span> Selfhosting',
+        link: '/other/selfhosting'
+      }
+    ]
+  },
+  {
+    text: 'More',
+    collapsed: false,
+    items: [
+      {
+        text: '<span class="i-twemoji:red-question-mark"></span> FAQs',
+        link: '/other/FAQ'
+      },
+      {
+        text: '<span class="i-twemoji:handshake"></span> Contributing',
+        link: '/other/contributing'
+      },
+      {
+        text: '<span class="i-twemoji:speech-balloon"></span> Feedback',
+        link: '/feedback'
+      },
+      {
+        text: '<span class="i-twemoji:floppy-disk"></span> Backups',
+        link: '/other/backups'
+      },
+      {
+        text: '<span class="i-twemoji:open-book"></span> Piracy Glossary',
+        link: 'https://fluffle.cc/piracyglossary'
+      },
+      {
+        text: '<span class="i-twemoji:dove"></span> SFW FMHY',
+        link: 'https://fmhy.vencat.dev/other/backups#sfw-instances'
+      },
+      {
+        text: '<span class="i-twemoji:label"></span> FMHY Badge',
+        link: 'https://jmcrafter26.github.io/badges/cozy/?search=fmhy'
+      },
+      {
+        text: '<span class="i-twemoji:artist-palette"></span> Wallpapers',
+        link: '/other/wallpapers'
+      },
+      {
+        text: '<span class="i-twemoji:light-bulb"></span> Site Hunting',
+        link: 'https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/find-new-sites/'
+      },
+      {
+        text: '<span class="i-carbon:logo-discord"></span> Discord',
+        link: '/other/discord'
+      }
+    ]
+  }
+]
+
+export const sidebar: DefaultTheme.Sidebar = {
+  '/other/': otherSidebar,
+  '/feedback': otherSidebar,
+  '/posts/search': otherSidebar,
+  '/': wikiSidebar
+}

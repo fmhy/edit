@@ -4,6 +4,7 @@ html {
 
 :root {
   --fmhy-scroll-inset: calc(var(--vp-nav-height) + 16px);
+  --fmhy-sidebar-rail-width: 60px;
   /* Note icons. Fixed hues so info vs warning stay distinguishable in every
      theme (the brand/custom-block colours get overridden per theme). */
   --fmhy-note-icon: theme('colors.swarm.500');
@@ -279,20 +280,38 @@ html[data-theme='monochrome'] {
   padding-bottom: 0;
 }
 
-.VPSidebar::-webkit-scrollbar {
+.sidebar-card-wrap {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--vp-c-divider) transparent;
+}
+
+::-webkit-scrollbar {
   block-size: 4px;
-  border-end-end-radius: 14px;
-  border-start-end-radius: 14px;
   inline-size: 4px;
 }
 
-.VPSidebar::-webkit-scrollbar-thumb {
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
   background-color: var(--vp-c-divider);
   border-radius: 14px;
 }
 
-.VPSidebar::-webkit-scrollbar-thumb:hover {
+::-webkit-scrollbar-thumb:hover {
   background-color: var(--vp-c-text-3);
+}
+
+.VPSidebar::-webkit-scrollbar {
+  border-end-end-radius: 14px;
+  border-start-end-radius: 14px;
 }
 
 /**
@@ -1138,4 +1157,247 @@ html:is([data-theme='color-carnation'], [data-theme='color-cerise']) {
 .vp-doc li.new .new-badge-text {
   display: inline;
   text-transform: uppercase;
+}
+
+/* Collapsible desktop sidebars */
+@media (min-width: 960px) {
+  @media (prefers-reduced-motion: no-preference) {
+    html.fmhy-sidebar-ready .VPSidebar {
+      transition:
+        background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+        width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+        padding 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html.fmhy-sidebar-ready .VPContent.has-sidebar {
+      transition:
+        background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+        padding-left 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+        padding-right 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html.fmhy-sidebar-ready .VPDoc .aside {
+      transition:
+        max-width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+        width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+        padding-left 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+        padding-right 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+        opacity 0.2s ease,
+        visibility 0.2s ease;
+    }
+
+    html.fmhy-sidebar-ready .VPDoc .content .content-container {
+      transition: max-width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+  }
+
+  html.fmhy-left-sidebar-collapsed {
+    .VPSidebar {
+      top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px));
+      left: 0;
+      width: var(--fmhy-sidebar-rail-width);
+      padding: 12px 0 24px;
+      border-right: 1px solid var(--vp-c-divider);
+      scrollbar-width: thin;
+      transform: translateX(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+
+      .curtain,
+      #VPSidebarNav > .group,
+      .sidebar-pin-header-left,
+      .sidebar-card-wrap {
+        display: none;
+      }
+
+      .sidebar-emoji-rail {
+        display: flex;
+      }
+    }
+
+    .VPContent.has-sidebar {
+      padding-left: var(--fmhy-sidebar-rail-width);
+      padding-right: 0;
+    }
+
+    .VPNavBar.has-sidebar {
+      background-color: var(--vp-nav-bg-color);
+
+      .wrapper {
+        padding: 0 32px;
+      }
+
+      .container {
+        max-width: calc(var(--vp-layout-max-width) - 64px);
+      }
+
+      .title {
+        position: static;
+        width: auto;
+        padding: 0;
+        background-color: transparent;
+      }
+
+      .VPNavBarTitle.has-sidebar .title {
+        border-bottom-color: transparent;
+      }
+
+      .content {
+        padding-left: 0;
+        padding-right: 0;
+
+        .content-body {
+          background-color: transparent;
+        }
+      }
+
+      .divider {
+        padding-left: 0;
+      }
+    }
+
+    .VPLocalNav.has-sidebar {
+      left: 0;
+      width: 100%;
+      padding-left: var(--fmhy-sidebar-rail-width);
+    }
+
+    .VPDoc .container {
+      max-width: calc(var(--vp-layout-max-width) - 64px);
+    }
+
+    .VPDoc .content .content-container {
+      max-width: 920px;
+    }
+  }
+}
+
+@media (min-width: 1440px) {
+  html.fmhy-left-sidebar-collapsed {
+    .VPSidebar {
+      width: var(--fmhy-sidebar-rail-width);
+      padding-left: 0;
+    }
+
+    .VPContent.has-sidebar {
+      padding-left: var(--fmhy-sidebar-rail-width);
+      padding-right: 0;
+    }
+  }
+}
+
+@media (min-width: 1280px) {
+  html.fmhy-right-sidebar-collapsed {
+    .VPDoc .aside,
+    .VPDoc .aside.left-aside {
+      width: 0;
+      min-width: 0;
+      max-width: 0;
+      flex-grow: 0;
+      padding-left: 0;
+      padding-right: 0;
+      overflow: hidden;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .VPDoc .content .content-container {
+      max-width: 920px;
+    }
+  }
+
+  html.fmhy-left-sidebar-collapsed.fmhy-right-sidebar-collapsed {
+    .VPDoc .content .content-container {
+      max-width: 1120px;
+    }
+  }
+}
+
+html.fmhy-text-small .vp-doc {
+  font-size: 14.5px;
+  line-height: 1.6;
+
+  p {
+    line-height: 1.65;
+  }
+}
+
+html.fmhy-text-large .vp-doc {
+  font-size: 18px;
+  line-height: 1.7;
+
+  p {
+    line-height: 1.75;
+  }
+}
+
+.VPDocAside {
+  position: relative;
+}
+
+.sidebar-popover {
+  .outline-link {
+    margin-inline: -6px;
+    padding-inline: 6px;
+    border-radius: 6px;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+
+    &:hover {
+      color: var(--vp-c-brand-1);
+      background: var(--fmhy-c-accent-subtle);
+    }
+
+    &.active {
+      color: var(--vp-c-brand-1);
+      font-weight: 600;
+      background: var(--fmhy-c-accent-muted);
+    }
+  }
+}
+
+html.monolith {
+  &,
+  * {
+    scrollbar-color: var(--vp-c-brand-1) transparent;
+  }
+  &.fmhy-left-sidebar-collapsed .VPSidebar {
+    border-right: 3px solid var(--vp-c-brand-1);
+  }
+
+  .VPSidebar .rail-item {
+    border-bottom: none;
+  }
+
+  .VPSidebar .rail-item.active,
+  .VPSidebar .rail-btn.active {
+    background: var(--vp-c-brand-1);
+    color: #ffffff;
+    box-shadow: none;
+  }
+
+  .sidebar-pin-btn {
+    background: #06070b;
+    border: 1px solid var(--vp-c-brand-1);
+    color: var(--vp-c-text-1);
+
+    &:hover {
+      background: var(--vp-c-brand-1);
+      color: #ffffff;
+    }
+  }
+
+  .appearance-segmented {
+    background: #06070b;
+    border: 1px solid var(--vp-c-brand-1);
+  }
+
+  .appearance-segment.active {
+    background: var(--vp-c-brand-1);
+    color: #ffffff;
+    box-shadow: none;
+  }
 }

@@ -183,6 +183,19 @@ export default defineConfig({
                 }
               }
             }
+
+            if (localStorage.getItem('fmhy-sidebar-left-collapsed') === 'true') {
+              d.classList.add('fmhy-left-sidebar-collapsed');
+            }
+            if (localStorage.getItem('fmhy-sidebar-right-collapsed') === 'true') {
+              d.classList.add('fmhy-right-sidebar-collapsed');
+            }
+            var textSize = localStorage.getItem('fmhy-text-size');
+            if (textSize === 'small') {
+              d.classList.add('fmhy-text-small');
+            } else if (textSize === 'large') {
+              d.classList.add('fmhy-text-large');
+            }
           } catch (e) {}
         })();
         `
