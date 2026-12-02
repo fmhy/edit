@@ -498,6 +498,7 @@
 * [PuzzlePrime](https://www.puzzleprime.com/) - Problems / Puzzles
 * [⁠Brain Bashers](https://www.brainbashers.com/) - Multiple Puzzle Games
 * [Game for the Brain](https://www.gamesforthebrain.com/) - Puzzles / Quizzes
+* [Spot the Difference](https://spotthedifference.io/) - Free Online & Daily Spot the Difference Picture Puzzles
 * [⁠0x00-8191](https://0x00-8191.com/) - Cipher, Signal & Riddle Style Puzzles
 * [MasasGames](https://masasgames.com/) - Virtual Escape Rooms
 * [⁠Murdoku](https://murdoku.com/play/) - Weekly Murder Mystery Puzzles / [Discord](https://discord.com/invite/frYbdPpkSH)
