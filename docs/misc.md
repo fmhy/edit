@@ -965,6 +965,7 @@
 * [GoodJobsFirst](https://goodjobsfirst.org/) - Subsidy Tracker
 * [QR Menu Creator](https://qrmenucreator.com/) - Convert Menu to QR Codes
 * [CandidateChecker](https://candidatechecker.io/) - User Backgrounds for Hiring
+* [BlueGeko Compensation Index](https://bluegeko.com/) - AI & Principal Engineering Search + P50–P90 Pay Index
 
 ***
 
