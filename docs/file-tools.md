@@ -114,7 +114,7 @@
 * [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) or [dnGrep](https://dngrep.github.io/) - Windows GUI Grep Utilities
 * [fselect](https://github.com/jhspetersson/fselect) - SQL-like Search Engine
 * [fd](https://github.com/sharkdp/fd) - User Friendly "find" Alternative
-* [sist2](https://github.com/simon987/sist2) - Simple Incremental Search Tool
+* [sist2](https://github.com/sist2app/sist2) - Simple Incremental Search Tool
 
 ***
 

@@ -145,6 +145,7 @@
 * [BGTVI](https://bgtvi.com/) - TV / Sub / Dub / 720p
 * [BGESTV](https://bgestv.com) - TV / Sub / Dub / 720p
 * [Seir Sanduk](https://seirsanduk.online/) - Live TV
+* [⁠GledaiTV](https://gledaitv.online/) - Live TV
 
 ## ▷ Reading
 
@@ -1610,6 +1611,21 @@
 
 ***
 
+# ► Serbian
+
+## ▷ Downloading
+
+* [BalkanDownload](https://balkandownload.org/) - Video / Audio / Games / Books / Comics
+
+## ▷ Streaming
+
+* [animesrbija](https://www.animesrbija.com/) - Anime
+* [Anime Balkan](https://animebalkan.org/) - Anime / 1080p
+* [gledajcrtace](https://www.gledajcrtace.rs/) - Dubbed Cartoons
+* [⁠RTS Planeta](https://rtsplaneta.rs/) - Free w/ Ads
+
+***
+
 # ► Swedish / Svenska
 
 * [Eniro](https://www.eniro.se/) - Search
@@ -1655,10 +1671,9 @@
 * ⭐ **[OpenAnime](https://openani.me/)** - Anime / Region Locked
 * ⭐ **[AnimeciX](https://animecix.tv/)** - Anime / Region Locked
 * [Dizilla](https://dizilla.la/), [2](https://selcukflix.app/), [3](https://asyawatch.com/) - Movies / TV / Sub / Dub / 1080p / Region Locked
-* [Yabancıdizi](https://yabancidizi.news/) - Movies / TV / Sub / Dub / 1080p
 * [kultfilmler](https://kultfilmler.net/) - Movies / TV / Anime
 * [Diziyou](https://www.diziyou.one/) - TV / Sub / Dub / 1080p
-* [Dizibox](https://www.dizibox.live/) - TV / Sub / 1080p
+* [Dizibox](https://www.dizibox.live/), [2](https://yabancidizi.news/) - TV / Sub / 1080p
 * [Jet Film izle](https://jetfilmizle.app/) - Movies / Requires VPN
 * [Turkish123](https://turkish123.wtf/) or [Yoturkish](https://yoturkish.to/) - Turkish TV w/ Eng Subs
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Asian Drama
@@ -1823,9 +1838,6 @@
 * [Nasjonalbiblioteket](https://www.nb.no/en/digitizing-at-the-national-library/) - Norwegian / Books / Journals / Magazines / Maps / Music Sheets
 * [Tegnordbok](https://www.minetegn.no/Tegnordbok-2016/) - Norwegian Sign Language Dictionary
 * [Play RTR](https://www.rtr.ch/play/tv) - Romansh / Free w/ Ads Streaming
-* [animesrbija](https://www.animesrbija.com/) - Serbian / Streaming / Anime
-* [Anime Balkan](https://animebalkan.org/) - Serbian / Streaming / Anime / 1080p
-* [gledajcrtace](https://www.gledajcrtace.rs/) - Serbian / Dubbed Cartoons
 * [Singapore Sign](https://blogs.ntu.edu.sg/sgslsignbank/) - Singapore Sign Language Dictionary
 * [subsl](https://subsl.top/) - Sinhalese / Streaming / Movies / TV / Anime
 * [zoom.lk](https://zoom.lk/) or [Cineru.lk](https://cineru.lk/) - Sinhalese / Subtitles
