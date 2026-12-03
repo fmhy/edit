@@ -2089,9 +2089,12 @@ function isSamePageComparison(destPath: string) {
   inset: 0;
   display: flex;
 }
+/* macOS Chromium paints a backdrop-filter layer above later siblings when
+   both are z-index: auto, which blurs the search box itself. */
 .backdrop {
   position: absolute;
   inset: 0;
+  z-index: 0;
   background: var(--vp-backdrop-bg-color);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -2100,6 +2103,7 @@ function isSamePageComparison(destPath: string) {
 
 .shell {
   position: relative;
+  z-index: 1;
   padding: 12px;
   margin: 64px auto;
   display: flex;

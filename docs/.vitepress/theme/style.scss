@@ -781,8 +781,9 @@ html.theme-view-transition .VPNavScreen {
   display: none !important;
 }
 
-/* Monolith Theme — Hard-edged, brutalist, blocky aesthetic */
-html.monolith {
+/* Monolith Theme — Hard-edged, brutalist, blocky aesthetic.
+   Keyed to data-theme="monolith" (head bootstrap and themeHandler). */
+html[data-theme='monolith'] {
   /* Sharp corners everywhere */
   *,
   *::before,
