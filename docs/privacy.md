@@ -31,6 +31,9 @@
 
 * **Note** - Always check extra uBO filters in settings before trying third-party filter lists.
 
+It's a good idea to check (and enable) additional filter lists present in your Adblocking system before trying third-party custom filters. 
+
+
 ***
 
 * 🌐 **[FilterLists](https://filterlists.com/)** - Filter / Host List Directory
@@ -413,7 +416,7 @@
 * [Cloudflare Tunnels](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) or [CF Quick Tunnels](https://try.cloudflare.com/) - Application Tunnel / VPN Alternative / [WireGuard](https://gist.github.com/WildeBeast2521/adabae243e0b83e344ceef0422c3fa6d)
 * [Cloud WireGuard Guide](https://github.com/rajannpatel/Pi-Hole-on-Google-Compute-Engine-Free-Tier-with-Full-Tunnel-and-Split-Tunnel-Wireguard-VPN-Configs) - WireGuard + Pi-hole VPN using Google Cloud
 * [tinc VPN](https://www.tinc-vpn.org/) - VPN Tunnel / [GitLab](https://gitlab.com/gsliepen/tinc) / [GitHub](https://github.com/gsliepen/tinc)
-* [⁠tailcat](https://tailscale.com/tailcat) - Tailscale P2P WireGuard Tunnel / [GitHub](https://github.com/tailscale/tailcat)y
+* [⁠tailcat](https://tailscale.com/tailcat) - Tailscale P2P WireGuard Tunnel / [GitHub](https://github.com/tailscale/tailcat)
 * [WireHole](https://github.com/IAmStoxe/wirehole) - WireGuard + Pi-hole VPN / [Web UI](https://github.com/10h30/wirehole-ui)
 * [OpenConnect](https://gitlab.com/openconnect/openconnect) - SSL VPN / [GUI](https://openconnect.github.io/openconnect-gui/)
 * [Pritunl](https://pritunl.com/) - VPN Server / [GitHub](https://github.com/pritunl/pritunl)

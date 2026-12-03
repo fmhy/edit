@@ -724,7 +724,7 @@
 
 * ⭐ **[tesseract](https://github.com/tesseract-ocr/tesseract)** - CLI OCR / Windows, macOS, Linux
 * ⭐ **[⁠NormCap](https://dynobo.github.io/normcap/)** / Windows, macOS, Linux / [GitHub](https://github.com/dynobo/normcap)
-* ⭐ **[Text Grab](https://github.com/TheJoeFin/Text-Grab)** - Minimal OCR Tool / Windows
+* ⭐ **[Text Grab](https://textgrab.net/)** - Minimal OCR Tool / Windows / [GitHub](https://github.com/TheJoeFin/Text-Grab)
 * ⭐ **[i2ocr](https://www.i2ocr.com/)** / Web
 * [gImageReader](https://github.com/manisandro/gImageReader) / Windows, Linux
 * [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR/blob/main/README_en.md) / Windows, Linux / [Alt Engines](https://github.com/hiroi-sora/Umi-OCR_plugins/)
