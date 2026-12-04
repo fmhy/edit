@@ -6,16 +6,23 @@ import Announcement from './components/Announcement.vue'
 import Base64Dialog from './components/Base64Dialog.vue'
 import CriticalDialog from './components/CriticalDialog.vue'
 import Sidebar from './components/SidebarCard.vue'
+import SidebarEmojiRail from './components/SidebarEmojiRail.vue'
+import SidebarPinHeader from './components/SidebarPinHeader.vue'
+import SidebarToggle from './components/SidebarToggle.vue'
 import {
   dismissCritical,
   isCriticalDismissed
 } from './composables/criticalNotes'
 import { getCriticalNote } from './composables/criticalRegistry'
+import { useReadingPreferences } from './composables/readingPreferences'
 import { useSearchFromQuery } from './composables/searchFromQuery'
 import { useSearchPrefetch } from './composables/searchPrefetch'
+import { useSidebarCollapse } from './composables/sidebarCollapse'
 
 useSearchFromQuery()
 useSearchPrefetch()
+const { initSidebarCollapse } = useSidebarCollapse()
+const { initReadingPreferences } = useReadingPreferences()
 
 const { Layout } = DefaultTheme
 const showBase64Dialog = ref(false)
@@ -282,6 +289,8 @@ watch(
 )
 
 onMounted(() => {
+  initSidebarCollapse()
+  initReadingPreferences()
   window.addEventListener('click', handleClick, { capture: true })
   window.addEventListener('auxclick', handleAuxClick, { capture: true })
   window.addEventListener('mousedown', handleMiddleMouseDown, {
@@ -309,8 +318,20 @@ onUnmounted(() => {
 <template>
   <div class="fmhy-scroll-inset" aria-hidden="true"></div>
   <Layout>
+    <template #nav-bar-content-after>
+      <SidebarToggle />
+    </template>
+    <template #sidebar-nav-before>
+      <SidebarPinHeader side="left" />
+      <SidebarEmojiRail />
+    </template>
     <template #sidebar-nav-after>
-      <Sidebar />
+      <div class="sidebar-card-wrap">
+        <Sidebar />
+      </div>
+    </template>
+    <template #aside-outline-before>
+      <SidebarPinHeader side="right" />
     </template>
     <template #home-hero-info-before>
       <Announcement />

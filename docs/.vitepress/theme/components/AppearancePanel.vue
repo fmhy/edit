@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import type { TextSize } from '../composables/readingPreferences'
 import type { DisplayMode } from '../themes/types'
 import { useData } from 'vitepress'
+import { useReadingPreferences } from '../composables/readingPreferences'
 import { useTheme } from '../themes/themeHandler'
 import { revealThemeChange } from '../themes/themeTransition'
 import ColorPicker from './ColorPicker.vue'
@@ -12,7 +14,19 @@ const props = withDefaults(defineProps<{ closeOnSelect?: boolean }>(), {
 const emit = defineEmits<{ requestClose: [] }>()
 
 const { mode, amoledEnabled, setAppearance } = useTheme()
+const { textSize, setTextSize } = useReadingPreferences()
 const { isDark } = useData()
+
+const textChoices: Array<{ value: TextSize; label: string }> = [
+  { value: 'small', label: 'Small' },
+  { value: 'standard', label: 'Standard' },
+  { value: 'large', label: 'Large' }
+]
+
+const selectTextSize = (size: TextSize, event: MouseEvent) => {
+  event.stopPropagation()
+  setTextSize(size)
+}
 
 interface ModeChoice {
   mode: DisplayMode
@@ -84,6 +98,25 @@ const selectMode = async (choice: ModeChoice, event: MouseEvent) => {
 
     <div class="appearance-panel-divider" />
 
+    <div class="appearance-panel-section">
+      <div class="appearance-panel-title">Text</div>
+      <div class="appearance-segmented" role="group" aria-label="Text size">
+        <button
+          v-for="choice in textChoices"
+          :key="choice.value"
+          type="button"
+          class="appearance-segment"
+          :class="{ active: textSize === choice.value }"
+          :aria-pressed="textSize === choice.value"
+          @click="selectTextSize(choice.value, $event)"
+        >
+          {{ choice.label }}
+        </button>
+      </div>
+    </div>
+
+    <div class="appearance-panel-divider" />
+
     <div class="appearance-panel-colors">
       <ColorPicker compact @select="requestClose" />
     </div>
@@ -150,5 +183,51 @@ const selectMode = async (choice: ModeChoice, event: MouseEvent) => {
 
 .appearance-panel-colors {
   padding: 4px var(--appearance-panel-inline-padding) 6px;
+}
+
+.appearance-panel-section {
+  padding: 2px var(--appearance-panel-inline-padding) 6px;
+}
+
+.appearance-segmented {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 2px;
+  padding: 2px;
+  background: var(--vp-c-default-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+}
+
+.appearance-segment {
+  padding: 4px 6px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--vp-c-text-2);
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+
+  &:hover {
+    color: var(--vp-c-text-1);
+  }
+
+  &.active {
+    color: var(--vp-c-brand-1);
+    font-weight: 600;
+    background: var(--vp-c-bg);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--vp-c-brand-1);
+    outline-offset: 1px;
+  }
 }
 </style>
