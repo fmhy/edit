@@ -2852,10 +2852,6 @@ svg {
     margin-bottom: -8px;
     scrollbar-color: var(--fmhy-scrollbar-thumb) transparent;
   }
-
-  .category-filters:hover {
-    scrollbar-color: var(--vp-c-text-3) transparent;
-  }
 }
 
 .category-chip {

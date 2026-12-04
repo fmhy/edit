@@ -129,16 +129,8 @@ onMounted(() => {
   max-width: min(28rem, calc(100vw - 32px));
   max-height: min(28rem, calc(100dvh - 32px));
   overflow: hidden;
-  background: color-mix(
-    in srgb,
-    color-mix(in srgb, var(--fmhy-note-icon-warning) 22%, var(--vp-c-bg-elv))
-      73%,
-    transparent
-  );
-  backdrop-filter: blur(9px);
-  -webkit-backdrop-filter: blur(9px);
-  border: 1px solid
-    color-mix(in srgb, var(--fmhy-note-icon-warning) 48%, transparent);
+  background: var(--vp-c-bg);
+  border: 1px solid var(--fmhy-note-icon-warning);
   border-radius: 12px;
   box-shadow: var(--fmhy-tooltip-shadow, var(--vp-shadow-3));
 }
@@ -157,14 +149,14 @@ onMounted(() => {
 
 .critical-popover-title {
   margin: 0 0 8px;
-  color: var(--fmhy-tooltip-text, var(--vp-c-text-1));
+  color: var(--vp-c-text-1);
   font-size: 16px;
   font-weight: 600;
   line-height: 22px;
 }
 
 .critical-popover-body {
-  color: var(--fmhy-tooltip-text, var(--vp-c-text-1));
+  color: var(--vp-c-text-1);
   font-size: 14px;
   line-height: 1.6;
 

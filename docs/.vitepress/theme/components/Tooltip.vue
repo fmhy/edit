@@ -95,14 +95,14 @@ const triggers = computed(() => (isHoverable.value ? ['hover'] : ['click']))
 
 .tooltip-title {
   margin: 0 0 8px;
-  color: var(--fmhy-tooltip-text, var(--vp-c-text-1));
+  color: var(--vp-c-text-1);
   font-size: 16px;
   font-weight: 600;
   line-height: 22px;
 }
 
 .tooltip-body {
-  color: var(--fmhy-tooltip-text, var(--vp-c-text-1));
+  color: var(--vp-c-text-1);
   font-size: 14px;
   line-height: 1.6;
 
