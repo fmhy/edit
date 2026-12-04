@@ -55,7 +55,16 @@ const syncActiveOutlineLink = async () => {
   })
 
   requestAnimationFrame(() => {
-    activeEl?.scrollIntoView({ block: 'nearest' })
+    const container = popoverBodyRef.value
+    if (!activeEl || !container) return
+    const containerRect = container.getBoundingClientRect()
+    const elRect = activeEl.getBoundingClientRect()
+    const pad = 8
+    if (elRect.top < containerRect.top + pad) {
+      container.scrollTop += elRect.top - containerRect.top - pad
+    } else if (elRect.bottom > containerRect.bottom - pad) {
+      container.scrollTop += elRect.bottom - containerRect.bottom + pad
+    }
   })
 }
 
@@ -132,7 +141,6 @@ onUnmounted(() => {
         type="button"
         class="sidebar-toggle"
         :class="{ active: shown }"
-        title="On this page"
         aria-label="Open page outline"
         :aria-expanded="shown"
       >

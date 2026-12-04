@@ -1162,32 +1162,10 @@ html:is([data-theme='color-carnation'], [data-theme='color-cerise']) {
 /* Collapsible desktop sidebars */
 @media (min-width: 960px) {
   @media (prefers-reduced-motion: no-preference) {
-    html.fmhy-sidebar-ready .VPSidebar {
-      transition:
-        background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
-        width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-        padding 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    html.fmhy-sidebar-ready .VPContent.has-sidebar {
-      transition:
-        background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
-        padding-left 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-        padding-right 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
     html.fmhy-sidebar-ready .VPDoc .aside {
       transition:
-        max-width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-        width 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-        padding-left 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-        padding-right 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-        opacity 0.2s ease,
-        visibility 0.2s ease;
-    }
-
-    html.fmhy-sidebar-ready .VPDoc .content .content-container {
-      transition: max-width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        opacity 0.15s ease,
+        visibility 0.15s ease;
     }
   }
 

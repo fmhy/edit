@@ -1,4 +1,5 @@
 import { ref } from 'vue'
+import { preserveScrollAnchor } from './scrollAnchor'
 
 const STORAGE_KEY_LEFT = 'fmhy-sidebar-left-collapsed'
 const STORAGE_KEY_RIGHT = 'fmhy-sidebar-right-collapsed'
@@ -49,15 +50,21 @@ export const initSidebarCollapse = () => {
 }
 
 export const setLeftCollapsed = (collapsed: boolean) => {
-  isLeftCollapsed.value = collapsed
-  writeStoredState(STORAGE_KEY_LEFT, collapsed)
-  syncRootClasses()
+  if (isLeftCollapsed.value === collapsed) return
+  preserveScrollAnchor(() => {
+    isLeftCollapsed.value = collapsed
+    writeStoredState(STORAGE_KEY_LEFT, collapsed)
+    syncRootClasses()
+  })
 }
 
 export const setRightCollapsed = (collapsed: boolean) => {
-  isRightCollapsed.value = collapsed
-  writeStoredState(STORAGE_KEY_RIGHT, collapsed)
-  syncRootClasses()
+  if (isRightCollapsed.value === collapsed) return
+  preserveScrollAnchor(() => {
+    isRightCollapsed.value = collapsed
+    writeStoredState(STORAGE_KEY_RIGHT, collapsed)
+    syncRootClasses()
+  })
 }
 
 export const toggleLeftSidebar = () => {

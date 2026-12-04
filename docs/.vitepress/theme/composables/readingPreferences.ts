@@ -1,4 +1,5 @@
 import { ref } from 'vue'
+import { preserveScrollAnchor } from './scrollAnchor'
 
 export type TextSize = 'small' | 'standard' | 'large'
 
@@ -44,9 +45,12 @@ export const initReadingPreferences = () => {
 }
 
 export const setTextSize = (size: TextSize) => {
-  textSize.value = size
-  writeStored(STORAGE_KEY_TEXT, size)
-  syncRootClasses()
+  if (textSize.value === size) return
+  preserveScrollAnchor(() => {
+    textSize.value = size
+    writeStored(STORAGE_KEY_TEXT, size)
+    syncRootClasses()
+  })
 }
 
 export const useReadingPreferences = () => ({
