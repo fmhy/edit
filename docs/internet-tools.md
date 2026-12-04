@@ -6,6 +6,7 @@
 
 # ► Internet Tools
 
+* ⭐ **[Jellykit](https://jellykit.site/)** - 500+ tools related to 10+ categories
 * ↪️ **[Web Privacy Tools](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_web_privacy)**
 * [Pake](https://github.com/tw93/Pake) - Turn Webpages into Desktop Apps
 * [deploy-your-own-saas](https://github.com/Atarity/deploy-your-own-saas) - Self-Hosted Cloud Services
