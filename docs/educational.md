@@ -940,7 +940,7 @@
 
 ## ▷ Music
 
-* 🌐 **[Awesome Music Theory](https://github.com/vpavlenko/study-music)** - Music Theory Resources
+* 🌐 **[Awesome Music Theory](https://rawl.rocks/)** - Music Theory Resources / [GitHub](https://github.com/vpavlenko/study-music)
 * ↪️ **[Sheet Music / Notation](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_sheet_music_.2F_notation)**
 * ⭐ **[Muted](https://muted.io/)**, **[Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)** / [2](https://openmusictheory.github.io/), [Chromatone](https://chromatone.center/), [Teoria](https://www.teoria.com/index.php), [SimplifyingTheory](https://www.simplifyingtheory.com/), [⁠Teoria](https://www.teoria.com/), [LightNote](https://www.lightnote.co/) or [Music Theory](https://www.musictheory.net/) - Music Theory Learning
 * [LibreTexts Music](https://human.libretexts.org/Bookshelves/Music) - Music Learning
@@ -1262,7 +1262,6 @@
 * [Memento](https://ripose-jp.github.io/Memento/) - Japanese Learning Video Player
 * [Supernative](https://supernative.tv/) or [LearnNatively](https://learnnatively.com/) - Learn Japanese via Media
 * [Manabi](https://reader.manabi.io/) - Learn Japanese via Books
-* [⁠VNClub](https://vnclub.org/) - Learn Japanese via Visual Novels
 * [Learn Japanese Grammar](https://kimallen.sheepdogdesign.net/) or [BunPro](https://bunpro.jp/) - Learn Japanese Grammar
 * [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/eng/pages/home) - Japanese Accent Dictionary
 * [DelvinLanguage](http://delvinlanguage.com/) - Fill in Missing Japanese Words
@@ -1389,7 +1388,7 @@
 * [Rochester ASL / LSF](https://projects.lib.rochester.edu/lsf-asl-app/) - ASL / LSF / Click Dictionary
 * [SignLex](https://signlex.framer.website/) - Interactive Sign Dictionary / Learning
 * [⁠Helping Hands](https://helpinghands.gg/) - VR-Based Sign Language Practice / Classes / [Discord](https://discord.com/invite/helpinghands)
-* [Signbank](https://auslan.org.au/) - Australian Sign Language Dictionary
+* [Signbank](https://auslan.org.au/) or [Auslan Dictionary](https://app.auslandictionary.org/) - Australian Sign Language Dictionary
 * [NZSL](https://nzsl.nz/) - New Zealand Sign Language Dictionary
 * [SSC](https://www.ssc.education.ed.ac.uk/BSL/) - BSL Academic Term Dictionary
 * [BKS](https://bks.org.uk/) - British Key Word Signs
@@ -1635,7 +1634,7 @@
 ## ▷ Data Science
 
 * 🌐 **[Awesome Data Science](https://github.com/academic/awesome-datascience)** - Data Science Resources
-* 🌐 **[⁠Awesome Data Analysis](https://github.com/PavelGrigoryevDS/awesome-data-analysis)** - Data Analysis Resources
+* 🌐 **[⁠Awesome Data Analysis](https://pavelgrigoryevds.github.io/awesome-data-analysis/)** - Data Analysis Resources / [GitHub](https://github.com/PavelGrigoryevDS/awesome-data-analysis)
 * 🌐 **[Data Engineer Handbook](https://github.com/DataExpert-io/data-engineer-handbook)** - Data Engineer Resources
 * ⭐ **[OSSU Data Science](https://github.com/ossu/data-science)** - Data Science Roadmap / [Discord](https://discord.gg/wuytwK5s9h)
 * [Mage](https://www.mage.ai/) - Data Science Pipelines

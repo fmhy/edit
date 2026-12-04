@@ -349,6 +349,7 @@
 * [⁠pone](https://pone.rs/) - 1GB / Forever
 * [⁠Plik](https://up2store.de/) - 50GB / Forever
 * [⁠MaraFile](https://marafile.cc/) - 1GB / Forever
+* [⁠Linx](https://linx.sny.sh/) - 25GB / Forever / [GitHub](https://github.com/gabe565/linx-server)
 * [Hxfile](https://hxfile.co/), [2](https://down.mdiaload.com/), [3](https://down.fast-down.com/) - 5GB / 180 Days After Last View
 * [DataNodes](https://datanodes.to/) - 5GB / 5 Days (After Last Download) / 25GB / 7 Days After Last Download (w/ Account) / **Use uBlock** / [Discord](https://discord.gg/mKyBMyeKvh)
 * [⁠Filester](https://filester.me/), [2](https://filester.sh/), [3](https://filester.si/), [4](https://filester.gg/) - 10GB / 45 Days After Last Download
@@ -385,7 +386,6 @@
 * [FilePort](https://fileport.io/) - 5GB / 7 Days
 * [MegaUp](https://megaup.net/) - 5GB / 30 Days
 * [uDrop](https://www.udrop.com/) - 5GB / Forever
-* [⁠2share](https://2share.su/) - 2GB / Forever
 * [⁠Basepic](https://basepic.com/) - 2GB / Forever
 * [⁠NippyDrop](https://nippydrop.com/) - 2GB / 90 Days
 * [FireLoad](https://www.fireload.com/) - 2GB / 60 Days / Requires Signup
@@ -408,6 +408,7 @@
 * [4d2.sh](https://4d2.sh/) - 1GB / 730 Days Max
 * [pasted.sh](https://pasted.sh/) - 1GB / Forever / [GitHub](https://github.com/amnexya/pasted)
 * [DropMB](https://dropmb.com/) - 512MB / 5 Years
+* [⁠2share](https://2share.su/) - 500MB / Forever
 * [⁠Lufi](https://upload.adminforge.de/), [2](https://upload.disroot.org/) - 2GB / 30 Days
 * [FileGo](https://filego.app/) - 2GB / 30 Days / Requires Sign-Up
 * [FilesPayouts](https://filespayouts.com/) - 10GB / Forever / Requires Sign-Up

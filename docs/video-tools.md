@@ -60,7 +60,7 @@
 * [⁠CryptFiles](https://cryptfiles.cloud/) - Unlimited / Forever
 * [Vidmoly](https://vidmoly.me/) - 15TB / 1 Year
 * [⁠AnonMP4](https://anonmp4.to/) - 20GB / Forever
-* [NetU](https://netu.tv/), [2](https://netu.ac/) - 7.5GB / 90 Days (after last view)
+* [NetU](https://netu.ac/) - 7.5GB / 90 Days (after last view)
 * [Streamplay](https://streamplay.to/) - 30TB / 20GB
 * [Uqload](https://uqload.vc/) - 5GB / Forever
 * [LuluStream](https://lulustream.com/) - 15GB / 60 Days Since Last Download
