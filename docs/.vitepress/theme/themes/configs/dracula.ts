@@ -2,7 +2,7 @@ import type { Theme } from '../types'
 
 export const draculaTheme: Theme = {
   displayName: 'Dracula',
-  preview: '/dracula.webp',
+  preview: 'https://draculatheme.com/images/hero/default.svg',
   modes: {
     light: {
       brand: {
