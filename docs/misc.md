@@ -1432,6 +1432,7 @@
 * [Stolen Drone](https://stolendrone.info/) - Stolen Drone Info
 * [CacheSleuth](https://www.cachesleuth.com/) - Geocaching Tools
 * [17Track](https://www.17track.net/en), [Informed Delivery](https://informeddelivery.usps.com/) or [Parcelsapp](https://parcelsapp.com/en/) - Mail Package Tracking
+* * [Raccomandata Market](https://raccomandatamarket.com/) - Italian Registered Mail Notice / Code Decoder, Sender Category Information & Collection Guidance
 * [TemplateMaker](https://www.templatemaker.nl/) - Package / Box Templates
 * [⁠FULU Bounties](https://bounties.fulu.org/) - Console DRM Removal Bounties
 * [Hots&Cots](https://www.hotscots.app/) - Military Reviews of Barracks / DFAC / [X](https://x.com/hotscots_app)
