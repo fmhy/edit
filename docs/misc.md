@@ -693,8 +693,8 @@
 ## ▷ Aggregators
 
 * ↪️ **[RSS Readers](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools#wiki_.25B7_rss_readers)**
+* ⭐ **[Kagi News](https://news.kagi.com/)** - Aggregator / Summaries / [GitHub](https://github.com/kagisearch/kite-public)
 * [QotNews](https://news.t0.vc/) - Hacker News / Reddit / Lobsters / Tildes
-* [Kagi News](https://news.kagi.com/) - Aggregator / Summaries / [GitHub](https://github.com/kagisearch/kite-public)
 * [NewsMinimalist](https://www.newsminimalist.com/) - Aggregator / Summaries
 * [⁠Particle](https://particle.news/) - Aggregator / Summaries
 * [Spike News](https://readspike.com/), [2](https://spike.news/)
@@ -1911,6 +1911,7 @@
 * ⭐ **[Library of Babel](https://libraryofbabel.info/)** - Every Book of Past, Present, and Future
 * [OpenChaos.dev](https://www.openchaos.dev/) - Evolving Open-Source Project Governed by Community Votes
 * [Grant Kot](https://grantkot.com/) - Toys / Games
+* [Flash by Night](http://www.flashbynight.com/) - Toys / Games
 * [R74n](https://r74n.com/) - Toys / Games
 * [Oimo](https://oimo.io/works) - Toys / Games
 * [AIDN](https://aidn.jp/) - Toys / Games

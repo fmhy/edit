@@ -784,7 +784,6 @@
 * [⁠GamePuma](https://gamepuma.com/) - Browser Game Aggregator
 * [RoundGames](https://www.roundgames.com/) - Browser Game Aggregator
 * [⁠Agame](https://www.agame.com/), [2](https://games.co.uk/), [3](https://www.gamesgames.com/) - Browser Game Aggregator
-* [Flash by Night](http://www.flashbynight.com/) - Browser Game Aggregator
 * [FlashLegacy](https://www.flashlegacy.com/) - Browser Game Aggregator
 * [⁠Web Design Museum](https://www.webdesignmuseum.org/flash-games) - Browser Game Aggregator
 * [iogames.space](https://iogames.space/) - Browser Game Aggregator
