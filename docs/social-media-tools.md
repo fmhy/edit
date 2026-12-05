@@ -319,6 +319,7 @@
 * [Playboard](https://playboard.co) - YouTube Channel Stats
 * [vidIQ](https://vidiq.com/extension/) - YouTube Viewership Data
 * [⁠Thumbs Up](https://thumbsup.tv/) - Preview YouTube Thumbnails / Titles
+* [Hourlore Thumbnail Tester](https://hourlore.com/youtube-thumbnail-tester) - Preview YouTube Thumbnails & Titles Across Feeds
 * [yt2pod](https://github.com/frou/yt2pod) - Create Podcasts from YouTube Channels
 * [SpeechChat](https://speechchat.com/) - Text to Speech Client
 * [songs-to-youtube](https://github.com/7x11x13/songs-to-youtube) - Convert Audio Files and Upload to YouTube
@@ -426,6 +427,7 @@
 * [YTThumbnailHD](https://ytthumbnailhd.com/) or [YT Thumbnail Grabber](https://youtube-thumbnail-grabber.com/) - Download Video Thumbnails
 * [youtube-comment-downloader](https://github.com/egbertbouman/youtube-comment-downloader) - Download YouTube Comments
 * [⁠ytsubdl](https://ytsubdl.com/) - Extract Subtitles/Transcript from YouTube Videos
+* [Hourlore Transcript Generator](https://hourlore.com/youtube-transcript-generator) - Extract & Clean YouTube Transcripts / SRT Files
 
 ***
 
