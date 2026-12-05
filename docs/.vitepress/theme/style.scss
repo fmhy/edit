@@ -239,6 +239,11 @@ html[data-theme='monochrome'] {
   text-decoration-style: solid;
 }
 
+html:not(.monolith) .vp-doc .custom-block :not(pre) > code {
+  color: inherit;
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
+}
+
 ::selection {
   background-color: var(--vp-c-selection-bg);
 }
@@ -744,6 +749,7 @@ body,
   min-height: 100vh;
   min-height: 100dvh;
 }
+
 /* Align inline platform and social icons (Discord, Reddit, Tor, etc.) relative to text baseline */
 .vp-doc [class*='i-'] {
   vertical-align: -0.24em;
