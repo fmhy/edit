@@ -242,6 +242,7 @@
 * [⁠PDFkind](https://pdfkind.com/) - Client-Side
 * [DigiPDF](https://digipdf.app/?lang=en_US) - Client-Side / [Source Code](https://codeberg.org/ladigitale/digipdf)
 * [⁠FixMyPDFs](https://fixmypdfs.cc/) - Client-Side
+* [PDF Smart Kit](https://pdfsmartkit.org/) - Client-Side / 35 Tools
 * [Sejda](https://www.sejda.com/) - Server-Side
 * [ILovePDF](https://www.ilovepdf.com/) - Server-Side
 * [⁠PDFResizer](https://pdfresizer.com/) - Server-Side
