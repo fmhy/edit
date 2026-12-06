@@ -849,7 +849,7 @@ html.theme-view-transition .VPNavScreen {
 }
 
 /* Monolith Theme — Hard-edged, brutalist, blocky aesthetic */
-html[data-theme='monolith'] {
+html.monolith {
   /* Sharp corners everywhere */
   *,
   *::before,
