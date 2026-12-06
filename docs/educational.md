@@ -450,6 +450,7 @@
 * [⁠HemOnc](https://hemonc.org/) - Hematology / Oncology Reference Site
 * [DermNet](https://dermnetnz.org/) - Dermatology Reference Site
 * [⁠EyeWiki](https://eyewiki.org/) - Eye Encyclopedia
+* [⁠OMIM](https://omim.org/) - Human Genes and Genetic Disorders Database
 * [Passmedicine](https://www.passmedicine.com/ucat/) - UCAT Practice Questions
 * [UCAT Score](https://codepen.io/souramoo/full/OJMQzVm) - UCAT Score Converter
 * [r/medicalschoolanki](https://www.reddit.com/r/medicalschoolanki/) - Community for Medical Anki Cards
