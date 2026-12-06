@@ -895,6 +895,7 @@
 * [Musekit](https://github.com/Kwasow/Musekit) or [Tack](https://github.com/patzly/tack-android) - Tuning Fork / Metronome
 * [Ad Silence](https://github.com/aghontpi/ad-silence) - Mutes Ads on Music Platforms
 * [Fix My Speakers](https://fixmyspeakers.com/) - Eject Water from Phone Speakers
+* [SpeakerCure](https://speakercure.com/) - Eject Water & Dust from Phone Speakers
 
 ***
 
