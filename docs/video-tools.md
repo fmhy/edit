@@ -125,6 +125,7 @@
 * [VideoSmaller](https://www.videosmaller.com/) - Compress / 500MB
 * [YouCompress](https://www.youcompress.com/) - Compress / 500MB
 * [MP4Compress](https://www.mp4compress.com/) - Compress / 500MB
+* [OpenVideoCompressor](https://openvideocompressor.com/) - Compress / Local WebCodecs / No Upload / [GitHub](https://github.com/ken-fs/open-video-compressor)
 * [VERT](https://vert.sh/) - Converter / [Discord](https://discord.gg/8XXZ7TFFrK) / [GitHub](https://github.com/VERT-sh/VERT)
 * [Video Express Converter](https://vc.germanov.dev/)
 * [VideoConverter](https://www.movavi.com/video-converter/) - Converter
