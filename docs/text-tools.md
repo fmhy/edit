@@ -34,6 +34,7 @@
 * ⭐ **[Paster](https://paster.net/)** - Multi-Syntax / Markdown Support
 * ⭐ **[Katbin](https://katb.in/)** - Plain Text / [GitHub](https://github.com/sphericalkat/katbin)
 * [Text.is](https://text.is/) - Markdown Support
+* [⁠Linx](https://linx.sny.sh/paste) -  Markdown Support / Custom URLs / [GitHub](https://github.com/gabe565/linx-server)
 * [Bpaste](https://bpa.st/), [2](https://bpa.st/) - Multi-Syntax / Markdown Support / [GitHub](https://github.com/supakeen/pinnwand)
 * [snowbin](https://pastes.fmhy.net/), [2](https://paste.fmhy.net/) - Markdown Support / [GitHub](https://github.com/fmhy/snowbin)
 * [Pastebin.com](https://pastebin.com/) - Multi-Syntax / [Proxy](https://pastebinp.com/)
@@ -258,6 +259,7 @@
 * [tldraw](https://www.tldraw.com/) - Whiteboard
 * [DGM](https://app.dgmjs.dev/) - Whiteboard
 * [NotebookCast](https://www.notebookcast.com/) - Whiteboard
+* [Drawdy](https://drawdy.io/) - Whiteboard
 * [WebWhiteboard](https://webwhiteboard.com/) - Whiteboard
 * [Drawnix](https://drawnix.com/) - Whiteboard / [GitHub](https://github.com/plait-board/drawnix/blob/develop/README_en.md)
 * [WBO](https://wbo.ophir.dev/) - Whiteboard
