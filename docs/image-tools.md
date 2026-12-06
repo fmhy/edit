@@ -649,6 +649,7 @@
 * [Visual Center](https://javier.xyz/visual-center/) - Find the Visual Center of an Image
 * [BatchWatermark](https://watermarkimage.com/) - Watermark Images
 * [Unwatermark](https://unwatermark.ai/) - Watermark Removal
+* [RemoveGeminiWatermark](https://removegeminiwatermark.io/) - Open-Source Client-Side Gemini & Veo Watermark Remover / [GitHub](https://github.com/ACs-del/gemini-veo-watermark-remover)
 * [Glaze](https://glaze.cs.uchicago.edu/index.html) or [Nightshade](https://nightshade.cs.uchicago.edu/downloads.html) - Protect Digital Art from AI Copies
 * [JPEGMedic ARWE](https://www.jpegmedic.com/tools/jpegmedic-arwe/) - Ransomware-Encrypted Image Recovery Tool
 * [FaceFusion](https://github.com/facefusion/facefusion), [Swapface](https://swapface.org/) / [Discord](https://discord.com/invite/5yPew6Cy6a) or [FaceSwapVideo](https://faceswapvideo.io/) - Face Swapping
