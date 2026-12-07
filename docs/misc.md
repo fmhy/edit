@@ -1458,6 +1458,7 @@
 * [delphitools](https://delphi.tools/) - Social Media / Text / Image
 * [MajorGeeks Tools](https://tools.majorgeeks.com/) - Social Media / Text / Image / Code
 * [OmniTools](https://omnitools.app/) - Social Media / Text / Image / Code
+* [Web Redefine](https://webredefine.com/tools/) - PDF / Image / Text / Calculators
 * [⁠ToolKnit](https://toolknit.com/) - Image / Video / PDF / Audio / File
 * [⁠WebBrowserTools](https://webbrowsertools.com/) - Code / Text / Image
 * [IPVoid](https://www.ipvoid.com/) - Text / IP
