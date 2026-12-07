@@ -12,7 +12,7 @@
 
 * ↪️ **[Editing Software](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent/#wiki_.25BA_torrent_sites)** or [Keyflame](https://rentry.co/FMHYB64#keyflame) - Editing Software
 * ↪️ **[Android Editors](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_image_tools)**
-* ⭐ **[⁠Affinity](https://www.affinity.studio/)** / Windows, macOS / [Linux](https://github.com/ryzendew/Linux-Affinity-Installer) / [No Login Method](https://rentry.co/FMHYB64#affinity)
+* ⭐ **[⁠Affinity](https://www.affinity.studio/)** / Windows, macOS / [Linux](https://github.com/ryzendew/Linux-Affinity-Installer) / [No Login Method](https://rentry.co/FMHYB64#affinity) / [Discord](https://discord.com/invite/officialaffinity)
 * ⭐ **[GIMP](https://www.gimp.org/)** / Windows, macOS, Linux / [Photoshop UI](https://github.com/Diolinux/PhotoGIMP) / [Texture Synthesizer](https://github.com/bootchk/resynthesizer) / [Discord](https://discord.gg/kHBNw2B) / [Subreddit](https://www.reddit.com/r/GIMP/) / [GitLab](https://gitlab.gnome.org/GNOME/gimp)
 * ⭐ **[ImageMagick](https://imagemagick.org/)** / Windows, macOS, Linux, iOS / [Scripts](https://www.fmwconcepts.com/imagemagick/index.php) / [GitHub](https://github.com/imagemagick/imagemagick)
 * [⁠PaintFE](https://paintfe.com/) / Windows, macOS, Linux / [GitHub](https://github.com/kylejckson/PaintFE)
@@ -51,13 +51,13 @@
 ## ▷ Content Removers
 
 * ⭐ **[Rembg](https://github.com/danielgatis/rembg)** - Background Remover / Windows, macOS, Linux, Docker
+* ⭐ **[BGBYE](https://bgbye.io/)** - Background Remover / Web / [GitHub](https://github.com/MangoLion/bgbye)
 * [wipe.photos](https://wipe.photos/) or [HAMA](https://www.hama.app/) - Object Removers / Web
 * [⁠BG0](https://bg0.dev/) - Background Remover / Web / [GitHub](https://github.com/opencoredev/bg0)
 * [Pixelcut](https://www.pixelcut.ai/background-remover) - Background Remover / Web
 * [⁠BRIA RMBG 3.0](https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0) - Background Remover / Web
 * [Adobe Express Background Remover](https://www.adobe.com/express/feature/image/remove-background) - Background Remover / Web
 * [Cutout](https://scadavide55.github.io/cutout/) - Background Remover / Web / [GitHub](https://github.com/scadavide55/cutout)
-* [BG Bye](https://bgbye.io/) - Background Remover / Web / [GitHub](https://github.com/MangoLion/bgbye)
 * [⁠BrainDeadBackgroundRemover](https://github.com/BizaNator/BrainDeadBackgroundRemover) - Background Remover / Windows
 * [⁠OpenScissors](https://github.com/L-at-nnes/OpenScissors) - Background Remover / Windows, macOS, Linux
 * [Segment Anything](https://aidemos.meta.com/segment-anything) - Visual Segmentation / Web
@@ -89,6 +89,7 @@
 
 ## ▷ Image Effects
 
+* ↪️ **[ASCII Art](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_ascii_art)**
 * ⭐ **[⁠Grainrad](https://grainrad.com/)**, [PhotoFunia](https://photofunia.com/), [effect.app](https://effect.app/), [Mosh](https://moshpro.app/), [Polaroma](https://www.polaroma.online/), [⁠Tooooools](https://tooooools.app/) or [Image Mage](https://imagemageage.github.io/) - Image Effects / Filters
 * [⁠Image Glitcher](https://patorjk.com/image-glitcher/) or [glitch2](https://akx.github.io/glitch2/) - Glitch Images
 * [⁠Image95](https://image95.com/) - Retro Image Effects / Filters
@@ -171,7 +172,6 @@
 
 * 🌐 **[Awesome Pixel Art](https://github.com/Siilwyn/awesome-pixel-art)** - Pixel Art Resource Index
 * ↪️ **[Pixel Art Animation](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video-tools#wiki_.25B7_animation_tools)**
-* ↪️ **[ASCII Art](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools#wiki_.25B7_ascii_art)**
 * ⭐ **[Aseprite](https://github.com/aseprite/aseprite)** - Pixel Art Editor / Windows, macOS, Linux / [Guide](https://youtu.be/Z4Enx-Nb43E)
 * ⭐ **[LibreSprite](https://libresprite.github.io/)** - Pixel Art Editor / Windows, macOS, Linux / [GitHub](https://github.com/LibreSprite/LibreSprite)
 * ⭐ **[Piskel](https://www.piskelapp.com/)** - Pixel Art Editor / Web
@@ -205,7 +205,7 @@
 
 * ⭐ **[Gifski](https://gif.ski/)** - GIF Encoder / Windows, macOS, Linux / [GitHub](https://github.com/ImageOptim/gifski)
 * ⭐ **[EZGif](https://ezgif.com/)**, [⁠Klipy](https://klipy.com/create/gif-maker/) or [GIFnText](https://www.gifntext.com/) - GIF Generators / Web
-* [⁠3D Gif Maker](https://www.3dgifmaker.com/) - Online GIF Tools / [Discord](https://discord.com/invite/8EF3X7jQaP)
+* [⁠GIFBloom](https://gifbloom.com/tools) or [⁠3D Gif Maker](https://www.3dgifmaker.com/) / [Discord](https://discord.com/invite/8EF3X7jQaP) - Online GIF Tools
 * [⁠PicMix](https://www.picmix.com/) - Glitter Style GIF Creator
 * [Gifsicle](http://www.lcdf.org/gifsicle/) - GIF Generator / Windows, macOS, Linux / [GitHub](https://github.com/kohler/gifsicle)
 * [Giphy](https://giphy.com/), [Tenor](https://tenor.com/), [Gifer](https://gifer.com/en), [GIFVibe](https://gifvibe.com/), [GifCities](https://gifcities.org/), [Animations](https://bleuje.com/animationsite/) or [GIFBin](https://gifbin.com/) - View / Download GIFs
@@ -326,6 +326,7 @@
 * [⁠ShareTextures](https://www.sharetextures.com/) - Textures
 * [⁠VasTexture](https://sites.google.com/view/infinitexture/) - Textures
 * [TextureCan](https://www.texturecan.com/) - Textures
+* [⁠PBRPX](https://library.pbrpx.com/asset?category=995) - Textures
 * [TexturesForFree](https://texturesforfree.com/) - Textures
 * [texture4photoshop](https://t.me/texture4photoshop) - Textures
 * [MatLib](https://matlib.gpuopen.com/main/materials/all) - Textures
@@ -529,11 +530,11 @@
 
 # ► 3D Models
 
-* ⭐ **[Thingiverse](https://www.thingiverse.com/)** - Share / Download 3D Models
+* ⭐ **[Thingiverse](https://www.thingiverse.com/)** or [Open3DLab](https://open3dlab.com/) - Share / Download 3D Models
 * ⭐ **[Printables](https://www.printables.com/)** - Find Practical 3D Models Ready for Printing
-* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models) or [3dsky](https://3dsky.org/) - Download 3D Models
+* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/) / [GLB / FBX Export](https://greasyfork.org/scripts/600578), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models), [Raw Catalog](https://rawcatalog.com/) or [3dsky](https://3dsky.org/) - Download 3D Models
 * [Cults](https://cults3d.com/), [Thangs](https://thangs.com/), [MakerWorld](https://makerworld.com/) or [Pinshape](https://pinshape.com/) - Printable 3D Models / Requires Sign-Up
-* [⁠3DSearch](https://3dsearch.net/) / [Discord](https://discord.gg/BEYvDKEGkT), [⁠PrintWhat](https://printwhat.app/), [⁠3D Assets](https://3dassets.one/) or [STLFinder](https://www.stlfinder.com/) - Multi-Site 3D Model Search
+* [⁠3DSearch](https://3dsearch.net/) / [Discord](https://discord.gg/BEYvDKEGkT), [⁠3Dmdb](https://3dmdb.com/?free=True), [⁠PrintWhat](https://printwhat.app/), [⁠3D Assets](https://3dassets.one/) or [STLFinder](https://www.stlfinder.com/) - Multi-Site 3D Model Search
 * [3D Warehouse](https://3dwarehouse.sketchup.com/) - 3D Models Compatible with SketchUp / Requires Sign-Up
 * [Pack 3D Models](https://p3dm.ru/) - Vehicle / Character 3D Models
 * [Figurosity](https://figurosity.com/) - Human 3D Models
@@ -724,7 +725,7 @@
 
 * ⭐ **[tesseract](https://github.com/tesseract-ocr/tesseract)** - CLI OCR / Windows, macOS, Linux
 * ⭐ **[⁠NormCap](https://dynobo.github.io/normcap/)** / Windows, macOS, Linux / [GitHub](https://github.com/dynobo/normcap)
-* ⭐ **[Text Grab](https://github.com/TheJoeFin/Text-Grab)** - Minimal OCR Tool / Windows
+* ⭐ **[Text Grab](https://textgrab.net/)** - Minimal OCR Tool / Windows / [GitHub](https://github.com/TheJoeFin/Text-Grab)
 * ⭐ **[i2ocr](https://www.i2ocr.com/)** / Web
 * [gImageReader](https://github.com/manisandro/gImageReader) / Windows, Linux
 * [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR/blob/main/README_en.md) / Windows, Linux / [Alt Engines](https://github.com/hiroi-sora/Umi-OCR_plugins/)
@@ -745,6 +746,7 @@
 * ⭐ **[JPEGView](https://github.com/KrokusPokus/JPEGView_L)** / Windows
 * [⁠Zeiger](https://zeigerviewer.com/) / Windows, macOS
 * [QuickView](https://quickview.viiv.top/) / Windows / [GitHub](https://github.com/justnullname/QuickView)
+* [⁠Fly Photos](https://github.com/riyasy/FlyPhotos) / Windows
 * [FastStone](https://www.faststone.org/index.htm) / Windows
 * [XnView MP](https://www.xnview.com/en/xnview/) / Windows, macOS, Linux
 * [Image Eye](https://www.fmjsoft.com/imageeye.html) / Windows
@@ -757,7 +759,6 @@
 * [PicView](https://picview.org/) / Windows, macOS
 * [Diffractor](https://www.diffractor.com/) / Windows / [GitHub](https://github.com/diffractor/diffractor)
 * [G'MIC](https://gmic.eu/) / Windows, Linux
-* [⁠FlyPhotos](https://github.com/riyasy/FlyPhotos) / Windows
 * [PhotoQt](https://photoqt.org/) / Windows, Linux / [GitHub](https://github.com/luspi/photoqt)
 * [ImagefanReloaded](https://github.com/mihnea-radulescu/imagefanreloaded) / Windows, Linux
 * [⁠Imagine](https://www.nyam.pe.kr/dev/imagine/) / Windows
@@ -822,9 +823,9 @@
 * ⭐ **[Catbox](https://catbox.moe/)** - 200MB / Forever / [Proxy](https://fatbox.moe/) / [ShareX Config](https://files.catbox.moe/w4ztcf.sxcu) / [Tools / Extensions](https://catbox.moe/tools.php)
 * [sxcu.net](https://sxcu.net/) - Free ShareX Uploader Service / 95MB / N/A
 * [FreeImage.Host](https://freeimage.host/) - 64MB (128MB W/ Account) / Forever
+* [YourImageShare](https://yourimageshare.com/) - 200MB / Forever
 * [i](https://tikolu.net/i/) - 8MB / Forever
-* [IMGPile](https://imgpile.com/) - 100MB / Forever
-* [YourImageShare](https://yourimageshare.com/) - 100MB / Forever
+* [IMGPile](https://imgpile.com/) - 97MB / Forever
 * [GIFYU](https://gifyu.com/) - 50MB (100MB w/ Account) / Forever
 * [ThumbSnap](https://thumbsnap.com/) - 48MB / Forever
 * [⁠AnonPic](https://anonpic.net/) - 32MB / Forever
@@ -833,7 +834,7 @@
 * [Lutim](https://lutim.ggc-project.de/) - Forever
 * [⁠Img Fish](https://img.fish/) - 95MB / Forever
 * [imgbox](https://imgbox.com/) - 10MB / Forever
-* [Pikky](https://pikky.net/) - 20MB / Forever
+* [Pikky](https://pikky.net/) - 19.5MB / Forever
 * [⁠Lightshot](https://prnt.sc/) - Forever
 * [imagebam](https://www.imagebam.com/) - 20MB / Forever
 * [imagevenue](https://www.imagevenue.com/) - 20MB / Forever
@@ -847,10 +848,11 @@
 * ⭐ **[ShareX](https://getsharex.com/)** - Screenshot & Screen Recorder Tool / Windows / [Image Hosts](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/image-tools/#wiki_.25B7_image_hosts) / [File Manager](https://xbackbone.app/) / [Discord](https://discord.com/invite/ShareX) / [GitHub](https://github.com/ShareX/ShareX)
 * ⭐ **[Flameshot](https://flameshot.org/)** / Windows, macOS, Linux / [GitHub](https://github.com/flameshot-org/flameshot)
 * ⭐ **[Zipline](https://zipline.diced.sh/)** - Self-Hosted ShareX Server / [GitHub](https://github.com/diced/zipline)
-* [Greenshot](https://getgreenshot.org/) / Windows, macOS / [GitHub](https://github.com/greenshot/greenshot)
+* [Greenshot](https://getgreenshot.org/) / Windows / [GitHub](https://github.com/greenshot/greenshot)
 * [KSnip](https://github.com/ksnip/ksnip) / Windows, macOS, Linux
 * [FuseBase Capture](https://thefusebase.com/screenshot) - Chrome-based Extension
 * [PixpinApp](https://pixpin.cn/) / Windows, macOS
+* [⁠ApexShot](https://apexshot.org/) / Windows, Linux / [GitHub](https://github.com/apex-shot/apexshot)
 * [ScreenshotX](https://screenshotx.com/) / Windows
 * [⁠Pilko](https://pilko.studio/) - Video Frame Capture Tool
 * [VideoToJPG](https://videotojpg.com/) - Video Frame Extraction / [Discord](https://discord.com/invite/PjJUPzrkRM)
@@ -919,7 +921,7 @@
 * [exiftool](https://exiftool.org/) / [GUI](https://github.com/FrankBijnen/ExifToolGui/) / [GitHub](https://github.com/exiftool/exiftool), [EXIFRemove](https://www.exifremove.com/), [scrambled-exif](https://gitlab.com/juanitobananas/scrambled-exif), [MetaEditor](https://metaeditor.picvario.com/), [Metadata-Remover](https://github.com/Anish-M-code/Metadata-Remover), [adarsus](https://www.adarsus.com/en/remove-metadata-online-document-image-video/) or [VerExif](https://www.verexif.com/en/) - Remove Meta / EXIF Data
 * [Pic2Map](https://www.pic2map.com/) - Image EXIF data viewer with GPS support
 * [TheExifer](https://www.thexifer.net/), [Photini](https://github.com/jim-easterbrook/Photini) or [ColorPilot](https://www.colorpilot.com/exif.html) - Image EXIF Data Editors
-* [Picarta](https://picarta.ai/) / [Discord](https://discord.gg/g5BAd2UFbs) or [GeoSpy](https://geospy.net/) - Image Geolocation / Location Estimation
+* [Picarta](https://picarta.ai/) / [Discord](https://discord.gg/g5BAd2UFbs), [Wherepix](https://wherepix.app/) or [GeoSpy](https://geospy.net/) - Image Geolocation Tools
 * [Image Identification Project](https://www.imageidentify.com/) - Image Identification Tool
 * [StegOnline](https://georgeom.net/StegOnline/upload), [OpenStego](https://www.openstego.com/), [OpenPuff](https://embeddedsw.net/OpenPuff_Steganography_Home.html), [stegano](https://bztsrc.gitlab.io/stegano/), [hide-text](https://all-tools.github.io/hide-text-in-image/) or [stegpy](https://github.com/izcoser/stegpy) - Images Steganography Tools
 * [Aperisolve](https://aperisolve.fr/) / [2](https://www.aperisolve.com/) or [stegextract](https://github.com/evyatarmeged/stegextract) - Steganography Analysis Tool

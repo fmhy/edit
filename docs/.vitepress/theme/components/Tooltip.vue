@@ -84,6 +84,13 @@ const triggers = computed(() => (isHoverable.value ? ['hover'] : ['click']))
 .tooltip-content {
   padding: 16px;
   overflow-y: auto;
+
+  @media (pointer: fine) {
+    &::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+  }
 }
 
 .tooltip-title {
@@ -119,5 +126,6 @@ const triggers = computed(() => (isHoverable.value ? ['hover'] : ['click']))
   box-shadow: none !important;
   border: none !important;
   padding: 0 !important;
+  overflow: visible !important;
 }
 </style>

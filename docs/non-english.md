@@ -145,6 +145,7 @@
 * [BGTVI](https://bgtvi.com/) - TV / Sub / Dub / 720p
 * [BGESTV](https://bgestv.com) - TV / Sub / Dub / 720p
 * [Seir Sanduk](https://seirsanduk.online/) - Live TV
+* [⁠GledaiTV](https://gledaitv.online/) - Live TV
 
 ## ▷ Reading
 
@@ -156,7 +157,7 @@
 
 * 🌐 **[heji](https://233heji.com/)** or [bajins](https://www.bajins.com/) - Chinese Sites / Tools Indexes
 * 🌐 **[Awesome GitHub Repo](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo)** - Programming Resources Index
-* 🌐 **[RecTG](https://github.com/jackhawks/rectg)** - Chinese Telegram Groups / Bots
+* 🌐 **[RecTG](https://www.rectg.com/)** - Chinese Telegram Groups / Bots / [GitHub](https://github.com/jackhawks/rectg)
 * [Linux Do](https://linux.do/) - AI, Tech and Linux Forum
 * [⁠Arch Linux Concise Guide](https://arch.icekylin.online/) or [⁠ArchlinuxCN](https://archlinuxcn.org/) - Arch Linux Guides
 * [Diaosi Forum](https://assbbs.com/) - Piracy Discussion Forum
@@ -567,7 +568,7 @@
 * ⭐ **[Movie2k](https://movie2k.cx/)** - Movies / TV / Dub
 * ⭐ **[FilmPalast](https://filmpalast.to)** - Movies / TV / Dub / 720p
 * [Kinoking](https://kinoking.cc/) - Movies / TV / Anime / Dub / 1080p
-* [flixfilmplus](https://flixfilmplus.de/) - Movies / TV / Anime / Requires Sign-Up
+* [flixfilmplus](https://flixfilmplus.de/) - Movies / TV / Anime
 * [Filmo](https://filmo.to/) - Movies / TV / Anime / 720p / [Mirrors](https://filmo.domains/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Discord](https://discord.gg/MadMF7xb5q)
 * [megakino3](https://megakino20.com/) - Movies / TV / Anime
@@ -756,6 +757,7 @@
 * [⁠MX Player on Prime](https://www.primevideo.com/collection/streamfree?tr=in) - Movies / TV / Free w/ Ads
 * [IndianCine](https://indiancine.ma/) - Indian Short / Classic Movies
 * [⁠Anixo](https://anixohindi.cc/) - Anime
+* [⁠AniDisk](https://anidisk.org/) - Anime
 * [⁠Anime Sky](https://animesky.app/) - Anime
 * [1XAnime](https://1xanimes.com/) - Anime / [Telegram](https://t.me/onexanimes)
 * [Aniflix](https://aniflix.uno/) - Anime / [Telegram](https://t.me/Aniflix_Anime_Requests)
@@ -1246,6 +1248,7 @@
 * [luminsangelsseriale](https://luminsangelsseriale.com/) - Movies / TV
 * [DozaAnimată](https://www.dozaanimata.net/) - Anime / Cartoons / Sub / Dub / 720p
 * [Cool TV Online](https://www.cool-etv.net/) - Live TV / Sports
+* [⁠TvTun](https://tvtun.com/) - Live TV
 * [Subs.ro](https://subs.ro/), [Subtitrari](https://www.subtitrari-noi.ro/) or [Titrari](https://www.titrari.ro/) - Subtitles
 
 ***
@@ -1474,7 +1477,7 @@
 ## ▷ Torrenting / Torrentear
 
 * ⭐ **[MejorTorrent](https://www46.mejortorrent.eu/)** - Movies / TV / Documentaries / Castilian / [Status](https://privtr.ee/@mejortorrent)
-* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Movies / TV / Documentaries / Castilian / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Status](https://privtr.ee/@dontorrent) / [Telegram](https://t.me/s/DonTorrent)
+* [DonTorrent](https://dontorrent.moi/), [2](https://donproxies.com/) - Movies / TV / Documentaries / Castilian / [.onion](https://dontorufwmbqhnoe2wvko5ynis6axf7bqod6wkmdvxmjyek64tantlqd.onion/) / [Status](https://privtr.ee/@dontorrent)
 * [EliteTorrent](https://www.elitetorrent.com/) - Movies / TV
 * [Wolfmax4k](https://wolfmax4k.com/) - Movies / TV / 4K / 1080p
 * [CalidadTorrent](https://calidadtorrent.com/) - Movies / TV / Documentaries / Casti
@@ -1499,7 +1502,7 @@
 * [LaMovie](https://lamovie.org/) - Movies / TV / Anime / [Telegram](https://t.me/centrodeactividades)
 * [hackstore2](https://hackstore2.com/) - Movies / TV
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Status](https://rentry.co/aetherdomains) / [Discord](https://discord.gg/MadMF7xb5q)
-* [Cinezo](https://www.cinezo.st/) - Movies / TV / Anime / Auto-Next / Watch Parties / [Discord](https://discord.gg/yWWKfMbtm3)
+* [Cinezo](https://www.cinezo.st/) - Movies / TV / Anime / Auto-Next / Watch Parties
 * [RaroVHS](https://www.rarovhs.com/) - Rare Spanish Content
 * [PelisPedia](https://pelispedia.mov/) - Movies / TV / Latino
 * [⁠CompucaliTV](https://compucalitv.lol/) - Movies / TV / [Telegram](https://t.me/compucalitv_peliculas)
@@ -1610,6 +1613,21 @@
 
 ***
 
+# ► Serbian
+
+## ▷ Downloading
+
+* [BalkanDownload](https://balkandownload.org/) - Video / Audio / Games / Books / Comics
+
+## ▷ Streaming
+
+* [animesrbija](https://www.animesrbija.com/) - Anime
+* [Anime Balkan](https://animebalkan.org/) - Anime / 1080p
+* [gledajcrtace](https://www.gledajcrtace.rs/) - Dubbed Cartoons
+* [⁠RTS Planeta](https://rtsplaneta.rs/) - Free w/ Ads
+
+***
+
 # ► Swedish / Svenska
 
 * [Eniro](https://www.eniro.se/) - Search
@@ -1655,11 +1673,9 @@
 * ⭐ **[OpenAnime](https://openani.me/)** - Anime / Region Locked
 * ⭐ **[AnimeciX](https://animecix.tv/)** - Anime / Region Locked
 * [Dizilla](https://dizilla.la/), [2](https://selcukflix.app/), [3](https://asyawatch.com/) - Movies / TV / Sub / Dub / 1080p / Region Locked
-* [Yabancıdizi](https://yabancidizi.news/) - Movies / TV / Sub / Dub / 1080p
 * [kultfilmler](https://kultfilmler.net/) - Movies / TV / Anime
 * [Diziyou](https://www.diziyou.one/) - TV / Sub / Dub / 1080p
-* [Dizibox](https://www.dizibox.live/) - TV / Sub / 1080p
-* [Jet Film izle](https://jetfilmizle.app/) - Movies / Requires VPN
+* [Dizibox](https://www.dizibox.live/), [2](https://yabancidizi.news/) - TV / Sub / 1080p
 * [Turkish123](https://turkish123.wtf/) or [Yoturkish](https://yoturkish.to/) - Turkish TV w/ Eng Subs
 * [WebDramaTurkey](https://webdramaturkey2.com/) - Asian Drama
 * [⁠AniHub](https://anihub.com.tr/) - Anime / Region Locked
@@ -1752,7 +1768,7 @@
 * [NGUỒN C](https://phim.nguonc.com/) - Movies / TV / Anime / Sub / Dub / 1080p / [Telegram](https://t.me/+nGQkkhEvZuk5MGI1)
 * [⁠Trạm Phim](https://tramphim.beer/) - Movies / TV / Anime / Sub / Dub / 1080p / 4K / [Threads](https://www.threads.com/@tram_phim) / [Telegram](https://t.me/tramphimorgTV)
 * [AnimeTVN](https://animetvn.gay/) - Anime / Chinese Animation / Sub / 1080p
-* [AnimeVietsub](https://animevietsub.zone/) - Anime / Chinese Animation / Sub / 1080p / [Telegram](https://t.me/animevietsub)
+* [AnimeVietsub](https://animevietsub.zone/) - Anime / Chinese Animation / Sub / 1080p / Geoblocked / [Telegram](https://t.me/animevietsub)
 * [⁠XemTV](https://hd1.xemtv.net/) - Live TV / 720p
 * [HCMUT ⁠Courseware](https://www.hcmut-courseware.org/courses) - Unofficial HCMUT Courses
 
@@ -1823,9 +1839,6 @@
 * [Nasjonalbiblioteket](https://www.nb.no/en/digitizing-at-the-national-library/) - Norwegian / Books / Journals / Magazines / Maps / Music Sheets
 * [Tegnordbok](https://www.minetegn.no/Tegnordbok-2016/) - Norwegian Sign Language Dictionary
 * [Play RTR](https://www.rtr.ch/play/tv) - Romansh / Free w/ Ads Streaming
-* [animesrbija](https://www.animesrbija.com/) - Serbian / Streaming / Anime
-* [Anime Balkan](https://animebalkan.org/) - Serbian / Streaming / Anime / 1080p
-* [gledajcrtace](https://www.gledajcrtace.rs/) - Serbian / Dubbed Cartoons
 * [Singapore Sign](https://blogs.ntu.edu.sg/sgslsignbank/) - Singapore Sign Language Dictionary
 * [subsl](https://subsl.top/) - Sinhalese / Streaming / Movies / TV / Anime
 * [zoom.lk](https://zoom.lk/) or [Cineru.lk](https://cineru.lk/) - Sinhalese / Subtitles

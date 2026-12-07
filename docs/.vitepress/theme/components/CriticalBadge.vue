@@ -132,12 +132,19 @@ onMounted(() => {
   background: var(--vp-c-bg);
   border: 1px solid var(--fmhy-note-icon-warning);
   border-radius: 12px;
-  box-shadow: var(--vp-shadow-3);
+  box-shadow: var(--fmhy-tooltip-shadow, var(--vp-shadow-3));
 }
 
 .critical-popover-content {
   padding: 16px;
   overflow-y: auto;
+
+  @media (pointer: fine) {
+    &::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+  }
 }
 
 .critical-popover-title {

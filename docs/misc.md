@@ -7,7 +7,7 @@
 # ► Indexes
 
 * 🌐 **[Awesome List Index](https://awesome.ecosyste.ms/) / [GitHub](https://github.com/sindresorhus/awesome), [GitHub Topics](https://github.com/topics/awesome)** / [2](https://github.com/topics/awesome-list) - All Awesome Lists
-* 🌐 **[Lists](https://github.com/jnv/lists)** - List of Lists Index
+* 🌐 **[Lists](https://jnv.github.io/lists/)** - List of Lists Index / [GitHub](https://github.com/jnv/lists)
 * ↪️ **[AI Indexes](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/ai#wiki_.25BA_ai_indexes)**
 * ↪️ **[Privacy Indexes](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25B7_privacy_guides_.2F_indexes)**
 * ⭐ **[r/PiratedGames Megathread](https://rentry.org/pgames)** - Game Site Index / [Discord](https://discord.gg/dZWwhUy)
@@ -52,7 +52,6 @@
 
 * [Active GitHub Forks](https://techgaun.github.io/active-forks/) - Active Fork Index
 * [Lovely Forks](https://github.com/musically-ut/lovely-forks) - Fork Repo Index
-* [OSS Insight](https://ossinsight.io/) - Project Index
 * [sourcehut](https://sr.ht/) - Project Index
 * [Awesome Made by Brazilians](https://github.com/felipefialho/awesome-made-by-brazilians) - Project Index
 * [Awesome Opensource Apps](https://github.com/unicodeveloper/awesome-opensource-apps) - Project Index
@@ -65,7 +64,7 @@
 
 ## ▷ Frontend / Service Hosts
 
-* 🌐 **[⁠Delightful Libre Hosters](https://codeberg.org/jonatasbaldin/delightful-libre-hosters)** - Index of FOSS Service Hosts
+* 🌐 **[⁠Delightful Libre Hosters](https://codeberg.org/jonatasbaldin/delightful-libre-hosters)** or [⁠Surge Indexes](https://cordoba.codeberg.page/surge/public-hosting.html) / [Source Code](https://codeberg.org/Cordoba/surge) - Indexes of FOSS Service Hosts
 * ⭐ **[Disroot](https://disroot.org/en/services)**
 * [Hoffnung für die Zukunft](https://hoffnungfuerdiezukunft.net/), [2](https://evilasswebsite.com/)
 * [⁠Radical Servers](https://help.riseup.net/en/security/resources/radical-servers)
@@ -220,7 +219,7 @@
 * [Wikibook Recipes](https://wikibooks.org/wiki/Category:Cookbook) - Recipe Wiki
 * [Epicurious](https://www.epicurious.com/) - Recipe Search / Index
 * [PublicDomainRecipes](https://publicdomainrecipes.com/) - Recipe Search / [GitHub](https://github.com/ronaldl29/public-domain-recipes)
-* [Recipe Search](https://recipe-search.typesense.org/) - Recipe Search
+* [Recipe Search](https://recipe-search.typesense.org/) - Recipe Search / [GitHub](https://github.com/typesense/showcase-recipe-search)
 * [Hari Recipes](https://hari.recipes/) - Recipe Search
 * [⁠Delicious Recipes](https://www.gzrecipes.com/en/) - Recipe Search
 * [KitchenAid](https://www.kitchenaid.com/recipes.html) - Recipe Search
@@ -368,7 +367,7 @@
 * [dropkickd](https://dropkickd.com/) - Rate / Track Wrestling Events
 * [CageMatch](https://www.cagematch.net/) - Wrestling Promotion Database
 * [⁠FotMob](https://www.fotmob.com/) - Football Stats Platform
-* [⁠MatchSimulator](https://matchsimulator.com/) - Football League Simulator
+* [⁠MatchSimulator](https://matchsimulator.com/) - Football League Simulator / [Discord](https://discord.gg/nvtZUQ8aVT)
 * [HatTrick](https://www.hattrick.org/) - Multiplayer Football League Manager
 * [⁠Futez](https://www.futez.com.br/) - Rate / Review Football Matches
 * [⁠raceweek.io](https://raceweek.io/) - Motorsports Calendar
@@ -694,8 +693,8 @@
 ## ▷ Aggregators
 
 * ↪️ **[RSS Readers](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools#wiki_.25B7_rss_readers)**
+* ⭐ **[Kagi News](https://news.kagi.com/)** - Aggregator / Summaries / [GitHub](https://github.com/kagisearch/kite-public)
 * [QotNews](https://news.t0.vc/) - Hacker News / Reddit / Lobsters / Tildes
-* [Kagi News](https://news.kagi.com/) - Aggregator / Summaries / [GitHub](https://github.com/kagisearch/kite-public)
 * [NewsMinimalist](https://www.newsminimalist.com/) - Aggregator / Summaries
 * [⁠Particle](https://particle.news/) - Aggregator / Summaries
 * [Spike News](https://readspike.com/), [2](https://spike.news/)
@@ -906,6 +905,7 @@
 ## ▷ Detoxing / Sobriety
 
 * ⭐ **[r/NoSurf](https://www.reddit.com/r/nosurf/wiki/index)** - Digital Detox Community / [Discord](https://discord.com/invite/QFhXt2F)
+* [⁠End Overdose](https://endoverdose.net/courses/) - Opioid Overdose Prevention & Response Courses
 * [Farhan](https://github.com/tahaak67/Farhan), [LockMeOut](https://play.google.com/store/apps/details?id=vikesh.dass.lockmeout), [DetoxDroid](https://github.com/flxapps/DetoxDroid) or [StopScroll](https://play.google.com/store/apps/details?id=com.noscroll.antiscroll) - Control Phone Addiction
 * [Sobriety](https://github.com/KiARC/Sobriety) - Sobriety Tracker
 * [I Am Sober](https://iamsober.com/en/site/home) - Sobriety Tracker / Community
@@ -1028,8 +1028,8 @@
 ## ▷ Tech Jobs
 
 * 🌐 **[30-sec](https://30secondsofinterviews.org/)** - Tech Interview Questions Indexes
-* 🌐 **[Summer 2026 Internships](https://github.com/SimplifyJobs/Summer2026-Internships)** - Tech Internships List / [Notifications](https://swelist.com/)
-* 🌐 **[TheRemoteFreelancer](https://github.com/engineerapart/TheRemoteFreelancer)** - Remote Tech Jobs Index
+* 🌐 **[Summer 2026 Internships](https://swelist.com/)** - Tech Internships List / [Notifications](https://swelist.com/) / [GitHub](https://github.com/SimplifyJobs/Summer2026-Internships)
+* 🌐 **[TheRemoteFreelancer](https://theremotefreelancer.com/)** - Remote Tech Jobs Index / [GitHub](https://github.com/engineerapart/TheRemoteFreelancer)
 * ↪️ **[Learn Programming](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu/#wiki_.25BA_developer_learning)**
 * ↪️ **[Learn Computer Science](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu/#wiki_.25B7_computer_science)**
 * ⭐ **[Tech Interview Handbook](https://www.techinterviewhandbook.org/software-engineering-interview-guide/)** or [Frontend Interview Handbook](https://www.frontendinterviewhandbook.com/) - Interview Handbooks / [GitHub](https://github.com/yangshun/)
@@ -1217,7 +1217,7 @@
 * [Technical City](https://technical.city/) - Tech / Hardware Comparisons
 * [Techspecs](https://techspecs.io/) - Tech / Hardware Comparisons
 * [ComparisonTabl.es](https://comparisontabl.es/) - Compare E-Readers, Phones, Speakers, etc.
-* [⁠r/HTBuyingGuides](https://www.reddit.com/r/HTBuyingGuides/) - Home Theater Buying Guides
+* [⁠AVS Forum](https://www.avsforum.com/) or [⁠r/HTBuyingGuides](https://www.reddit.com/r/HTBuyingGuides/) - Home Theater Communities / Reviews
 * [VRcompare](https://vr-compare.com/) - VR & AR Headset Comparisons
 * [⁠The Great MicroSD Card Survey](https://www.bahjeez.com/the-great-microsd-card-survey/) - MicroSD Tests / Comparisons
 * [DrawTab](https://docs.sevenpens.com/drawtab) - Drawing Tablet Info / Wiki
@@ -1408,7 +1408,6 @@
 * ↪️ **[Data Visualization](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_data_visualization_tools)**
 * ↪️ **[Polling Sites](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_poll_sites)**
 * ⭐ **[endoflife.date](https://endoflife.date/)** - Tool / Tech End of Life Index
-* [Don't Call The Police](https://dontcallthepolice.com/) - Alternative Crisis Response / Police Alternatives
 * [RANDOM](https://www.random.org/), [The One Generator](https://theonegenerator.com/) or [getrandomgenerator](https://getrandomgenerator.com/) - Random Generators
 * [Versus](https://versus.com/), [SocialCompare](https://socialcompare.com/en) or [Diffen](https://www.diffen.com/) - Compare Anything
 * [Compare Sizes](https://comparesizes.com/) or [⁠SizeR.jp](https://sizer.jp/) - Compare Sizes of Anything
@@ -1417,7 +1416,7 @@
 * [Paper Sizes](https://papersizes.io/) - Common Paper Sizes
 * [wttr](https://wttr.in/) - Simple / Minimal Weather / [GitHub](https://github.com/chubin/wttr.in)
 * [⁠RetroCast Now](https://weather.com/retro/), [WeatherStar 4000+](https://weatherstar.netbymatt.com/) / [2](https://weatherstar.dev/) / [International](https://mwood77.github.io/ws4kp-international/), [WeatherStar 80's](https://weatherstar3000.netbymatt.com/) or [WeatherScan](https://weatherscan.net/) - Retro Style Weather / [GitHub](https://github.com/MistWeatherMedia/)
-* [SpinWheelPlus](https://spinwheelplus.com/), [SpinTheWheel](https://spinthewheelweb.com/), [SpinTheWheel](https://spinthewheel.io/), [SpinTheWheel](https://spinthewheel.net/) or [Wheel of Names](https://wheelofnames.com/) - Wheel Randomizers / Spinners
+* [SpinWheelPlus](https://spinwheelplus.com/), [SpinTheWheel](https://spinthewheelweb.com/), [SpinTheWheel](https://spinthewheel.io/), [spinthewheel](https://spinthewheel.app/), [SpinTheWheel](https://spinthewheel.net/) or [Wheel of Names](https://wheelofnames.com/) - Wheel Randomizers / Spinners
 * [⁠Date Night Questions](https://www.datenightquestions.com/) - Friend / Date Q&A Cards
 * [SurveyHeart](https://surveyheart.com/) - Survey Creators
 * [Label Studio](https://labelstud.io/) or [Cvat](https://www.cvat.ai/) - Data Organizing Tools
@@ -1444,6 +1443,7 @@
 * ⭐ **[TinyWow](https://tinywow.com/)** - Text / Image / PDF / File
 * ⭐ **[⁠HeyTools](https://heytools.app/)** - Text / PDF / Image / Code
 * ⭐ **[PineTools](https://pinetools.com/)** - Text / Multimedia / Colors / Code
+* [⁠Jellykit](https://jellykit.site/) - Image / Text / Code / PDF
 * [⁠Ou0.cc](https://ou0.cc/) - Text / Social Media / Code / Multimedia
 * [GoOnlineTools](https://goonlinetools.com/) - Text / Encode-Decode / Code / Random / Image
 * [⁠99Tools](https://99tools.net/) - Text / Encode-Decode / Code / Random / Image
@@ -1611,6 +1611,7 @@
 * [Random Comic Generator 3.0](https://explosm.net/rcg) - Explosm Random Comic Generator
 * [Pulp-O-Mizer](https://thrilling-tales.webomator.com/derange-o-lab/pulp-o-mizer/pulp-o-mizer.html) - Vintage Magazine Cover Generator
 * [Chris Shier](https://www.csh.bz/) - Canvas Animations / GIFs
+* [⁠Banner Depot 2000](https://www.banner-depot-2000.net/) - 90s-Early 2000s Web Ad Banner Archive
 * [r/Place Atlas](https://place-atlas.stefanocoding.me/) - r/Place Info
 * [LameBook](https://www.lamebook.com/) - Funny Facebook Statuses
 * [Kittenwar!](https://www.kittenwar.com/) - Rate Kittens
@@ -1664,6 +1665,34 @@
 
 ***
 
+## ▷ Music / Audio
+
+* [danielx](https://danielx.net/composer/) or [AMS](https://flyx.org/ams/) - Mario Paint Composer Ports / [Archive](https://archive.org/details/mariopaintcomposer_201609)
+* [⁠Beat Battle](https://beat-battle.net/) - Browser Beat Battle Game
+* [⁠Gesture Synth](https://gesturesynth.com/) - Interactive Gesture-Based Audio Synth
+* [Typatone](https://www.typatone.com/) - Play Music by Typing
+* [Blossom](https://blossom.alexbainter.com/) - Create Sounds via Clicks
+* [Drawing Garden](https://drawing.garden/) - Create Sounds via Mouse Movement
+* [Fractal Sound Explorer](https://codeparade.itch.io/fractal-sound-explorer) - Create Sounds via Fractals
+* [Corruption Loops](https://corruptionloops.alexbainter.com/) - Generative Unique Ambient Music
+* [Abundant Music](https://pernyblom.github.io/abundant-music/) - Procedural Music Editor
+* [⁠BlokDust 2](https://blokdust.funputs.com/) - Build Instruments & Self-Playing Music
+* [typedrummer](http://typedrummer.com/) - Drum by Typing
+* [Soundscape](https://soundscape.world/) - Soundscape Builder / Visualizer
+* [MikuTap](https://aidn.jp/mikutap/) - Click to Make Sounds / Graphics
+* [Patatap](https://www.patatap.com/) - Type to Create Melodies / Moving Shapes
+* [Touch Pianist](http://touchpianist.com/) - Magical Piano App
+* [A.I. DUET](https://experiments.withgoogle.com/ai/ai-duet/view/) - AI Piano Duet
+* [Pianos.pub](https://pianos.pub/) - Find Public Pianos
+* [Pianoverse](https://pianoverse.net/) or [MultiplayerPiano](https://multiplayerpiano.com/) - Multiplayer Piano
+* [Viola the Bird](https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp) - Browser Cello
+* [DJ Phonetic](https://djphonetic.brianfoo.com/) - Historical Speech Beatboxing
+* [bongo.cat](https://bongo.cat/) - Become Bongo Cat
+* [ambient.garden](https://ambient.garden/) - 3D Audio Landscape
+* [audio visual generator](https://fredericbriolet.com/avg/) - Visual Audio Generator
+
+***
+
 ## ▷ Interactive
 
 * 🌐 **[David.li](https://david.li/)** - Physics Games
@@ -1672,7 +1701,7 @@
 * ⭐ **[Sandboxels](https://neal.fun/sandboxels/)**, [Powder Game 2](https://dan-ball.jp/en/javagame/dust2/), [Powder Toy](https://powdertoy.co.uk/), [sandspiel.club](https://sandspiel.club/) - Falling Sand Physics Sandbox
 * ⭐ **[Genetic Cars 2](https://rednuht.org/genetic_cars_2/)** or [geneticars](https://geneticars.vercel.app/) - Random 2D Car Generator
 * ⭐ **[Human Benchmark](https://humanbenchmark.com/)** - Brain Games & Cognitive Tests
-* [⁠your ai slop bores me](https://youraislopbores.me/) - Interactive Human AI Roleplaying / [Discord](https://discord.gg/aislop)
+* [⁠your ai slop bores me](https://youraislopbores.me/) - Interactive Human AI Roleplaying
 * [DJ3D](https://dj3d.io/) - Watch YouTube in Virtual World
 * [⁠Page Rage](https://page-rage.com/) - Destroy Any Web Page
 * [⁠weball](https://www.funwithcomputervision.com/weball/) - Web Page Katamari Damacy
@@ -1749,28 +1778,6 @@
 * [DrawAurora](https://www.drawaurora.com/) - Draw Auroras
 * [Neonflames](https://29a.ch/sandbox/2011/neonflames/) - Draw Nebulas
 * [Leapy Grid](https://codepen.io/Godje/full/mOzpEY/) - Play with Rainbow Grid
-* [⁠Beat Battle](https://beat-battle.net/) - Browser Beat Battle Game
-* [Pianos.pub](https://pianos.pub/) - Find Public Pianos
-* [danielx](https://danielx.net/composer/) or [AMS](https://flyx.org/ams/) - Mario Paint Composer Ports / [Archive](https://archive.org/details/mariopaintcomposer_201609)
-* [⁠Gesture Synth](https://gesturesynth.com/) - Interactive Gesture-Based Audio Synth
-* [Typatone](https://www.typatone.com/) - Play Music by Typing
-* [Blossom](https://blossom.alexbainter.com/) - Create Sounds via Clicks
-* [Drawing Garden](https://drawing.garden/) - Create Sounds via Mouse Movement
-* [Fractal Sound Explorer](https://codeparade.itch.io/fractal-sound-explorer) - Create Sounds via Fractals
-* [Corruption Loops](https://corruptionloops.alexbainter.com/) - Generative Unique Ambient Music
-* [Abundant Music](https://pernyblom.github.io/abundant-music/) - Procedural Music Editor
-* [typedrummer](http://typedrummer.com/) - Drum by Typing
-* [Soundscape](https://soundscape.world/) - Builder / Visualizer
-* [MikuTap](https://aidn.jp/mikutap/) - Click to Make Sounds / Graphics
-* [Patatap](https://www.patatap.com/) - Type to Create Melodies / Moving Shapes
-* [Touch Pianist](http://touchpianist.com/) - Magical Piano App
-* [A.I. DUET](https://experiments.withgoogle.com/ai/ai-duet/view/) - AI Piano Duet
-* [Pianoverse](https://pianoverse.net/) or [MultiplayerPiano](https://multiplayerpiano.com/) - Multiplayer Piano
-* [DJ Phonetic](https://djphonetic.brianfoo.com/) - Historical Speech Beatboxing
-* [Viola the Bird](https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp) - Browser Cello
-* [bongo.cat](https://bongo.cat/) - Become Bongo Cat
-* [ambient.garden](https://ambient.garden/) - 3D Audio Landscape
-* [audio visual generator](https://fredericbriolet.com/avg/) - Visual Audio Generator
 * [Short Trip](https://alexanderperrin.com.au/paper/shorttrip/) - Relaxing Cat Game
 * [Draw a Stickman](https://drawastickman.com/) - Stickman Adventure / [Discord](https://discord.com/invite/DFvejdC)
 * [Wonder of Wonder Art](https://aidn.jp/wowa/) - Create a Dancing Character
@@ -1827,6 +1834,7 @@
 * [⁠Tolkien Gateway](https://tolkiengateway.net/) - J.R.R. Tolkien Content Encyclopedia / Wiki
 * [Middle-Earth Map](https://middle-earth-interactive-map.web.app/) - Tolkien's Middle-Earth Map
 * [QuarterMaester](https://quartermaester.info/) - Game of Thrones Map
+* [⁠Resident Evil Timeline App](https://residenteviltimelineapp.com/) - Resident Evil Franchise Timeline
 * [⁠GomiTier](https://www.gomitier.tech/) - Create Custom Anime Tier Lists w/ AniList or Mal Account
 * [Pushing Pixels](https://www.pushing-pixels.org/fui/) - Imaginary UI from Movies
 * [⁠Celery Man](https://celeryman.fun/) - Tim & Eric Celery Man Desktop / Dance Sim / [GitHub](https://github.com/turtlesoupy/celeryman-os)
@@ -1878,7 +1886,6 @@
 * [WebcamGalore](https://www.webcamgalore.com/)
 * [Windy Webcams](https://www.windy.com/-Webcams/webcams)
 * [LiveCam Croatia](https://www.livecamcroatia.com/en)
-* [⁠TrafficVision](https://trafficvision.live/) - Live Traffic Cams
 * [Project ⁠Alveus Sanctuary](https://www.alveussanctuary.org/) - 24/7 Educational Wildlife Live Streams / Conservation Project
 * [Monterey Bay Aquarium](https://www.montereybayaquarium.org/cams-videos/live-cams) or [AquariumOfPacific](https://www.aquariumofpacific.org/exhibits/webcams) - Aquarium Webcams
 * [⁠CCTV-World](https://www.cctv-world.kr/) - South Korea Live Cams
@@ -1904,6 +1911,7 @@
 * ⭐ **[Library of Babel](https://libraryofbabel.info/)** - Every Book of Past, Present, and Future
 * [OpenChaos.dev](https://www.openchaos.dev/) - Evolving Open-Source Project Governed by Community Votes
 * [Grant Kot](https://grantkot.com/) - Toys / Games
+* [Flash by Night](http://www.flashbynight.com/) - Toys / Games
 * [R74n](https://r74n.com/) - Toys / Games
 * [Oimo](https://oimo.io/works) - Toys / Games
 * [AIDN](https://aidn.jp/) - Toys / Games

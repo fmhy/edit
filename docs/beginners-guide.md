@@ -54,7 +54,7 @@ If you see a string of text that looks like this `aHR0cHM6Ly9mbWh5Lm5ldC8`, you 
 * **Sports Streaming: [StreamCorner](https://strmcrnr.st/) / [TimStreams](https://timstreams.st/)**
 * **Drama Streaming: [GoPlay](https://goplay.su/) / [DramaCool](https://dramacool-l.fun/)**
 * **Tracking: [Simkl](https://simkl.com/) / [Letterboxd](https://letterboxd.com/)**
-* **Discovery: [They Shoot Pictures](https://theyshootpictures.com/) / [MDBList](https://mdblist.com/) / [SeriesGraph](https://seriesgraph.com/)**
+* **Discovery: [They Shoot Pictures](https://theyshootpictures.com/) / [MDBList](https://mdblist.com/) / [Series Graph](https://seriesgraph.com/)**
 
 ***
 
@@ -157,7 +157,6 @@ Downloading files through torrenting can cause issues with your ISP, so using a 
 * **[TrollStore](https://github.com/opa334/TrollStore)** - Unlimited App Sideloading [iOS 14.0-17.0]
 * **[SideStore](https://sidestore.io/)** - Non-Jailbreak Sideloading App [iOS 16.0 & Above]
 * **[Sideloadly](https://sideloadly.io/)** - Non-Jailbreak Sideload Apps [iOS 7.0 & Above]
-* **[Impactor](https://impactor.claration.dev/)** - Non-Jailbreak Sideloading
 
 ***
 

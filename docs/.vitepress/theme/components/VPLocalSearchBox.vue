@@ -2089,9 +2089,12 @@ function isSamePageComparison(destPath: string) {
   inset: 0;
   display: flex;
 }
+/* macOS Chromium paints a backdrop-filter layer above later siblings when
+   both are z-index: auto, which blurs the search box itself. */
 .backdrop {
   position: absolute;
   inset: 0;
+  z-index: 0;
   background: var(--vp-backdrop-bg-color);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -2100,6 +2103,7 @@ function isSamePageComparison(destPath: string) {
 
 .shell {
   position: relative;
+  z-index: 1;
   padding: 12px;
   margin: 64px auto;
   display: flex;
@@ -2336,6 +2340,8 @@ function isSamePageComparison(destPath: string) {
   min-height: 0;
   outline: none;
   gap: 6px;
+  padding-right: 6px;
+  margin-right: -6px;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -2835,12 +2841,12 @@ svg {
   .category-filters::-webkit-scrollbar-thumb {
     border: 2px solid transparent;
     border-radius: 999px;
-    background-color: var(--vp-c-text-3);
+    background-color: var(--fmhy-scrollbar-thumb);
     background-clip: content-box;
   }
 
   .category-filters::-webkit-scrollbar-thumb:hover {
-    background-color: var(--vp-c-text-2);
+    background-color: var(--vp-c-text-3);
   }
 }
 
@@ -2848,11 +2854,7 @@ svg {
   .category-filters {
     padding-bottom: 8px;
     margin-bottom: -8px;
-    scrollbar-color: var(--vp-c-text-3) transparent;
-  }
-
-  .category-filters:hover {
-    scrollbar-color: var(--vp-c-text-2) transparent;
+    scrollbar-color: var(--fmhy-scrollbar-thumb) transparent;
   }
 }
 
