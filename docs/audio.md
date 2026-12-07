@@ -427,6 +427,7 @@
 * [cobalt](https://cobalt.directory/), [2](https://cobalt.tools/) - SoundCloud / 128kb MP3 / [X](https://x.com/justusecobalt) / [Discord](https://discord.com/invite/pQPt8HBUPu) / [GitHub](https://github.com/imputnet/cobalt)
 * [squid.wtf](https://squid.wtf/) - KHInsider / JioSaavn / FLAC
 * [Rhythmax JioSaavn Downloader](https://saavn.odskyler.com/) - JioSaavn / 320kb AAC / [Discord](https://discord.gg/PAKgD6Jhfm) / [GitHub](https://github.com/ODSkyler/saavn-dl)
+* [HHRcloud Music](https://saavn.hhrcloud.me/), [2](https://hhrcloud-saavn.vercel.app/) - JioSaavn / 320kb AAC / Playlist / Shows
 
 ***
 
