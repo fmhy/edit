@@ -17,7 +17,7 @@
 * ⭐ **[Sysinternals](https://learn.microsoft.com/en-us/sysinternals/)** - Advanced System Tools
 * ⭐ **[SuperF4](https://stefansundin.github.io/superf4/)** / [GitHub](https://github.com/stefansundin/superf4) or [FKill](https://github.com/sindresorhus/fkill-cli) - Process Killers
 * ⭐ **[CPU-Z](https://www.cpuid.com/softwares/cpu-z.html)**, [CPU Fetch](https://github.com/Dr-Noob/cpufetch), [Glow](https://github.com/turkaysoftware/glow) or [GPU-Z](https://www.techpowerup.com/download/techpowerup-gpu-z/) - System Info Tools
-* ⭐ **[Bulk Crap Uninstaller](https://www.bcuninstaller.com/)** / [GitHub](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller), [Revo Uninstaller](https://www.revouninstaller.com/products/revo-uninstaller-free/) or [GeekUninstaller](https://geekuninstaller.com/) - Bulk Uninstallation Tools
+* ⭐ **[Bulk Crap Uninstaller](https://www.bcuninstaller.com/)** / [GitHub](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller), [Revo Uninstaller](https://www.revouninstaller.com/products/revo-uninstaller-free/) / [Pro](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/download#wiki_.25BA_software_sites) (search) or [GeekUninstaller](https://geekuninstaller.com/) - Bulk Uninstallation Tools
 * [NanaRun](https://github.com/M2Team/NanaRun) - System Admin Tools
 * [BleachBit](https://www.bleachbit.org/) - Clean System Storage / [GitHub](https://github.com/bleachbit/bleachbit)
 * [PolicyPlus](https://github.com/Fleex255/PolicyPlus) - Local Group Policy Editor
@@ -146,7 +146,7 @@
 
 ## ▷ Clipboard Managers
 
-* ⭐ **[Ditto](https://ditto-cp.sourceforge.io/)** / Windows / [GitHub](https://sabrogden.github.io/Ditto/)
+* ⭐ **[Ditto](https://sabrogden.github.io/Ditto/)** / Windows / [GitHub](https://github.com/sabrogden/Ditto)
 * [PasteBar](https://www.pastebar.app/) / Windows, macOS / [GitHub](https://github.com/PasteBar/PasteBarApp)
 * [CrossPaste](https://crosspaste.com/) / Windows, macOS, Linux / [GitHub](https://github.com/crosspaste/crosspaste-desktop)
 * [UniClipboard](https://www.uniclipboard.app/) / Windows, macOS, Linux, Android, iOS / [GitHub](https://github.com/UniClipboard/UniClipboard)

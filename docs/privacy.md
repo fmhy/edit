@@ -29,10 +29,7 @@
 
 ## ▷ Adblock Filters
 
-* **Note** - Always check extra uBO filters in settings before trying third-party filter lists.
-
-It's a good idea to check (and enable) additional filter lists present in your Adblocking system before trying third-party custom filters. 
-
+* **Note** - Always check extra uBO filters in settings before trying third-party filter lists. It's a good idea to check (and enable) additional filter lists present in your Adblocking system before trying third-party custom filters.
 
 ***
 
