@@ -551,10 +551,10 @@
 * ⭐ **[PPV.ST](https://ppv.st/)**, [2](https://ppv.tj), [3](https://ppv.rw/), [4](https://ppv.ms/), [5](https://ppv.bi/), [6](https://ppvs.pk/), [7](https://ppv.ug/) - Live Events / [Mirrors](https://mirrors.st/) / [Discord](https://ppv.st/discord)
 * ⭐ **[SportsBite](https://sportsbite.org/)**, [2](https://sportsbite.org/) / [Telegram](https://t.me/+Zo7CoigxqRczMjRk) / [Discord](https://discord.gg/Qg7uRXWAhU)
 * ⭐ **[DaddyLive](https://thedaddy.li/)** / [Status](https://daddylive.pk/) / [Telegram](https://t.me/+8uBUT1-0B741NTll)
+* ⭐ **[sports4u](https://sports4u.st/)**
 * [AuraSports](https://aurasports.biz/), [2](https://aurasports.xyz/) / [Discord](https://discord.gg/NPuBAJZy7Y)
 * [StreamSports99](https://streamsports99.is) / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)
 * [DamiTV](https://damitv.st/livetv) or [OnDemand](https://ondemand.st/), [2](https://www.90minutes.pro/) / [Discord](https://discord.gg/YhXCDd865K)
-* [sports4u](https://sports4u.st/)
 * [⁠Matchora](https://matchora.st/)
 * [WatchSports](https://watchsports.su/)
 * [BINTV](https://www.bintv.app) / [Discord](https://discord.com/invite/fp3EQjFAJQ)

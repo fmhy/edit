@@ -800,7 +800,6 @@
 
 * ⭐ **[Postimages](https://postimages.org/)** - 32MB / Forever
 * [Rimgo](https://rimgo.codeberg.page/), [2](https://codeberg.org/rimgo/instances) - Imgur Frontend
-* [tixte](https://tixte.com/) - 15GB Storage Total / Forever / Requires Sign-Up
 * [lookimg](https://lookimg.com/) - 20MB / Forever / Requires Sign-Up
 * [Horizon](https://horizon.pics/) - 75MB (500MB Storage) / Forever / Requires Sign-Up
 * [imgchest](https://imgchest.com/) - 10MB (30MB with Account) / Forever
