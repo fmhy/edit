@@ -654,6 +654,7 @@
 * [Chess.com](https://www.chess.com/) - Chess Platform / [Discord](https://discord.gg/3VbUQME)
 * [GameKnot](https://gameknot.com/) - Chess Platform
 * [SparkChess](https://www.sparkchess.com/) - Chess Platform
+* [Paper Generals](https://papergenerals.com/) - Hand-Drawn Chess & Xiangqi Platform / [GitHub](https://github.com/hehehai/papergenerals)
 * [Kung Fu Chess](https://www.kfchess.com/) - Real-Time Chess Without Turns
 * [⁠Blindfold Chess](https://www.blindfold-chess.online/) - Play Blindfold Chess Against Stockfish
 * [Echo Chess](https://echochess.com/) - Morph-Style Chess / [Discord](https://discord.gg/echochess)
