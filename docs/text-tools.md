@@ -106,6 +106,7 @@
 * [Parakeet](https://huggingface.co/spaces/nvidia/parakeet-tdt-0.6b-v2) - Audio Transcription / Web
 * [SpeechNotes](https://speechnotes.co/) - Speech Recognition Notes App / Web
 * [VoiceNotebook](https://voicenotebook.com/) - Speech Transcription Notebook / Android, iOS, Web
+* [VoceText](https://vocetext.com/) - Audio & Video Transcription / Browser-Side Opus Extraction / Web
 
 ***
 
