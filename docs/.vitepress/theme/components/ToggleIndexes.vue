@@ -1,3 +1,10 @@
+<script lang="ts">
+// Module scope so a remembered choice survives the sidebar being unmounted on
+// layouts without it (home, startpage) or any other remount. A reload starts a
+// fresh module instance, so nothing is persisted across reloads.
+let rememberedOn = false
+</script>
+
 <script setup lang="ts">
 import { useData, useRoute } from 'vitepress'
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
@@ -13,9 +20,6 @@ const isFilterExcluded = computed(() =>
 )
 
 let isInternalChange = false
-// Last known state on a normal page. Excluded pages force the switch off, so
-// remember the user's choice separately to restore it when filtering applies.
-let rememberedOn = false
 
 const syncState = () => {
   // Removing a class that is already absent still rewrites the class attribute
