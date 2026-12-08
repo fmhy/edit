@@ -207,7 +207,7 @@
 * 🌐 **[Awesome Video](https://github.com/krzemienski/awesome-video)** - Video Streaming Resources
 * 🌐 **[Video Help](https://www.videohelp.com/software/sections/video-players?orderby=Rating)** - Video Player Index
 * 🌐 **[MPV Clients](https://mpv.rocks/)** - MPV Based Client Index
-* ⭐ **[MPV](https://mpv.io/)** / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / Windows, macOS, Linux  / [GitHub](https://github.com/mpv-player/mpv)
+* ⭐ **[MPV](https://mpv.io/)** / [Frontend](https://github.com/tomasklaen/uosc) / [Custom Builder](https://mpv-easy.github.io/mpv-build/) / [Frontends](https://github.com/mpv-player/mpv/wiki/Applications-using-mpv) / Windows, macOS, Linux / [GitHub](https://github.com/mpv-player/mpv)
 * ⭐ **[MPC-HC](https://github.com/clsid2/mpc-hc/)** or [MPC-BE](https://sourceforge.net/projects/mpcbe/) / Windows / [YT-DL Support](https://www.free-codecs.com/guides/how_to_stream_videos_with_mpc-hc.htm) / [OpenSubtitles Bypass](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mp-opensubs.md) / [GitHub](https://github.com/Aleksoid1978/MPC-BE) 
 * ⭐ **[MPC-QT](https://mpc-qt.github.io/)** - MPC UI w/ MPV Internal Player / Easy Setup / Windows, macOS, Linux / [GitHub](https://github.com/mpc-qt/mpc-qt)
 * ⭐ **[VLC](https://nightlies.videolan.org/)**, [2](https://www.videolan.org/) / Use Nightly for Correct Colors / Windows, macOS, Linux / [GitHub](https://github.com/videolan/vlc)

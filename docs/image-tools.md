@@ -783,7 +783,7 @@
 * [Lap](https://julyx10.github.io/lap/) / Windows, macOS, Linux / [GitHub](https://github.com/julyx10/lap)
 * [HomeGallery](https://home-gallery.org/) / Docker
 * [LibrePhotos](https://github.com/LibrePhotos/librephotos) / Docker
-* [Lychee](https://lycheeorg.github.io/) / Docker
+* [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)
 * [PhotoPrism](https://github.com/photoprism/photoprism) / Docker
 * [Photoview](https://github.com/photoview/photoview) / Docker
 * [Photonix](https://photonix.org/) / Docker
