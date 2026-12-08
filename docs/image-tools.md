@@ -539,7 +539,8 @@
 * [Pack 3D Models](https://p3dm.ru/) - Vehicle / Character 3D Models
 * [Figurosity](https://figurosity.com/) - Human 3D Models
 * [Handz](https://www.handz.design/) - 3D Hand Models
-* [Archive3D](https://free3d.io/) - Furniture / Accessories / Vehicle 3D Models
+* [Archive3D](https://free3d.io/) - Furniture / Accessories / Vehicle 3D Mod
+* [Mint Free 3D Models](https://mint.gg/free-3d-models) - 8,573+ CC0 1.0 GLB 3D Models / No Signupels
 * [poly.pizza](https://poly.pizza/) - Low Poly 3D Models
 * [RIGModels](https://rigmodels.com/) - Rig / Animate 3D Models
 * [NASA 3D Resources](https://science.nasa.gov/3d-resources/) - NASA 3D Models
