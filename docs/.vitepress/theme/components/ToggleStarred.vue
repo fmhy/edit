@@ -2,6 +2,7 @@
 import { useData, useRoute } from 'vitepress'
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { isFilterExcludedPage } from '../utils/filterExcludedPages'
+import { isLeavingFilterExcludedPage } from '../utils/filterRouteTransitions'
 import Switch from './Switch.vue'
 
 const route = useRoute()
@@ -12,6 +13,9 @@ const isFilterExcluded = computed(() =>
 )
 
 let isInternalChange = false
+// Last known state on a normal page. Excluded pages force the switch off, so
+// remember the user's choice separately to restore it when filtering applies.
+let rememberedOn = false
 
 const syncState = () => {
   // Removing a class that is already absent still rewrites the class attribute
@@ -31,6 +35,7 @@ const syncState = () => {
   }
 
   isOn.value = document.documentElement.classList.contains('starred-only')
+  rememberedOn = isOn.value
 }
 
 let observer: MutationObserver | undefined
@@ -47,7 +52,38 @@ onMounted(() =>
 
 onMounted(syncState)
 
-watch(() => route.path, syncState)
+const handleRouteChange = (previousPath?: string | null) => {
+  const base = site.value.base
+  const root = document.documentElement
+  const cls = 'starred-only'
+  const currentlyExcluded = isFilterExcludedPage(route.path, base)
+
+  if (currentlyExcluded) {
+    if (root.classList.contains(cls)) {
+      isInternalChange = true
+      root.classList.remove(cls)
+    }
+    isOn.value = false
+    return
+  }
+
+  if (isLeavingFilterExcludedPage(route.path, previousPath, base)) {
+    if (rememberedOn && !root.classList.contains(cls)) {
+      isInternalChange = true
+      root.classList.add(cls)
+    }
+    isOn.value = root.classList.contains(cls)
+    rememberedOn = isOn.value
+    return
+  }
+
+  syncState()
+}
+
+watch(
+  () => route.path,
+  (_path, previousPath) => handleRouteChange(previousPath)
+)
 
 onBeforeUnmount(() => observer?.disconnect())
 
@@ -60,6 +96,7 @@ const toggleStarred = (value: boolean) => {
   const root = document.documentElement
   root.classList.toggle('starred-only', value)
   isOn.value = value
+  rememberedOn = value
 }
 </script>
 
