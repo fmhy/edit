@@ -667,6 +667,7 @@
 
 ***
 
+* [Yu-Gi-Oh! Combo Atlas](https://yugiohcombo.com/) - Yu-Gi-Oh! Combo Guides / Card Database
 ## ▷ Card Games
 
 * ↪️ **[Tabletop Tools](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/game-tools#wiki_.25B7_tabletop_tools)**
