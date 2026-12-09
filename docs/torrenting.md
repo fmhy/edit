@@ -123,7 +123,7 @@
 * ⭐ **[Seedr](https://www.seedr.cc/)** - 2GB / [Telegram Bot](https://t.me/TorrentSeedrBot) / [API Wrapper](https://github.com/AnjanaMadu/SeedrAPI)
 * ⭐ **[webtor](https://webtor.io/)** - Unlimited / Download Speed Limited / No Sign-Up / [SDK](https://github.com/webtor-io/embed-sdk-js) / [Self-Host](https://github.com/webtor-io/self-hosted)
 * [Torrent_To_Google_Drive_Downloader](https://colab.research.google.com/github/FKLC/Torrent-To-Google-Drive-Downloader/blob/master/Torrent_To_Google_Drive_Downloader.ipynb) - Google Colab / 15GB
-* [TorrentCheap](https://torrentcheap.com/) - Unlimited
+* [TorrentCheap](https://torrentcheap.com/) - 100GB
 * [⁠SonicBit](https://sonicbit.net/) - 4GB
 
 ***
