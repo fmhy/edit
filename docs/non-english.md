@@ -31,7 +31,6 @@
 * [nghmat](https://songs.nghmat.com/) - Music / MP3
 * [⁠Sama3y - سماعي](https://www.sama3y.net/) - Music / Classical / Forum / Sign-Up Required
 * [ArabicFonts](https://arabicfonts.net/) or [ARFonts](https://www.arfonts.net/) - Fonts
-* [⁠pspkg](https://pspkg.com/) - PS3, PS4, & PS5 ROMs
 * [Eternal Dream Arabization](https://www.etrdream.com/) - Modern / Official / Retro Games Arabic Localization
 
 ## ▷ Torrenting / التورنت
@@ -215,6 +214,9 @@
 * [VmoMusic](https://t.me/VmoMusic) - Audio / FLAC
 * [feiku6](https://www.feiku6.com/) - Books / Reading / Listening
 * [Salty Leo](https://tstrs.me/search) - Books / Fiction / Non-Fiction / Downloading
+* [⁠PanDownloader](https://pandownloader.com/) - File Downloader / Baidu Netdisk / Quark Drive / CSDN
+
+
 
 ## ▷ Torrenting / 下载种子
 
@@ -477,6 +479,7 @@
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Extensions](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)
 * [frembed](https://frembed.uno/) - Movies / TV / Anime / Dub
 * [Movix](https://movix.online/) - Movies / TV / Anime
+* [Miaw](https://miaw.tv/), [2](https://miaw.info/) - Movies / TV / Anime
 * [dulourd](https://www.dulourd.boo/) - Movies / TV / Geoblocked
 * [⁠Bowd](https://bowdtv.com/) - Movies / TV / Live TV
 * [Paradise lost.666](https://mfp666.blogspot.com/) - Classic French Movies / TV / Music
@@ -501,6 +504,7 @@
 * [anime-sama](https://anime-sama.to/), [2](https://anime-sama.pw/) - Anime
 * [French Anime](https://french-anime.com/) - Anime / Sub / 1080p
 * [dessinanime](https://dessinanime.cc/) - Cartoons / Anime
+* [Miaw Sports](https://miaw.ltd/) - Live TV / Sports
 * [FSTV](https://fstv.rest/) - Live TV
 * [WITV](https://witv.football/) - Live TV
 * [molotov.tv](https://www.molotov.tv/) - Live TV
@@ -858,6 +862,7 @@
 * [AnimeSaturn](https://www.animesaturn.net/) - Anime / Sub / Dub / 1080p / [Mirrors](https://www.animesaturn.me/) / [Telegram](https://t.me/AnimeSaturnRedirect)
 * [AnimeUnity](https://www.animeunity.co/) - Anime / Sub / Dub / 1080p / [Telegram](https://t.me/animeunitytv)
 * [Toonitalia](https://toonitalia.xyz/) - TV / Anime / Sub / Dub
+* [⁠Calciogratis](https://calciogratis.live/) - Live TV / Sports
 * [Arcoiris TV](https://www.arcoiris.tv/) - Italian TV / 720p
 * [Stream4Me](https://guruhitech.com/kodi-on-demand-e-rinato-ora-si-chiama-stream4me-kodi/) - Streaming Kodi Addon
 * [⁠Federica Web Learning](https://federica.eu/) - Courses

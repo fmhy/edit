@@ -185,6 +185,7 @@
 * [NetBoot](https://netboot.xyz/) - iPXE Network Boot
 * [CloverBootloader](https://github.com/CloverHackyColor/CloverBootloader/) - Windows, Mac & Linux Bootloader / [Config](https://mackie100projects.altervista.org/)
 * [zfsBootMenu](https://docs.zfsbootmenu.org/) - ZFS Bootloader
+* [⁠hop](https://github.com/Arjun-Ingole/hop) - Dual-Booting Tool
 * [coreboot](https://coreboot.org/), [Heads](https://osresearch.net/) / [GitHub](https://github.com/linuxboot/heads), [⁠Canoeboot](https://canoeboot.org/) or [Libreboot](https://libreboot.org/) - Replace Proprietary BIOS/UEFI Firmware
 * [GParted](https://gparted.org/) - Partition Manager
 * [CoreELEC](https://coreelec.org) / [GitHub](https://github.com/CoreELEC/CoreELEC) or [LibreELEC](https://libreelec.tv/) / [GitHub](https://github.com/LibreELEC/LibreELEC.tv) - Kodi-Based Operating System
@@ -354,9 +355,9 @@
 * [Securely Wipe Disk](https://wiki.archlinux.org/title/Securely_wipe_disk) or [SSD Memory Cell Clearing](https://wiki.archlinux.org/title/Solid_state_drive/Memory_cell_clearing) - Linux Disk Wipe Guides
 * [Lynis](https://github.com/CISOfy/lynis) - Linux Security Auditing Tool
 * [OpenSnitch](https://github.com/evilsocket/opensnitch) - Linux Firewall
-* [Tracee](https://aquasecurity.github.io/tracee/latest) - Runtime Security and Forensics
+* [Tracee](https://aquasecurity.github.io/tracee/latest) - Runtime Security and Forensics / [GitHub](https://github.com/aquasecurity/tracee)
 * [vnStat](https://github.com/vergoh/vnstat) - Network Monitors
-* [Howdy](https://github.com/boltgolt/howdy) or [⁠Gaze](https://github.com/GunduLabs/gaze) - Linux Facial Authentication
+* [Howdy](https://github.com/boltgolt/howdy) or [⁠Gaze](https://gaze.gundulabs.com/) / [GitHub](https://github.com/GunduLabs/gaze) - Linux Facial Authentication
 * [USBGuard](https://usbguard.github.io/) - Implement USB Device Authorization Policies / [GitHub](https://github.com/USBGuard/usbguard)
 * [ShuffleStacks](https://shufflecake.net/) - Create Hidden Volumes
 * [Collision](https://flathub.org/apps/dev.geopjr.Collision) - Check File Hashes
@@ -423,6 +424,7 @@
 * [Exo](https://github.com/exo-explore/exo/) - Run AI Clusters / [Telegram](https://t.me/+Kh-KqHTzFYg3MGNk) / [Discord](https://discord.gg/EUnjGpsmWw)
 * [⁠LXD UI](https://github.com/canonical/lxd-ui) - Linux Container + Virtual Machine Manager
 * [Proxmox](https://www.proxmox.com/) - Self-Hosted Server Tools / Virtual Environment / [Scripts](https://community-scripts.org/)
+* [⁠Bistro](https://bistro.ar0.eu/) - Turn Spare PC into Home Server
 * [pyLoad](https://github.com/pyload/pyload) - Download Manager / Headless Python WebUI
 * [yet another bench script](https://github.com/masonr/yet-another-bench-script) - Server Performance Script
 * [Docker-Jackett](https://github.com/linuxserver/docker-jackett) - Docker Jackett Container
@@ -527,6 +529,7 @@
 * [CaribouLite](https://github.com/cariboulabs/cariboulite) - Raspberry Pi Tx/Rx 6GHz SDR
 * [Piper](https://github.com/OHF-Voice/piper1-gpl) - Raspberry Pi Text-To-Speech
 * [Pinout](https://pinout.xyz/) - Raspberry Pi GPIO Pins Guide
+* [⁠Bistro](https://bistro.ar0.eu/) - Turn Raspberry Pi into Home Server
 
 ***
 

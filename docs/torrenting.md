@@ -31,10 +31,11 @@
 * ⭐ **[ExT](https://ext.to/)**, [2](https://search.extto.com/) / [Proxy](https://extranet.torrentbay.st/)
 * ⭐ **[Knaben](https://knaben.org/)**
 * [BT4G](https://bt4gprx.com/)
-* [BTDigg](https://btdig.com/)
 * [FileMood](https://filemood.com/)
+* [BTDigg](https://btdig.com/) - DHT-Based
 * [DaMagNet](https://damag.net/) - DHT-Based
 * [TorrentProject](https://torrentproject.cc/) - DHT-Based
+* [Trove Search](https://trovesearch.org/) - DHT-Based
 * [TorrentQuest](https://torrentquest.com/)
 * [ExtraTorrent](https://extratorrent.st/)
 * [Cleanbay](https://cleanbay.netlify.app/) / [GitHub](https://github.com/Gr3atWh173/cleanbay#contributing)

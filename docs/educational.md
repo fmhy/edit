@@ -1412,7 +1412,8 @@
 * [Diccionario de LESCO](https://diccionario.handsonlesco.com/) or [⁠Diccionario LESCO](https://lesco.cenarec.go.cr/index.php/diccionariolesco) - Costa Rican Sign Language Dictionaries
 * [⁠Danfish Gold](https://isl.danfishgold.com/#en) - Israeli Sign Language Dictionary
 * [⁠RealSASL](https://www.realsasl.com/) - South African Sign Language Dictionary
-* [⁠MSLD](https://msld.manadmw.org/) - Malawian Sign Language Dictionary 
+* [⁠ZSL](https://zdyw.org.zm/) - Zambian Sign Language Dictionary
+* [⁠MSLD](https://msld.manadmw.org/) - Malawian Sign Language Dictionary
 * [HandyBSL](https://handybsl.co.uk/) - Learn / Practice BSL
 * [SignLearner](https://signlearner.com/) - Learn ASL or BSL while Browsing Internet / Chromium
 * [Signs](https://signs-ai.com/) - ASL Learning AI
