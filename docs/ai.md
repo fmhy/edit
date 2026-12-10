@@ -52,7 +52,6 @@
 * [Apertus](https://publicai.co/chat), [2](https://chat.publicai.co/) - Apertus 1.5 8B (No Sign-Up) / Apertus 1.5 70B (Sign-Up)
 * [⁠Sakana Chat](https://chat.sakana.ai/) - Multiple Models
 * [Perplexity](https://www.perplexity.ai/) - Multiple Models / [Enhancements](https://www.cplx.app/) / [Discord](https://discord.com/invite/perplexity-ai)
-* [Arena](https://arena.ai/search/direct) - Multiple Models / Sign-Up / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
 * [⁠Exa](https://exa.ai/search) - Multiple Models
 * [Vane](https://github.com/ItzCrazyKns/Vane) - Multiple Models / Self-Hosted / [Discord](https://discord.gg/26aArMy8tT)
 
