@@ -837,6 +837,7 @@
 * [Liftosaur](https://www.liftosaur.com/), [LiftLog](https://github.com/LiamMorrow/LiftLog) or [StrongLifts](https://stronglifts.com/) - Weightlifting Trackers
 * [BuffBook](https://buffbook.org/) - Strength Training Booklet / [GitHub](https://github.com/classy-giraffe/BuffBook)
 * [Liftvault](https://liftvault.com/) - Weightlifting Programs / Spreadsheets
+* [1 Rep Max Calculator](https://1repmaxcalculator.app/) - 7-Formula 1RM, RPE, Warm-Up & Barbell Plate Calculators / [GitHub](https://github.com/liuyan-wjy/barbell-1rm-plate-kit)
 * [Google Fit](https://www.google.com/fit/) - Activity Coach
 * [Impakt](https://www.impakt.com/) - AI Fitness Coach / Social Platform
 * [OpenTracks](https://opentracksapp.com/) - Sports Tracking App
