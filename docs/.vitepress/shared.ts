@@ -39,6 +39,7 @@ interface IconLinkSpec {
 
 export const ICON_LINKS: IconLinkSpec[] = [
   { label: 'Discord', iconClass: 'i-carbon:logo-discord' },
+  { label: 'Fluxer', iconClass: 'i-custom:fluxer w-1em h-1em' },
   { label: 'GitHub', iconClass: 'i-carbon:logo-github' },
   { label: 'GitLab', iconClass: 'i-carbon:logo-gitlab', requireSlash: true },
   { label: 'Source Code', iconClass: 'i-gravity-ui:code' },

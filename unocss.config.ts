@@ -14,6 +14,7 @@
  *  limitations under the License.
  */
 
+import { readFileSync } from 'node:fs'
 import { colors } from './docs/.vitepress/theme/utils/colors'
 import {
   defineConfig,
@@ -39,6 +40,7 @@ export default defineConfig({
     'i-twemoji-glowing-star',
     'i-carbon:logo-bluesky',
     'i-carbon:logo-discord',
+    'i-custom:fluxer',
     'i-carbon:logo-github',
     'i-carbon:logo-gitlab',
     'i-carbon:logo-x',
@@ -97,6 +99,11 @@ export default defineConfig({
       },
       collections: {
         custom: {
+          fluxer: () =>
+            readFileSync(
+              new URL('./docs/.vitepress/icons/fluxer.svg', import.meta.url),
+              'utf-8'
+            ),
           privateersclub: () =>
             fetch('https://megathread.pages.dev/favicon.svg').then((r) =>
               r.text()
