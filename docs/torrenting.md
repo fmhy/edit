@@ -96,6 +96,7 @@
 * [kTorrent](https://apps.kde.org/ktorrent/), [2](https://invent.kde.org/network/ktorrent) - Torrent Client / Linux
 * [⁠Sayl](https://sayl.kitaaura.com/) - Web-Based Torrent Client / [GitHub](https://github.com/kitakitaaura/sayl)
 * [Rats Search](https://github.com/DEgITx/rats-search) - Torrent Search Client
+* [TorrentX](https://github.com/TheOGHuzzi/TorrentX) - CLI Torrent Search & Download Client / Windows, macOS, Linux
 * [Download Torrents Through I2P](https://decentnet.github.io/blog/20200329-download-torrents-through-i2p.html)
 * [r/Seedboxes](https://www.reddit.com/r/seedboxes/) - Seedbox Subreddit
 * [Seedbox Guide](https://seedboxgui.de/seedbox/) - Seedbox Comparisons
