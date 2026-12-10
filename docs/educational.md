@@ -62,8 +62,7 @@
 
 ***
 
-* 🌐 **[Free-Courses-For-Everyone](https://github.com/MasterBrian99/Free-Courses-For-Everyone)** - Course Site Index
-* ⭐ **[Course Busters](https://www.cbusters.com/home)** - Course Busters Access / Telegram Required
+=* ⭐ **[Course Busters](https://www.cbusters.com/home)** - Course Busters Access / Telegram Required
 * [Docspedia](https://docspedia.world/) - Torrenting Sites / Use [VPN](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_vpn)
 * [AfraTafreeh](https://afratafreeh.com/) - Courses
 * [LinkedIn_Learning](https://t.me/linkedin_learning) - LinkedIn Courses

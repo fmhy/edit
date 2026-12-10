@@ -358,7 +358,6 @@
 * [PSDLY](https://www.psdly.co.uk/)
 * [Unblast](https://unblast.com/)
 * [Gift4Designer](https://gift4designer.net/)
-* [CGPerec](https://t.me/cgperec)
 * [SearchGFX](https://searchgfx.com/)
 * [designersgan9](https://m.vk.com/designersgan9)
 * [Free_Design_Files](https://t.me/Free_Design_Files)
