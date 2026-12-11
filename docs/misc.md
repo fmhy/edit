@@ -373,6 +373,7 @@
 * [⁠raceweek.io](https://raceweek.io/) - Motorsports Calendar
 * [Formula Timer](https://formula-timer.com/livetiming) or [Nitrous](https://nitrous.software) / [GitHub](https://github.com/slowlydev/f1-dash) - F1 Live Stats Dashboards
 * [Calendario Ciclismo](https://calendariociclismo.app/en/) - Cycling TV Schedule / Calendar
+* [RugbyFixture](https://www.rugbyfixture.com) - Rugby national & internationals Tournaments / Championships Calendars.
 
 ***
 
