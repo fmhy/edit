@@ -232,6 +232,7 @@
 * [⁠UTDR SoupGen](https://github.com/SoupTaels/UTDR-SoupGen) or [Undertale Textbox Gen](https://www.demirramon.com/generators/undertale_text_box_generator) - ⁠Undertale / Deltarune Text Box Generators
 * [⁠OneShot Textbox Generator](https://www.nikodev.xyz/textbox) - OneShot Text Box Generator
 * [Objection!](https://objection.lol/) - Ace Attorney Courtroom / Objection Generator
+* [⁠Madden GIFerator](https://www.teamcrafters.net/gif) - Madden + CFB GIF Maker
 * [⁠Iceberg Threads](https://icebergthreads.com/) - Iceberg Chart Generator
 * [Frinkiac](https://frinkiac.com/) - Simpsons Meme Generator
 * [Morbotron](https://morbotron.com/) - Futurama Meme Generator
@@ -789,8 +790,8 @@
 * [PhotoPrism](https://github.com/photoprism/photoprism) / Docker
 * [Photoview](https://github.com/photoview/photoview) / Docker
 * [Photonix](https://photonix.org/) / Docker
-* [Memories](https://memories.gallery/) - Self-host
-* [Piwigo](https://piwigo.org/) - Self-host
+* [Memories](https://memories.gallery/) - Self-host / [GitHub](https://github.com/pulsejet/memories)
+* [Piwigo](https://piwigo.org/) / Docker / [GitHub](https://github.com/Piwigo/Piwigo)
 * [PiGallery 2](https://bpatrik.github.io/pigallery2/) / Docker
 * [Chevereto](https://chevereto.com/) / Docker
 * [Photofield](https://photofield.dev/) - Self-host / [GitHub](https://github.com/SmilyOrg/photofield)
