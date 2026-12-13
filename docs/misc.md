@@ -44,7 +44,8 @@
 * [OldSchoolSitesCatalogue](https://github.com/rarelygoeshere/OldSchoolSitesCatalogue), [404PageFound](https://www.404pagefound.com/) or [href.cool](https://href.cool/) - Oldschool Site Indexes
 * [Funny / Useless](https://rentry.org/aksry2vc) - Funny / Useless Websites
 * [Websites From Hell](https://websitesfromhell.net/) - Sites with Questionable Designs
-* [FMHY Android](https://github.com/omeg4-dev/fmhy-android) - FMHY Android App
+* [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - FMHY Android App / [GitHub](https://github.com/omeg4-dev/fmhy-android)
+
 
 ***
 

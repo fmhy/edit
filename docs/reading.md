@@ -985,7 +985,7 @@
 * ⭐ **[StoryGraph](https://www.thestorygraph.com/)** - Personalized Recommendations / Mood & Genre Filters
 * ⭐ **[Book Marks](https://bookmarks.reviews/)** - Aggregated Professional Reviews / Critics' Consensus
 * ⭐ **[Whichbook](https://www.whichbook.net/)** - Mood-Based Discovery / Reader-Curated Recommendations
-* ⭐ **[The Book Prize Index](https://book-prize-index.vercel.app/)** - Nonfiction Awards / Searchable Prize Database / [API](https://book-prize-index.vercel.app/data)
+* ⭐ **[The Book Prize Index](https://book-prize-index.vercel.app/)** - Literary Awards Database / [API](https://book-prize-index.vercel.app/data)
 * [LibraryThing Awards](https://www.librarything.com/award) - Literary Awards / Winners & Nominees
 * [Book DNA](https://bookdna.com/) - Author-Curated Recommendations / Themed Reading Lists
 * [GoodBooks](https://www.goodbooks.io/) or [Read This Twice](https://readthistwice.com/) - Recommendations from Notable People
