@@ -57,7 +57,7 @@
 * [RIVO](https://rivo.st/) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/jKRZrTTWd4)
 * [TaroFlix](https://taroflix.net/) or [Cinetaro](https://cinetaro.to/) - 4K / Dual Audio / Ad-Toggle
 * [Reelby](https://reelby.st/) - 4K / External Subs / Popup + Redirect Free
-* [Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs
+* [Chillnight](https://chillnight.cc/) or [Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs
 * [SubZero](https://subzero.pw/home) - 4K / Dual Audio / Popup + Redirect Free
 * [Zenox](https://zenox.lol/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/mYvhW9FNC9)
 * [4Movie](https://4movie.in/) - 1080p / Dual Audio / Ad-Toggle / External Subs / [Discord](https://discord.gg/vS8uWRhHn)
@@ -516,6 +516,7 @@
 * [⁠TV Explorer](https://tvexplorer.live/) - TV / Sports
 * [Watched](https://watched.cx/live) - TV / Sports / Signup Required
 * [CXtv](https://www.cxtvlive.com/) - TV / Sports
+* [Live24](https://livelive24.com/), [2](https://livelive24.st/) - TV / Sports
 * [WatchTVs](https://watchtvs.live/) - TV
 * [Rive](https://www.rivestream.app/iptv), [2](https://rivestream.st/iptv), [3](https://rivestream.pro/iptv), [4](https://rivestream.cz/iptv) - TV / Sports / [Status](https://rentry.co/rivestream)
 * [Global Free TV](https://www.globalfreetv.com/) - TV / [Discord](https://discord.com/invite/pPaerCghRN)

@@ -350,7 +350,6 @@
 * [MediaFire](https://www.mediafire.com/) - 4GB / Forever
 * [⁠CryptFiles](https://cryptfiles.cloud/) - 10GB / Up to 30GB (active) / 1 Year (inactive)
 * [⁠pone](https://pone.rs/) - 1GB / Forever
-* [⁠Plik](https://up2store.de/) - 50GB / Forever
 * [⁠MaraFile](https://marafile.cc/) - 1GB / 90 Days
 * [⁠Linx](https://linx.sny.sh/) - 25GB / Forever / [GitHub](https://github.com/gabe565/linx-server)
 * [Hxfile](https://hxfile.co/), [2](https://down.mdiaload.com/), [3](https://down.fast-down.com/) - 5GB / 180 Days After Last View
