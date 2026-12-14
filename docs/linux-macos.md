@@ -461,6 +461,7 @@
 * [Dolphin](https://userbase.kde.org/Dolphin) / [Source Code](https://invent.kde.org/system/dolphin), [Strata](https://stratafiles.io/) / [GitHub](https://github.com/lgse/strata) or [SpaceFM](https://ignorantguru.github.io/spacefm/) - File Managers
 * [PeaZip](https://peazip.github.io/) / [GitHub](https://github.com/peazip/PeaZip/), [pigz](https://zlib.net/pigz/) / [GitHub](https://github.com/madler/pigz), [p7zip](https://p7zip.sourceforge.net/) or [GNU Gzip](https://www.gnu.org/software/gzip/) - File Archivers / Unzippers / Compression
 * [Collector](https://mijorus.it/projects/collector/) - File Drag & Drop
+* [FlyingCarpet](https://github.com/spieglt/FlyingCarpet) / [Guide](https://redd.it/vthltc) or [⁠Owly](https://github.com/t4t5/owly) - Apple AirDrop for Linux
 * [Zoxide](https://github.com/ajeetdsouza/zoxide) - Improved CD Command
 * [lnav](https://lnav.org/) - Log File Viewer / Analyzer / [Discord](https://discord.gg/erBPnKwz7R) / [GitHub](https://github.com/tstack/lnav)
 * [Pika Backup](https://gitlab.gnome.org/World/pika-backup/) or [RecoverPy](https://github.com/PabloLec/RecoverPy) - File Backup / Recovery Tools
@@ -884,7 +885,6 @@
 * [Progressive Downloader](https://macpsd.net/) - File Download Manager
 * [Transnomino](https://www.transnomino.com/) - Bulk File / Folder Renaming
 * [fzf](https://github.com/junegunn/fzf), [⁠Television](https://github.com/alexpasmantier/television) or [skim](https://github.com/skim-rs/skim) - Fuzzy Finders
-* [FlyingCarpet](https://github.com/spieglt/FlyingCarpet) / [Guide](https://redd.it/vthltc) or [⁠Owly](https://github.com/t4t5/owly) - Apple AirDrop for Linux
 
 ***
 
