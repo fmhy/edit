@@ -54,6 +54,7 @@ export default defineConfig({
     'i-simple-icons:ios',
     'i-simple-icons:torbrowser',
     'i-simple-icons:docker',
+    'i-simple-icons:fluxer',
     'i-logos:docker-icon',
     'h-1em',
     'w-1em'
