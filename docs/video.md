@@ -141,6 +141,7 @@
 * [LookMovie](https://lookmovie2.to/), [2](https://lookmovie2.la/), [3](https://lookmovie0.to/), [4](https://lookmovie4.to/), [5](https://lookmovie5.to/), [6](https://lookmovie6.to/) - 480p / External Subs / Popup + Redirect Free
 * [CinemaCity](https://cinemacity.cc/) - 480p / Dual Audio / Popup + Redirect Free / Signup Required / [Telegram](https://t.me/CinemaCity_rip)
 * [Fusion Movies](https://www4.fusionmovies.to/) - 480p
+* [VegaPlay](https://vegaplay.im) - 1080p / Dual Audio
 
 ***
 
