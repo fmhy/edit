@@ -501,6 +501,7 @@
 * [MasasGames](https://masasgames.com/) - Virtual Escape Rooms
 * [⁠Murdoku](https://murdoku.com/play/) - Weekly Murder Mystery Puzzles / [Discord](https://discord.com/invite/frYbdPpkSH)
 * [Murdle](https://murdle.com/) - Daily Murder Mystery
+* [Unkrillion Unlimited](https://dailiesplay.com/unkrillion/) - Daily & Unlimited Reverse-Trivia Puzzle
 * [⁠enclose.horse](https://enclose.horse/) - Daily Horse Enclosure Puzzle / Community Levels
 * [Sokoban Online](https://www.sokobanonline.com/) - Sokoban Puzzles
 * [DailyDungeon](https://dailydungeon.net/) - Puzzle Dungeon Crawler
