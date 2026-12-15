@@ -608,6 +608,7 @@
 
 # ► Facebook Tools
 
+* [⁠PeekVoya](https://peekvoya.com/) - Facebook Viewer
 * [FBPurity](https://www.fbpurity.com/) - Facebook Enhancement Extensions
 * [⁠FB Login Wall Remover](https://greasyfork.org/en/scripts/548145) - Remove Facebook Login Wall
 * [Charcoal Dark Mode](https://chromewebstore.google.com/detail/charcoal-dark-mode-for-me/aaekanoannlhnajolbijaoflfhikcgng) - Facebook Messenger Dark Mode

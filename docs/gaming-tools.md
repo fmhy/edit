@@ -443,7 +443,7 @@
 * ⭐ **[Nucleus Co-op](https://github.com/SplitScreen-Me/splitscreenme-nucleus)** - Local Split-Screen PC Multiplayer / [Subreddit](https://www.reddit.com/r/nucleuscoop/) / [Discord](https://discord.com/invite/distro-nucleusco-op-142649962839277568)
 * [⁠GameDate](https://www.gamedate.org/) / [Subreddit](https://www.reddit.com/r/GameDate/) or [Broop](https://broop.id/) - Game Session Scheduling / Group Finders
 * [⁠Soda Arcade](https://soda-arcade.com/) - Streaming Multiplayer Games / Matchmaking / Tournaments / Signup Required / [Discord](https://discord.com/invite/DsR9NubWYk)
-* [⁠Nearcade](http://nearcade.cutefame.net/) - Self-Hosted Remote Play / [GitHub](https://github.com/TheRealFame/Nearcade)
+* [⁠Nearcade](http://nearcade.cutefame.net/) - Self-Hosted Remote Play / [Discord](https://discord.gg/Yz3NeEBdPQ) / [GitHub](https://github.com/TheRealFame/Nearcade)
 * [⁠start.gg](https://www.start.gg/) - Organize / Track Esports Tournaments
 * [⁠bo3.gg](https://bo3.gg/) - Track ESport Matches, Scores and Streams
 * [Liquipedia](https://liquipedia.net/) - Competitive Gaming / ESports Wiki / [Discord](https://discord.com/invite/liquipedia)
@@ -1114,6 +1114,7 @@
 * ⭐ **[PokeMMO](https://pokemmo.com/)** - Pokémon MMO Mod
 * [⁠PokéMaps](https://pokemaps.net/) - Interactive Pokémon Maps & Catch Locations
 * [PokeCommunity](https://www.pokecommunity.com/) - Pokémon Community
+* [⁠PokeDaisy](https://pokedaisy.com/) - Companion, QOL Features, and Wide Screen / Multi-Platform / Multi-System / [Discord](https://discord.com/invite/vcmyKZZV5q) / [GitLab](https://gitlab.com/pokedaisy/pokedaisy)
 * [Project Pokémon](https://projectpokemon.org/) - Pokémon Tools, Saves, etc.
 * [Pokémon Damage Calculator](https://www.kinglercalc.com/) - Full Series Damage Calculator
 * [⁠Smogon](https://www.smogon.com/) - Competitive Pokémon Guides / [Discord](https://discord.gg/smogon)

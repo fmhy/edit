@@ -1718,6 +1718,7 @@
 * [Just Type Stuff](https://justtypestuff.com/) - Type Things into Existence
 * [⁠HammyHome](https://hammyhome.com/) - Interactive Virtual Pet Hamsters
 * [Nicky Case](https://ncase.me/) - Interactive Social Simulations / Puzzles
+* [⁠OnlyHumans](https://a90.com/onlyhumans) - Interactive Captcha Game
 * [Cafe and Diner](https://www.cafeanddiner.com/) - Browser Mystery Game
 * [Pokémon Fossil Museum](https://my.matterport.com/show/?m=P9WCbyCBGBM) - Explore Pokémon Fossil Museum
 * [New Campaign Trail](https://www.newcampaigntrail.com/) - Presidential Campaign Game
@@ -1887,7 +1888,7 @@
 * [Project ⁠Alveus Sanctuary](https://www.alveussanctuary.org/) - 24/7 Educational Wildlife Live Streams / Conservation Project
 * [Monterey Bay Aquarium](https://www.montereybayaquarium.org/cams-videos/live-cams) or [AquariumOfPacific](https://www.aquariumofpacific.org/exhibits/webcams) - Aquarium Webcams
 * [⁠CCTV-World](https://www.cctv-world.kr/) - South Korea Live Cams
-* [meow.camera](https://meow.camera/) - Chinese Cat Cams / [Android](https://play.google.com/store/apps/details?id=com.hello.purr) / [iOS](https://apps.apple.com/app/id6475722361) / [Discord](https://discord.com/invite/QmHWpZF9cP)
+* [meow.camera](https://meow.camera/) / [Discord](https://discord.com/invite/QmHWpZF9cP) or [⁠Cat Hotel](https://www.cathotel.lu/webcams_en/) - Cat Live Cams
 * [The Fish Doorbell](https://visdeurbel.nl/en/) - Help Fish Migrate
 * [r/controllablewebcams](https://reddit.com/r/controllablewebcams) / [Discord](https://discord.gg/wdjtevG)
 * [snoweye](https://www.snoweye.com/) - Ski Resorts

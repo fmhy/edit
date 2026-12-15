@@ -123,6 +123,7 @@
 * 🌐 **[PuccaNoodles' Sheet](https://docs.google.com/spreadsheets/d/1-8OKuEvRR038Uno--Vi9tQRe4eFCSfQTPov7nXgiJ3w/)** - Image Creation Resources
 * ↪️ **[AI Image Generators](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/ai#wiki_.25BA_image_generation)**
 * ↪️ **[Art Education](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_art_.2F_editing)**
+* [⁠The Brainmade Mark](https://brainmade.org/) - Human-Made Logo
 
 ***
 
@@ -788,12 +789,12 @@
 * [LibrePhotos](https://docs.librephotos.com/) / Docker / [GitHub](https://github.com/LibrePhotos/librephotos)
 * [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)
 * [PhotoPrism](https://github.com/photoprism/photoprism) / Docker
-* [Photoview](https://github.com/photoview/photoview) / Docker
-* [Photonix](https://photonix.org/) / Docker
+* [Photoview](https://photoview.github.io/) / Docker / [Discord](https://discord.com/invite/jQ392948u9) / [GitHub](https://github.com/photoview/photoview)
+* [Photonix](https://photonix.org/) / Docker / [GitHub](https://github.com/photonixapp/photonix)
 * [Memories](https://memories.gallery/) - Self-host / [GitHub](https://github.com/pulsejet/memories)
 * [Piwigo](https://piwigo.org/) / Docker / [GitHub](https://github.com/Piwigo/Piwigo)
-* [PiGallery 2](https://bpatrik.github.io/pigallery2/) / Docker
-* [Chevereto](https://chevereto.com/) / Docker
+* [PiGallery 2](https://bpatrik.github.io/pigallery2/) / Docker / [GitHub](https://github.com/bpatrik/pigallery2)
+* [Chevereto](https://chevereto.com/) / Docker / [GitHub](https://github.com/chevereto/chevereto)
 * [Photofield](https://photofield.dev/) - Self-host / [GitHub](https://github.com/SmilyOrg/photofield)
 * [⁠Urocissa](https://hsa00000.github.io/urocissa/) - Handles Millions of Images / Docker / [GitHub](https://github.com/hsa00000/urocissa)
 
