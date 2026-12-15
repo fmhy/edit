@@ -61,6 +61,7 @@
 * [⁠BrainDeadBackgroundRemover](https://github.com/BizaNator/BrainDeadBackgroundRemover) - Background Remover / Windows
 * [⁠OpenScissors](https://github.com/L-at-nnes/OpenScissors) - Background Remover / Windows, macOS, Linux
 * [Segment Anything](https://aidemos.meta.com/segment-anything) - Visual Segmentation / Web
+* [⁠BEN3](https://github.com/PramaLLC/BEN3) - Background Remover 
 
 ***
 
@@ -122,6 +123,7 @@
 * 🌐 **[PuccaNoodles' Sheet](https://docs.google.com/spreadsheets/d/1-8OKuEvRR038Uno--Vi9tQRe4eFCSfQTPov7nXgiJ3w/)** - Image Creation Resources
 * ↪️ **[AI Image Generators](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/ai#wiki_.25BA_image_generation)**
 * ↪️ **[Art Education](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25B7_art_.2F_editing)**
+* [⁠The Brainmade Mark](https://brainmade.org/) - Human-Made Logo
 
 ***
 
@@ -231,6 +233,7 @@
 * [⁠UTDR SoupGen](https://github.com/SoupTaels/UTDR-SoupGen) or [Undertale Textbox Gen](https://www.demirramon.com/generators/undertale_text_box_generator) - ⁠Undertale / Deltarune Text Box Generators
 * [⁠OneShot Textbox Generator](https://www.nikodev.xyz/textbox) - OneShot Text Box Generator
 * [Objection!](https://objection.lol/) - Ace Attorney Courtroom / Objection Generator
+* [⁠Madden GIFerator](https://www.teamcrafters.net/gif) - Madden + CFB GIF Maker
 * [⁠Iceberg Threads](https://icebergthreads.com/) - Iceberg Chart Generator
 * [Frinkiac](https://frinkiac.com/) - Simpsons Meme Generator
 * [Morbotron](https://morbotron.com/) - Futurama Meme Generator
@@ -357,7 +360,6 @@
 * [PSDLY](https://www.psdly.co.uk/)
 * [Unblast](https://unblast.com/)
 * [Gift4Designer](https://gift4designer.net/)
-* [CGPerec](https://t.me/cgperec)
 * [SearchGFX](https://searchgfx.com/)
 * [designersgan9](https://m.vk.com/designersgan9)
 * [Free_Design_Files](https://t.me/Free_Design_Files)
@@ -390,11 +392,23 @@
 * [PixelJoint](https://pixeljoint.com/) or [Lospec](https://lospec.com/) - Download / Share Pixel Art
 * [shot.cafe](https://shot.cafe/), [⁠StillsLab](https://stillslab.com/), [FanCaps](https://fancaps.net/), [Movie Screencaps](https://movie-screencaps.com/), [Animation Screencaps](https://animationscreencaps.com/), or [Film Grab](https://film-grab.com/) - Media Screenshots / Stills
 * [Free Classic Image](https://freeclassicimages.com/) - Vintage / Retro Image Collection / Some NSFW
+* [GetDeviantArt](https://getdeviantart.com/) - DeviantArt Downloader
 * [Footyrenders](https://www.footyrenders.com/) - Football Related Images
 * [PSDGraphics](https://www.psdgraphics.com/) - PSD Files
 * [Placeit](https://placeit.net/) - Image Templates
 * [MariaLetta](https://github.com/MariaLetta/mega-doodles-pack) - Free Doodles
 * [Block Posters](https://www.blockposters.com/), [PosterRazor](https://posterazor.sourceforge.io/) or [Rasterbator](https://rasterbator.net/) - Create Printable Posters
+
+***
+
+## ▷ Download Extensions
+
+* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)
+* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)
+* [svgexport](https://svgexport.io/)
+* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)
+* [Image Picka](https://github.com/eight04/image-picka)
+* [⁠Image Downloader](https://github.com/PactInteractive/image-downloader)
 
 ***
 
@@ -481,7 +495,7 @@
 * [⁠Artgram](https://www.artgram.co/) - Online Art Gallery / Fanart / [Discord](https://discord.com/invite/tB227mBqfk)
 * [Artfol](https://www.artfol.app/) - Online Art Gallery / Fanart
 * [Cara](https://cara.app/) - Online Art Gallery / Fanart
-* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart
+* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart / [Downloader](https://getdeviantart.com/)
 * [InkBlot](https://inkblot.art/) - Online Art Gallery / Fanart / Requires Sign-Up
 * [⁠Zerochan](https://www.zerochan.net/?p=1) - Japanese Fanart / Some NSFW / [Discord](https://discord.gg/HkGgX6Qs3N)
 * [⁠PidgiWiki](https://www.pidgi.net/) - Video Game PNGs / [Discord](https://discord.gg/Eg9QahqpXf)
@@ -511,16 +525,6 @@
 * [Cover Century](https://www.covercentury.com/) - Movies / Games
 * [FanArt](https://fanart.tv/) - Poster Fanart / [Discord](https://discord.gg/r9VufRk)
 * [r/MoviePosterPorn](https://www.reddit.com/r/MoviePosterPorn/) - Movie Poster Subreddit
-
-***
-
-## ▷ Download Extensions
-
-* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)
-* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)
-* [svgexport](https://svgexport.io/)
-* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)
-* [Image Picka](https://github.com/eight04/image-picka)
 
 ***
 
@@ -574,7 +578,7 @@
 * [FaceMaker](http://facemaker.uvrg.org/) - 3D Face / Avatar Generator
 * [Recursivity](https://gregtatum.com/poems/recursive/5/) - 3D Tree Creator
 * [ModelViewer](https://modelviewer.dev/), [3DViewer](https://3dviewer.net/) or [F3D](https://f3d.app/) - 3D Model Viewers
-* [⁠BumpMesh](https://bumpmesh.com/) - 3D Model Texture Editor
+* [⁠BumpMesh](https://bumpmesh.com/) - 3D Model Texture Editor / [GitHub](https://github.com/CNCKitchen/stlTexturizer)
 * [Armorpaint](https://armorpaint.org/) - 3D Painting / [GitHub](https://github.com/armory3d/armorpaint)
 * [SculptGL](https://stephaneginier.com/sculptgl/) - 3D Sculpting
 * [MagicaVoxel](https://ephtracy.github.io/) or [Goxel](https://goxel.xyz/) - Voxel Art Editor / Interactive Path Tracing Renderer
@@ -781,17 +785,17 @@
 * ⭐ **[Immich](https://immich.app/)** / [Resources](https://awesome.immich.app/) / [Storage Server](https://pixelunion.eu/) / [Bulk Uploader](https://github.com/simulot/immich-go) / [Power Tools](https://github.com/varun-raj/immich-power-tools) / Docker / [Discord](https://discord.com/invite/immich) / [GitHub](https://github.com/immich-app/immich)
 * [Damselfly](https://github.com/Webreaper/Damselfly) / Docker
 * [Lap](https://julyx10.github.io/lap/) / Windows, macOS, Linux / [GitHub](https://github.com/julyx10/lap)
-* [HomeGallery](https://home-gallery.org/) / Docker
-* [LibrePhotos](https://github.com/LibrePhotos/librephotos) / Docker
+* [HomeGallery](https://home-gallery.org/) / Docker / [Discord](https://discord.gg/kbvmvadCwe) / [GitHub](https://github.com/xemle/home-gallery)
+* [LibrePhotos](https://docs.librephotos.com/) / Docker / [GitHub](https://github.com/LibrePhotos/librephotos)
 * [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)
 * [PhotoPrism](https://github.com/photoprism/photoprism) / Docker
-* [Photoview](https://github.com/photoview/photoview) / Docker
-* [Photonix](https://photonix.org/) / Docker
-* [Memories](https://memories.gallery/) - Self-host
-* [Piwigo](https://piwigo.org/) - Self-host
-* [PiGallery 2](https://bpatrik.github.io/pigallery2/) / Docker
-* [Chevereto](https://chevereto.com/) / Docker
-* [Photofield](https://github.com/SmilyOrg/photofield) - Self-host
+* [Photoview](https://photoview.github.io/) / Docker / [Discord](https://discord.com/invite/jQ392948u9) / [GitHub](https://github.com/photoview/photoview)
+* [Photonix](https://photonix.org/) / Docker / [GitHub](https://github.com/photonixapp/photonix)
+* [Memories](https://memories.gallery/) - Self-host / [GitHub](https://github.com/pulsejet/memories)
+* [Piwigo](https://piwigo.org/) / Docker / [GitHub](https://github.com/Piwigo/Piwigo)
+* [PiGallery 2](https://bpatrik.github.io/pigallery2/) / Docker / [GitHub](https://github.com/bpatrik/pigallery2)
+* [Chevereto](https://chevereto.com/) / Docker / [GitHub](https://github.com/chevereto/chevereto)
+* [Photofield](https://photofield.dev/) - Self-host / [GitHub](https://github.com/SmilyOrg/photofield)
 * [⁠Urocissa](https://hsa00000.github.io/urocissa/) - Handles Millions of Images / Docker / [GitHub](https://github.com/hsa00000/urocissa)
 
 ***
@@ -902,7 +906,7 @@
 * [PixelPeeper](https://pixelpeeper.com/) - Extract Lightroom Edits / Settings
 * [⁠Photons to Photos](https://www.photonstophotos.net/) - Photographic Sensor Performance Data
 * [PhotoEphemeris](https://photoephemeris.com/) - Photography Sunlight Calculator
-* [⁠DOF Simulator](https://dofsimulator.net/) - Interactive Depth of Field & Bokeh Simulator
+* [⁠DOF Simulator](https://dofsimulator.net/) or [Depth of Field](https://jherr.github.io/depth-of-field/) - Interactive Depth of Field & Bokeh Simulators
 * [MagicLantern](https://www.magiclantern.fm/) - Custom Canon EOS Firmware / [Unsupported](https://magiclantern.fandom.com/wiki/Other_dslr) / [Subreddit](https://www.reddit.com/r/MagicLantern/) / [Discord](https://discord.gg/uaY8akC)
 * [CHDK](https://chdk.fandom.com/wiki/CHDK) - Custom Canon PowerShot Firmware
 * [fSpy](https://fspy.io/) - Still Image Camera Matching

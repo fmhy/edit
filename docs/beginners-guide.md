@@ -6,7 +6,7 @@ Sites generally contain ads, some of which can be harmful, often leading to unwa
 
 However, it can be hard to tell them apart, which is why we strongly recommend the use of an **[adblocker](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/)**. For browsers, we recommend **[uBlock Origin (uBO)](https://github.com/gorhill/uBlock)**. Keep in mind we highly recommend using the full version of uBO rather than the lite version. Check the Browsers section below for our recommended ones. You can also use a **[Redirect Skipper](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools/#wiki_.25B7_redirect_bypass)** to skip annoying countdowns.
 
-For mobile, we recommend **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android/#wiki_.25B7_android_adblocking)**, which is also compatible with [iOS](https://adguard.com/en/adguard-ios/overview.html), and you can block ads in Android apps like YouTube and Reddit with **[Morphe](https://morphe.software/)**, which you can also [get precompiled](https://wispydocs.pages.dev/morphe-piko-obtainium/). Note that uBO works on mobile browsers like Firefox too.
+For mobile, we recommend **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android/#wiki_.25B7_android_adblocking)**, which is also compatible with [iOS](https://adguard.com/en/adguard-ios/overview.html), and you can block ads in Android apps like YouTube and Reddit with **[Morphe](https://morphe.software/)**, which you can also [get precompiled](https://wispydocs.pages.dev/morphe-obtainium/). Note that uBO works on mobile browsers like Firefox too.
 
 !!!note Using several adblockers, like uBO, AdGuard or DNS-level adblockers, at the same time can [mess things up](https://x.com/gorhill/status/1033706103782170625). This only happens with general-purpose adblockers, so it's perfectly okay to use uBO alongside something like SponsorBlock.
 
@@ -72,7 +72,7 @@ If you see a string of text that looks like this `aHR0cHM6Ly9mbWh5Lm5ldC8`, you 
 
 * **Streaming: [SpotX](https://github.com/SpotX-Official/SpotX) / [Monochrome](https://monochrome.st/)**
 * **Downloading: [lucida](https://lucida.to/) / [Nicotine+](https://nicotine-plus.org/)**
-* **Android: [Morphe](https://wispydocs.pages.dev/morphe-piko-obtainium/) (YTM Patch) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**
+* **Android: [Morphe](https://wispydocs.pages.dev/morphe-obtainium/) (YTM Patch) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**
 * **iOS: [⁠8SPINE](https://apps.apple.com/app/8spine-the-music-app/id6755934415) / [Modules](https://8spine-modules.pages.dev/) / [EeveeSpotifyReincarnated](https://t.me/eeveespotify_hazel)**
 * **Tracking: [RateYourMusic](https://rateyourmusic.com/) / [Last.fm](https://www.last.fm/)**
 * **Discovery: [RYM Charts](https://rateyourmusic.com/charts/) / [AnyDecentMusic](https://www.anydecentmusic.com/) / [NTS Radio](https://www.nts.live/)**
