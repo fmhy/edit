@@ -47,6 +47,7 @@ export const ICON_LINKS: IconLinkSpec[] = [
   { label: 'X', iconClass: 'i-carbon:logo-x' },
   { label: 'Mastodon', iconClass: 'i-mdi:mastodon' },
   { label: 'BlueSky', iconClass: 'i-carbon:logo-bluesky' },
+  { label: 'Fluxer', iconClass: 'i-simple-icons:fluxer' },
   {
     name: 'Tor',
     label: '.onion',
