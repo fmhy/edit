@@ -196,6 +196,7 @@
 * [SaveGame.Pro](https://savegame.pro/) - PC
 * [Saves For Games](https://savesforgames.com/) - PC
 * [GC Saves](https://gc-saves.com/) - Gamecube / [Discord](https://discord.gg/yb5DFx5)
+* [SaveFileEditor](https://www.savefileeditor.app/) - Online Game Save Editor
 * [Save Editor Online](https://www.saveeditonline.com/) - Game Save Editor
 * [⁠XGP-save-extractor](https://github.com/Z1ni/XGP-save-extractor) - Extract Xbox Game Pass Saves for PC
 
