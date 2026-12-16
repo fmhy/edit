@@ -410,6 +410,7 @@
 * ⭐ **[ADS-B Exchange](https://globe.adsbexchange.com/)**, [Airplanes.live](https://globe.airplanes.live/) / [Mobile](https://github.com/d4rken-org/airplanes-live-app), [⁠Flight Viz](https://flight-viz.com/), [FlightAware](https://www.flightaware.com/), [FlightRadar24](https://www.flightradar24.com/), [PlaneFinder](https://planefinder.net/) or [Radarbox](https://www.airnavradar.com/) - Live Flight Trackers
 * [VisaIndex](https://visaindex.com/) - Worldwide Travel Visa Guides
 * [Google Flights](https://www.google.com/travel/flights) or [⁠SkyScanner](https://skyscanner.net/) - Compare / Book Flights
+* [⁠Fli](https://github.com/punitarani/fli) - Google Flights Search / Comparisons CLI
 * [⁠AeroLOPA](https://www.aerolopa.com/) or [⁠SeatMaps](https://seatmaps.com/) - Flight Seat Maps / Features / Reviews
 * [Matrix](https://matrix.itasoftware.com/) - Airfare Search
 * [SkyVector](https://skyvector.com/) - Flight Planner
@@ -1790,7 +1791,6 @@
 * ↪️ **[Learning Sites & Virtual Tours](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/edu#wiki_.25BA_learning_sites)**
 * ⭐ **[The Pudding](https://pudding.cool/)** - Explains Ideas w/ Visual Essays
 * ⭐ **[Ranker](https://www.ranker.com/)**, [Rank Engine](https://www.pubmeeple.com/ranking-engine), [Topsters](https://topsters.org/), [Listography](https://listography.com/), [TheTopsTens](https://www.thetoptens.com/) or [ListVerse](https://listverse.com/) - Create / Explore Ranked Lists
-* ⭐ **[TierMaker](https://tiermaker.com/)**, [GOATY](https://goaty.gg/) or [OpenTierBoy](https://www.opentierboy.com/) / [GitHub](https://github.com/infinia-yzl/opentierboy) - Create / Explore Tier Lists
 * [Wiki List of Lists of Lists](https://en.wikipedia.org/wiki/List_of_lists_of_lists) - Index of Wiki Lists
 * [Iceberg Charts](https://www.reddit.com/r/IcebergCharts/) or [⁠Iceberg Threads](https://icebergthreads.com/) - Explore Obscure Topics
 * [DamnInteresting](https://www.damninteresting.com/) - Interesting Stories
@@ -1901,6 +1901,7 @@
 
 * ↪️ **[Random Sites / Discovery](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/misc#wiki_.25B7_random_sites_.2F_discovery)**
 * ⭐ **[TheOnion](https://theonion.com/)** - Satirical News Articles
+* ⭐ **[TierMaker](https://tiermaker.com/)**, [GOATY](https://goaty.gg/), [⁠Dynamic Tier List](https://cryptizism.github.io/dynamic-tier-list/) / [GitHub](https://github.com/Cryptizism/dynamic-tier-list) or [OpenTierBoy](https://www.opentierboy.com/) / [GitHub](https://github.com/infinia-yzl/opentierboy) - Create / Explore Tier Lists
 * ⭐ **[Copypasta Text](https://copypastatext.com/)** - Copypasta Databases
 * ⭐ **[CreepyPasta](https://www.creepypasta.com/)** - Creepypasta Database
 * ⭐ **[⁠Trollpasta Wiki](https://trollpasta.com/wiki/Trollpasta_Wiki)** - Trollpasta Database / Wiki

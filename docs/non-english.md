@@ -1673,7 +1673,7 @@
 
 ## ▷ Streaming / İzleme
 
-* ⭐ **[Dizi Film Botu](https://t.me/Difix9Bot)** - Movies / TV / Anime / Sub / Dub / 4K / 2K / 1080p / Documentaries
+* ⭐ **[Dizi Film Botu](https://t.me/Difix9Bot)** - Movies / TV / Anime / Sub / Dub / 4K / 2K / 1080p / Documentaries / Telegram Required
 * ⭐ **[Hdfilmcehennemi](https://www.hdfilmcehennemi.nl/)** - Movies / TV / Sub / Dub / 1080p / Region Locked
 * ⭐ **[FullHDFilmizlesene](https://www.fullhdfilmizlesene.now/)** - Movies / Sub / Dub / 1080p
 * ⭐ **[⁠AniHub](https://anihub.com.tr/)** - Anime / 1080p / 4K / Sub / Dub / Region Locked
@@ -1693,8 +1693,8 @@
 
 ## ▷ Reading / Okuma
 
-* [Kitap](https://t.me/addlist/ioGiM9KIZvhjOTZk) - Books
-* [E kütüphanem](https://t.me/addlist/og2-cDRwlu9mOTY0) - Books
+* [Kitap](https://t.me/addlist/ioGiM9KIZvhjOTZk) - Books / Telegram Required
+* [E kütüphanem](https://t.me/addlist/og2-cDRwlu9mOTY0) - Books / Telegram Required
 * [⁠Hattusa](https://hattusa.club/) - Books
 * [kitab-evi](https://kitab-evi.com/) - Books
 * [Manga Denizi](https://www.mangadenizi.net/) - Manga / [Discord](https://discord.com/invite/8zBMSGZ)
