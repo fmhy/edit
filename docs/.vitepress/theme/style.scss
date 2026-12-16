@@ -4,6 +4,12 @@ html {
 
 :root {
   --fmhy-scroll-inset: calc(var(--vp-nav-height) + 16px);
+  /* Note icons. Fixed hues so info vs warning stay distinguishable in every
+     theme (the brand/custom-block colours get overridden per theme). */
+  --fmhy-note-icon: theme('colors.swarm.500');
+  --fmhy-note-icon-hover: theme('colors.swarm.600');
+  --fmhy-note-icon-warning: theme('colors.carnation.500');
+  --fmhy-note-icon-warning-hover: theme('colors.carnation.600');
   --fmhy-c-accent-subtle: color-mix(
     in srgb,
     var(--vp-c-brand-1) 7%,
@@ -73,6 +79,13 @@ html {
   );
   /* Selection */
   --vp-c-selection-bg: theme('colors.swarm.200');
+  --fmhy-scrollbar-thumb: color-mix(
+    in srgb,
+    var(--vp-c-text-1) 24%,
+    transparent
+  );
+  --fmhy-tooltip-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.16), 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
 .dark {
@@ -81,6 +94,12 @@ html {
   --vp-c-brand-2: theme('colors.swarm.500');
   --vp-c-brand-3: theme('colors.swarm.700');
   --vp-c-brand-soft: theme('colors.swarm.300');
+
+  /* Note icons: lighter steps for dark backgrounds */
+  --fmhy-note-icon: theme('colors.swarm.400');
+  --fmhy-note-icon-hover: theme('colors.swarm.300');
+  --fmhy-note-icon-warning: theme('colors.carnation.400');
+  --fmhy-note-icon-warning-hover: theme('colors.carnation.300');
 
   /* Colors: Background */
   --vp-c-bg: rgb(26, 26, 26);
@@ -118,6 +137,21 @@ html {
   --vp-scroll-match-bg: color-mix(in srgb, var(--vp-c-brand-soft) 38%, black);
   /* Selection */
   --vp-c-selection-bg: theme('colors.swarm.800');
+  --fmhy-scrollbar-thumb: color-mix(
+    in srgb,
+    var(--vp-c-text-1) 22%,
+    transparent
+  );
+  --fmhy-tooltip-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+html.dark.amoled {
+  --fmhy-scrollbar-thumb: color-mix(
+    in srgb,
+    var(--vp-c-text-1) 18%,
+    transparent
+  );
 }
 
 html[data-theme='monochrome'] {
@@ -227,6 +261,11 @@ html[data-theme='monochrome'] {
   text-decoration-style: solid;
 }
 
+html:not(.monolith) .vp-doc .custom-block :not(pre) > code {
+  color: inherit;
+  background-color: color-mix(in srgb, currentColor 16%, transparent);
+}
+
 ::selection {
   background-color: var(--vp-c-selection-bg);
 }
@@ -267,6 +306,42 @@ html[data-theme='monochrome'] {
   padding-bottom: 0;
 }
 
+@media (pointer: fine) {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--fmhy-scrollbar-thumb);
+    border-radius: 14px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--vp-c-text-3);
+  }
+
+  html::-webkit-scrollbar-thumb {
+    border-radius: 2px;
+  }
+
+  html::-webkit-scrollbar-thumb:hover {
+    background-color: var(--vp-c-brand-1);
+  }
+
+  @supports selector(::-moz-progress-bar) {
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: var(--fmhy-scrollbar-thumb) transparent;
+    }
+  }
+}
+
 .VPSidebar::-webkit-scrollbar {
   block-size: 4px;
   border-end-end-radius: 14px;
@@ -275,7 +350,7 @@ html[data-theme='monochrome'] {
 }
 
 .VPSidebar::-webkit-scrollbar-thumb {
-  background-color: var(--vp-c-divider);
+  background-color: var(--fmhy-scrollbar-thumb);
   border-radius: 14px;
 }
 
@@ -568,6 +643,10 @@ html.halloween {
   color: var(--vp-c-text-1);
 }
 
+.tooltip-card {
+  box-shadow: var(--fmhy-tooltip-shadow) !important;
+}
+
 .v-popper--theme-theme-selector .v-popper__inner {
   --appearance-panel-surface: var(--vp-c-bg);
   padding: 6px;
@@ -731,6 +810,7 @@ body,
   min-height: 100vh;
   min-height: 100dvh;
 }
+
 /* Align inline platform and social icons (Discord, Reddit, Tor, etc.) relative to text baseline */
 .vp-doc [class*='i-'] {
   vertical-align: -0.24em;
@@ -1085,4 +1165,51 @@ html[data-theme='dracula'] {
   .VPNavBarSearch {
     padding-left: 12px !important;
   }
+}
+
+/* Red themes: the brand colour is already red, so warning notes switch to
+   amber to keep standing out. Same note.svg glyph, only the colour changes. */
+html:is([data-theme='color-carnation'], [data-theme='color-cerise']) {
+  --fmhy-note-icon-warning: #d97706;
+  --fmhy-note-icon-warning-hover: #b45309;
+
+  &.dark {
+    --fmhy-note-icon-warning: #fbbf24;
+    --fmhy-note-icon-warning-hover: #fcd34d;
+  }
+}
+
+/* "NEW" pill for entries added in the last week (see generate-removed.js). */
+:root {
+  --fmhy-new-badge-bg: #e5e5ea;
+  --fmhy-new-badge-text: #1c1c1e;
+}
+
+.dark {
+  --fmhy-new-badge-bg: #3a3a3c;
+  --fmhy-new-badge-text: #ffffff;
+}
+
+.vp-doc li.new .new-badge {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0.1em 0.5em;
+  border: 0;
+  border-radius: 999px;
+  font-family: inherit;
+  background-color: var(--fmhy-new-badge-bg);
+  color: var(--fmhy-new-badge-text);
+  font-size: 0.7em;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  vertical-align: 0.12em;
+  cursor: pointer;
+  user-select: text;
+}
+
+/* Real text so the browser's own find (Ctrl+F) and copy can see it. */
+.vp-doc li.new .new-badge-text {
+  display: inline;
+  text-transform: uppercase;
 }

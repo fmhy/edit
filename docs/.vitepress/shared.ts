@@ -29,6 +29,58 @@ export const meta = {
   }
 }
 
+interface IconLinkSpec {
+  label: string
+  iconClass: string
+  name?: string
+  tooltip?: string
+  requireSlash?: boolean
+}
+
+export const ICON_LINKS: IconLinkSpec[] = [
+  { label: 'Discord', iconClass: 'i-carbon:logo-discord' },
+  { label: 'GitHub', iconClass: 'i-carbon:logo-github' },
+  { label: 'GitLab', iconClass: 'i-carbon:logo-gitlab', requireSlash: true },
+  { label: 'Source Code', iconClass: 'i-gravity-ui:code' },
+  { label: 'Telegram', iconClass: 'i-mdi:telegram' },
+  { label: 'Subreddit', tooltip: 'Reddit', iconClass: 'i-mdi:reddit' },
+  { label: 'X', iconClass: 'i-carbon:logo-x' },
+  { label: 'Mastodon', iconClass: 'i-mdi:mastodon' },
+  { label: 'BlueSky', iconClass: 'i-carbon:logo-bluesky' },
+  {
+    name: 'Tor',
+    label: '.onion',
+    iconClass: 'i-simple-icons:torbrowser w-1em h-1em'
+  }
+]
+
+export const REDDIT_WIKI_PATHS: Record<string, string> = {
+  ai: '/ai',
+  'adblock-vpn-privacy': '/privacy',
+  android: '/mobile',
+  games: '/gaming',
+  reading: '/reading',
+  download: '/downloading',
+  torrent: '/torrenting',
+  edu: '/educational',
+  'system-tools': '/system-tools',
+  'file-tools': '/file-tools',
+  'internet-tools': '/internet-tools',
+  'social-media': '/social-media-tools',
+  'text-tools': '/text-tools',
+  'video-tools': '/video-tools',
+  'audio-tools': '/audio-tools',
+  'game-tools': '/gaming-tools',
+  video: '/video',
+  audio: '/audio',
+  linux: '/linux-macos',
+  'non-eng': '/non-english',
+  misc: '/misc',
+  storage: '/storage',
+  'dev-tools': '/developer-tools',
+  'image-tools': '/image-tools'
+}
+
 export const excluded = [
   'readme.md',
   'single-page',
@@ -106,7 +158,7 @@ export const feedback = `<a href="/feedback" class="feedback-footer">Made with �
 
 export const socialLinks: DefaultTheme.SocialLink[] = [
   { icon: 'github', link: 'https://github.com/fmhy/edit' },
-  { icon: 'discord', link: 'https://github.com/fmhy/FMHY/wiki/FMHY-Discord' },
+  { icon: 'discord', link: '/other/discord' },
   {
     icon: 'reddit',
     link: 'https://reddit.com/r/FREEMEDIAHECKYEAH'
@@ -138,8 +190,11 @@ export const nav: DefaultTheme.NavItem[] = [
       { text: '💬 Feedback', link: '/feedback' },
       { text: '💾 Backups', link: '/other/backups' },
       { text: '📖 Piracy Glossary', link: 'https://fluffle.cc/piracyglossary' },
-      { text: '🕊️ SFW FMHY', link: 'https://fmhy.xyz/' },
-      { text: '🏷️ FMHY Badge', link: 'https://jmcrafter26.github.io/badges/cozy/?search=fmhy' },
+      { text: '🕊️ SFW FMHY', link: 'https://fmhy.vencat.dev/other/backups#sfw-instances' },
+      {
+        text: '🏷️ FMHY Badge',
+        link: 'https://jmcrafter26.github.io/badges/cozy/?search=fmhy'
+      },
       { text: '🎨 Wallpapers', link: '/other/wallpapers' },
       {
         text: '💡 Site Hunting',

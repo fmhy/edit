@@ -20,21 +20,19 @@
     "format:check": "prettier --cache --check .",
     "lint": "eslint --cache .",
     "lint:md": "node scripts/lint-markdown.js || true",
-    "prepare": "simple-git-hooks"
+    "prepare": "simple-git-hooks",
+    "test": "node --test"
   },
   "simple-git-hooks": {
     "pre-commit": "sh scripts/pre-commit.sh"
   },
   "lint-staged": {
-    "*.{js,ts,vue,json}": [
-      "prettier --cache --check",
-      "eslint"
-    ],
-    "docs/**/*.md": [
-      "node scripts/lint-markdown.js"
-    ]
+    "*": "prettier --cache --check --ignore-unknown",
+    "*.{js,mjs,cjs,ts,mts,cts,vue}": "eslint --no-warn-ignored",
+    "docs/**/*.md": "node scripts/lint-markdown.js"
   },
   "dependencies": {
+    "@ternlight/base": "0.1.1",
     "@vueuse/core": "^14.4.0",
     "@vueuse/integrations": "^14.4.0",
     "consola": "^3.4.2",
