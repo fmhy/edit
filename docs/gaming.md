@@ -827,6 +827,7 @@
 ***
 
 ## ▷ Unblocked Games
+* [SchoolBros](https://schoolbros.uk/) - Retro, Flash, and PC-port browser games
 
 * **Note** - These are browser game collections that should be unblocked in most places.
 
