@@ -74,7 +74,7 @@ const LABEL_REDIRECT_EXCEPTIONS = {
   ])
 }
 const ICON_LABELS = new Map(
-  'Discord|GitHub|GitLab|Source Code|Telegram|Subreddit|X|Mastodon|BlueSky|.onion'
+  'Discord|Fluxer|GitHub|GitLab|Source Code|Telegram|Subreddit|X|Mastodon|BlueSky|.onion'
     .split('|')
     .map((label) => [label.toLowerCase(), label])
 )
