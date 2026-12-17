@@ -155,7 +155,7 @@
 * [ArtistAssistApp](https://artistassistapp.com/) - Useful Painting Tools / Web
 * [Inscribed](https://inscribed.app/) - Sketch-Based Slides / Web / [GitHub](https://github.com/chunrapeepat/inscribed)
 * [Sketch Toy](https://www.sketchtoy.com/) - Drawing / Sketching / Web
-* [tldraw](https://www.tldraw.com/) - Drawing / Sketching / Web
+* [tldraw](https://www.tldraw.com/) - Drawing / Sketching / Web / [GitHub](https://github.com/tldraw/tldraw)
 * [Ok! So](https://okso.app/) - Drawing / Sketching / Web
 * [Kleki](https://kleki.com/) - Drawing / Sketching / Web
 * [Sketchbook](https://www.sketchbook.com/) - Drawing / Sketching / Android, iOS

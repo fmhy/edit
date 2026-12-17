@@ -255,7 +255,7 @@
 * [rNote](https://rnote.flxzt.net/) - Handwritten Notes / Windows, macOS, Linux / [GitHub](https://github.com/flxzt/rnote)
 * [Notein](https://www.notein.ai/) / [Features](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks) (search) - Handwritten Notes / Android
 * [Text to Handwriting](https://saurabhdaware.github.io/text-to-handwriting/) - Text to Handwriting Converters
-* [tldraw](https://www.tldraw.com/) - Whiteboard
+* [tldraw](https://www.tldraw.com/) - Whiteboard / [GitHub](https://github.com/tldraw/tldraw)
 * [DGM](https://app.dgmjs.dev/) - Whiteboard
 * [NotebookCast](https://www.notebookcast.com/) - Whiteboard
 * [Drawdy](https://drawdy.io/) - Whiteboard

@@ -1,7 +1,7 @@
 # Contribution Guide
 
 > [!NOTE]
-> Some of these steps are easier if you're in our [Discord](https://fmhy.net/other/discord). It opens every Friday.
+> Some of these steps are easier if you're in our [Discord](/other/discord). It opens every Friday.
 
 Here you'll find some general guidelines for those who would like to start contributing. There are multiple ways to do this:
 
@@ -13,15 +13,15 @@ Here you'll find some general guidelines for those who would like to start contr
 ## Submissions
 
 > [!NOTE]
-> For bigger changes to the wiki, such as debloating efforts or the restructuring of a page/section, you must first discuss these with us via [Discord](https://fmhy.net/other/discord) before opening a [Pull Request](https://github.com/fmhy/edit/pulls).
+> For bigger changes to the wiki, such as debloating efforts or the restructuring of a page/section, you must first discuss these with us via [Discord](/other/discord) before opening a [Pull Request](https://github.com/fmhy/edit/pulls).
 
 **Don't submit any of the following:**
 
-- **💰️ Paid / Trial Sites** - We don't accept any paid or free trial only entries, with the exception of select paid [VPNs](https://fmhy.net/privacy#vpn) and [Debrid](https://fmhy.net/downloading#debrid-leeches).
-- **🕹️ Emulators** - Already listed on [Index Sites](https://fmhy.net/gaming#emulators).
+- **💰️ Paid / Trial Sites** - We don't accept any paid or free trial only entries, with the exception of select paid [VPNs](/privacy#vpn) and [Debrid](/downloading#debrid-leeches).
+- **🕹️ Emulators** - Already listed on [Index Sites](/gaming#emulators).
 - **🌐 Web Browsers** - Good open-source browsers are already listed, so we just accept indexes, privacy-focused, and good mobile ones.
-- **🔻 Leeches** - Unless it's not already listed on existing [Leech Lists](https://fmhy.net/downloading#debrid-leeches), don't submit these.
-- **🐧 Linux Distros** - Already listed on [Index Sites](https://fmhy.net/linux-macos#linux-distros).
+- **🔻 Leeches** - Unless it's not already listed on existing [Leech Lists](/downloading#debrid-leeches), don't submit these.
+- **🐧 Linux Distros** - Already listed on [Index Sites](/linux-macos#linux-distros).
 - **🌍 Non-English Software** - We don't add non-English software sites (APKs, games, torrents, etc.) unless they have a very good reputation.
 - **🗂️ Coding Libraries** - There are too many of them, and there are better places to find them.
 - **🎲 Mining / Betting Sites** - Don't submit anything related to betting, mining, BINs, CCs, etc.
@@ -34,7 +34,7 @@ For submitting new links, follow these steps:
 
 - Make sure it's not already in the wiki. The easiest way to do this is to check our [Single Page](https://fmhy.net/single-page.md) / [2](https://api.fmhy.net/single-page) using `Ctrl+F` (Windows) or `Command (⌘) + F` (macOS).
 - Don't spam a bunch of un-tested links at once. Try to only send things you genuinely feel might be worth adding.
-- Reach out via the feedback system, [GitHub](https://github.com/fmhy/edit), or join our [Discord](https://fmhy.net/other/discord). Note that we have to check sites ourselves, so using an issue rather than a pull request is easier.
+- Reach out via the feedback system, [GitHub](https://github.com/fmhy/edit), or join our [Discord](/other/discord). Note that we have to check sites ourselves, so using an issue rather than a pull request is easier.
 - You can optionally include socials, tools, or any other additional info alongside the entry.
 
 ### Reporting a Site
@@ -44,13 +44,13 @@ For submitting new links, follow these steps:
 
 For changes to existing entries, follow these steps:
 
-- Reach out via the feedback system, [GitHub](https://github.com/fmhy/edit), or join our [Discord](https://fmhy.net/other/discord).
+- Reach out via the feedback system, [GitHub](https://github.com/fmhy/edit), or join our [Discord](/other/discord).
 - Feel free to leave contact info when using the feedback system, if needed. Only trusted staff can view this.
 - If you'd like to report a site removal or star change, you must include details as to why your changes should be accepted.
 
 ### Link Testing
 
-All additions have to first go through our testing process on [Discord](https://fmhy.net/other/discord).
+All additions have to first go through our testing process on [Discord](/other/discord).
 
 You can help us test new sites to figure out their use case, safety, and whether they'd be a good fit for the wiki.
 
@@ -64,7 +64,7 @@ For these reasons, there are too many conditions and nuances to satisfy to make 
 
 Note that we do try to order sections from best to worst, and if multiple links are on the same line, only the **bold** ones are considered stars.
 
-If you're unsure, ask in the wiki channels on [Discord](https://fmhy.net/other/discord) and wait for a staff member to reply.
+If you're unsure, ask in the wiki channels on [Discord](/other/discord) and wait for a staff member to reply.
 
 ### Notes: Regular vs Warning
 
@@ -136,6 +136,6 @@ This creates an environment in the browser [(with 60h/month free quota)](https:/
 
 #### Local Instance
 
-Making changes on a local repository may require a basic understanding of Git. You can find learning resources [here](https://fmhy.net/educational#developer-learning).
+Making changes on a local repository may require a basic understanding of Git. You can find learning resources [here](/educational#developer-learning).
 
-More info on manual setup can be found [here](https://fmhy.net/other/selfhosting).
+More info on manual setup can be found [here](/other/selfhosting).
