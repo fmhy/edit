@@ -523,7 +523,7 @@
 * [Oh, My Dots!](https://www.ohmydots.com/) - Connect the Dots Game
 * [BreakLock](https://maxwellito.github.io/breaklock/) - Pattern Lock Game / [GitHub](https://github.com/maxwellito/breaklock)
 * [Kuku Kube](https://kuku-kube.com/) - Find the Different Squares
-* [MazeGenerator](https://www.mazegenerator.net/), [Maze Toys](https://maze.toys/) or [Maze](https://www.epgsoft.com/maze/) - Maze Generators
+* [MazeGenerator](https://www.mazegenerator.net/), [Maze Toys](https://maze.toys/), [Maze](https://www.epgsoft.com/maze/) or [Maze Generator](https://mazegenerator.app/) - Maze Generators
 
 ***
 
