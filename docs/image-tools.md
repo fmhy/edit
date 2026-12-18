@@ -74,6 +74,7 @@
 * ⭐ **[image-upscaling](https://image-upscaling.net/)** - Image Upscaling / Web
 * [⁠bigger.pics](https://bigger.pics/) - Image Upscaling / Web
 * [chaiNNer](https://chainner.app/) - Image Upscaling / Windows, macOS, Linux / [GitHub](https://github.com/chaiNNer-org/chaiNNer)
+* [⁠LocalSR](https://localsr.com/) - Image Upscaling / All Platforms / [GitHub](https://github.com/HerRei/local-upscale)
 * [InColor](https://www.myheritage.com/incolor) - B&W Image Colorization / Web / Requires Sign-Up
 * [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Image Restoration Algorithms / Windows, macOS, Linux
 * [Face Restoration](https://github.com/TencentARC/GFPGAN) or [CodeFormer](https://github.com/sczhou/CodeFormer) - Face Restoration Algorithms / Windows, macOS, Linux
@@ -789,7 +790,7 @@
 * [HomeGallery](https://home-gallery.org/) / Docker / [Discord](https://discord.gg/kbvmvadCwe) / [GitHub](https://github.com/xemle/home-gallery)
 * [LibrePhotos](https://docs.librephotos.com/) / Docker / [GitHub](https://github.com/LibrePhotos/librephotos)
 * [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)
-* [PhotoPrism](https://github.com/photoprism/photoprism) / Docker
+* [PhotoPrism](https://www.photoprism.app/) / Docker / [GitHub](https://github.com/photoprism/photoprism)
 * [Photoview](https://photoview.github.io/) / Docker / [Discord](https://discord.com/invite/jQ392948u9) / [GitHub](https://github.com/photoview/photoview)
 * [Photonix](https://photonix.org/) / Docker / [GitHub](https://github.com/photonixapp/photonix)
 * [Memories](https://memories.gallery/) - Self-host / [GitHub](https://github.com/pulsejet/memories)
