@@ -1205,6 +1205,7 @@
 * [DownSub](https://downsub.com/) - Download Subs from Video Sites
 * [SaveSubs](https://www.savesubs.com/) - Extract Subtitles from Online Videos
 * [⁠ytsubdl](https://ytsubdl.com/) - Extract Subtitles/Transcript from YouTube Videos
+* [YT to Text](https://yttotext.com/) - Extract YouTube Subtitles & Timestamped Transcripts
 
 ***
 
