@@ -24,7 +24,7 @@ Verified instances that mirror the official FMHY [repository](https://github.com
 * [fmhy.ou0.cc](https://fmhy.ou0.cc/)
 * [fmhy.jvbf.dev](https://fmhy.jvbf.dev/)
 * [a-fmhy.pages.dev](https://a-fmhy.pages.dev/) / [GitHub](https://github.com/LandWarderer2772/A-FMHY)
-* [fmhy.artistgrid.cx](https://fmhy.artistgrid.cx/) (Mirrors: [2](https://fmhy.artistgrid.pp.ua/)/[4](https://fmhy.flax.rip/)/[5](https://fmhy.monochrome.tf/)/[6](https://fmhy.pp.ua/)/[7](https://fmhy.prigoana.com/)/[8](https://fmhy.prigoana.pp.ua/)/[9](https://fmhy.axinstagram.com/)/[10](https://fmhy.axintsagram.com/)/[11](https://fmhy.axinstagram.world/))
+* [fmhy.artistgrid.cx](https://fmhy.artistgrid.cx/) (Mirrors: [2](https://fmhy.flax.rip/)/[3](https://fmhy.prigoana.com/)/[4](https://fmhy.axinstagram.com/)/[5](https://fmhy.axintsagram.com/)/[6](https://fmhy.axinstagram.world/))
 
 ***
 
