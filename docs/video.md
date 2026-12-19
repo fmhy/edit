@@ -583,7 +583,6 @@
 * [TheTVApp](https://thetvapp.plus/)
 * [F1 Live](https://flive.st/)
 * [Rerace](https://www.rerace.lol/sports/)
-* [MainPortal66](https://mainportal66.com/)
 * [⁠FCTV33](https://www.fctv33go.quest/) / [Telegram](https://t.me/madplay77_b)
 * [VIP Box Sports](https://vipleague.li/), [2](https://olympiclive.me/), [3](https://fbstream.st/) / [Mirrors](https://rentry.co/vipbox-mirrors)
 * [FawaNews](http://www.fawanews.sc/)
