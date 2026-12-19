@@ -103,17 +103,18 @@
 * [Tablacus Explorer](https://tablacus.github.io/explorer_en.html) / [GitHub](https://github.com/tablacus/TablacusExplorer) or [Multi Commander](https://multicommander.com/) - Tab File Managers
 * [Vifm](https://vifm.info/) - Vim-Based File Manager / [GitHub](https://github.com/vifm/vifm)
 * [eza](https://eza.rocks/) / [GitHub](https://github.com/eza-community/eza) or [lsd](https://github.com/lsd-rs/lsd) - Modern `ls` Replacements
-* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser) or [⁠copyparty](https://github.com/9001/copyparty/) - Self-Hosted Web File Managers
+* [FileBrowser Quantum](https://filebrowserquantum.com/) / [GitHub](https://github.com/gtsteffaniak/filebrowser) or [⁠copyparty](https://copyparty.eu/) / [GitHub](https://github.com/9001/copyparty/) - Self-Hosted Web File Managers
 
 ***
 
-## ▷ File Searching
+## ▷ File Search
 
 * ⭐ **[Everything](https://voidtools.com/)** - File Search Engine / [Date Searching](https://rentry.co/etfd) / [Taskbar Integration](https://github.com/srwi/EverythingToolbar)
 * [Recoll](https://www.recoll.org/) - File Search Engine / [Addon](https://addons.mozilla.org/en-US/firefox/addon/recoll-we/)
 * [DocFetcher](https://docfetcher.sourceforge.io/) - File Search Engine
 * [Orange](https://0-range.github.io/) - File Search Engine
 * [AnyTXT](https://anytxt.net/) - File Search Engine
+* [⁠Anything](https://github.com/prash-p/anything) - File Search Engine
 * [⁠Lertaro](https://github.com/Lertaro/Lertaro) - File Search Engine
 * [WizFile](https://antibody-software.com/wizfile/) - File Search Engine
 * [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) or [dnGrep](https://dngrep.github.io/) - Windows GUI Grep Utilities

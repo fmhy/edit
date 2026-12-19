@@ -53,4 +53,4 @@ Official mirrors and alternative ways to view FMHY.
 
 ### Backups of this Page
 
-[FMHY.net](https://fmhy.net/other/backups) / [Reddit](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/backups) / [GitHub](https://github.com/nbats/FMHY/wiki/Backups/) / [Rentry](https://rentry.co/FMHYbackups/)
+[FMHY.net](https://fmhy.net/other/backups) / [Reddit](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/backups) / [GitHub](https://github.com/fmhy/FMHY/wiki/Backups) / [Rentry](https://rentry.co/FMHYbackups/)
