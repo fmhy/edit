@@ -274,7 +274,7 @@
 * [RiotPixels](https://en.riotpixels.com/) - Game Database / Screenshots / Reviews
 * [rate.house](https://rate.house/chart/game) or [listal](https://www.listal.com/) - Game Ratings / Reviews / Collection Lists
 * [IMDb Advanced Search](https://www.imdb.com/search/) - Video Game Credits / Release Information / Advanced Search
-* [Incendar](https://incendar.com/), [gamereleases.gg](https://gamereleases.gg/) or [Midloop](https://midloop.net/) - Upcoming Game Releases / Release Calendars / [Midloop Discord](https://discord.gg/AvUxR59Yv5)
+* [Incendar](https://incendar.com/) or [gamereleases.gg](https://gamereleases.gg/) - Upcoming Game Releases / Release Calendars
 * [GOG Database](https://www.gogdb.org/) - GOG Store Database / Game Metadata / Price Histories
 * [VNDB](https://vndb.org/) - Visual Novel Database / Tags / Characters / Releases / [API](https://api.vndb.org/kana)
 * [JRPGC](https://jrpgc.com/) - JRPG Databases / [Discord](https://discord.com/invite/jrpgc)
