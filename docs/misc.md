@@ -1152,7 +1152,7 @@
 # ► Shopping
 
 
-* **Note** - Make sure to install an [adblocker](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_adblocking) when using these sites.
+* **Note** - Make sure to install an [adblocker](https://fmhy.net/privacy#adblocking) when using these sites.
 
 ***
 
