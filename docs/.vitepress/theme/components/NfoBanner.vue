@@ -10,6 +10,12 @@ const isHome = computed(
     Boolean(frontmatter.value.isHome ?? frontmatter.value.layout === 'home') ||
     page.value.relativePath === 'index.md'
 )
+
+const tagline = computed(
+  () =>
+    frontmatter.value.hero?.tagline ||
+    'The largest collection of free stuff on the internet!'
+)
 </script>
 
 <template>
@@ -27,6 +33,7 @@ const isHome = computed(
       <span class="nfo-presents-label">p r e s e n t s</span>
       <span class="nfo-presents-dither" />
     </div>
+    <p class="nfo-tagline">{{ tagline }}</p>
     <div class="nfo-wave-divider" aria-hidden="true" />
   </section>
 </template>
