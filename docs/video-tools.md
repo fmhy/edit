@@ -487,7 +487,7 @@
 * [VFXmed](https://www.vfxmed.com/)
 * [Team V.R Releases](https://rentry.co/FMHYB64#team-vr)
 * [flex_cg_vfx](https://t.me/flex_cg_vfx)
-* [Download Pirate](https://www.downloadpirate.com/) - **Use [Adblock](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/#wiki_.25BA_adblocking)** / [Discord](https://discord.gg/ucTvVtBz9Z)
+* [Download Pirate](https://www.downloadpirate.com/) - **[Use Adblock](https://fmhy.net/privacy#adblocking)** / [Discord](https://discord.gg/ucTvVtBz9Z)
 * [Ae Blender](https://www.aeblender.com/)
 * [HunterAE](https://hunterae.com/)
 * [⁠ScenePacks](https://t.me/moviescenepack)

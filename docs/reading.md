@@ -453,7 +453,7 @@
 * [MeguAnimes Manga](https://meguanime.com/manga)
 * [Mgread](https://mgread.io/)
 * [Scans.gg](https://scans.gg/changelog) / [Discord](https://discord.gg/cYFgYu66rx)
-* [MangaBerri](https://mangaberri.com/) - Use [Adblock](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/#wiki_.25BA_adblocking)
+* [MangaBerri](https://mangaberri.com/) - [Use Adblock](https://fmhy.net/privacy#adblocking)
 * [⁠Mgeko](https://www.mgeko.cc/) - Manhwa / Manhua
 * [Webtoon](https://www.webtoons.com/) - Manhwa / [Discord](https://discord.com/invite/webtoonofficial)
 * [⁠FreeManhwa](https://freemanhwa.net/) - Manhwa

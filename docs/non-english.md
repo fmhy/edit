@@ -314,7 +314,7 @@
 
 ## ▷ Light Novels
 
-* [jpxs123.cc](https://jpxs123.top/) - Light-Novels / Use [Adblock](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/#wiki_.25BA_adblocking)
+* [jpxs123.cc](https://jpxs123.top/) - Light-Novels / [Use Adblock](https://fmhy.net/privacy#adblocking)
 * [kanunu8](https://www.kanunu8.com/) - Light-Novels
 * [hetushu](https://hetushu.com/) - Light-Novels
 * [Zongheng](https://www.zongheng.com/) - Light-Novels
@@ -716,7 +716,7 @@
 * [KMMovies](https://kmmovies.life/) - Movies / TV / Anime / 1080p
 * [KatMovieHD](https://new.katmoviehd.top/) - Movies / TV / Anime / Sub / Dub / 1080p
 * [⁠GokuHD](https://www.gokuhd.com/) - Movies / TV / Anime / 1080p
-* [OlaMovies](https://olamovies.dad/) - Movies / TV / Sub / Dub / 4K / 1080p / Use [Adblock](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/#wiki_.25BA_adblocking) / [Requests](https://space.olamovies.dad/)
+* [OlaMovies](https://olamovies.dad/) - Movies / TV / Sub / Dub / 4K / 1080p / [Use Adblock](https://fmhy.net/privacy#adblocking) / [Requests](https://space.olamovies.dad/)
 * [DesireMovies](https://desiremovies.my/) - Movies / TV / Sub / Dub / 1080p
 * [⁠CloudMoviez](https://new.cloudmoviez.shop/) - Movies / TV / Anime / 1080p / [Telegram](https://t.me/+yUWixySD57wyYThl)
 * [Anime Dub Hindi](https://www.animedubhindi.link/) - Anime / Dub / 1080p
@@ -786,7 +786,7 @@
 ## ▷ Reading
 
 * [Digital Library of India](https://dli.sanskritdictionary.com) - Books
-* [⁠Bankelal Comics Lite](https://play.google.com/store/apps/details?id=com.comicslover.bankelalcomics) - Classic Comics App / Use Adblocker
+* [⁠Bankelal Comics Lite](https://play.google.com/store/apps/details?id=com.comicslover.bankelalcomics) - Classic Comics App / [Use Adblocker](https://fmhy.net/privacy#adblocking)
 * [NDLI](https://ndl.iitkgp.ac.in/) - Educational Resources / Documents
 * [Sanskrit Documents](https://sanskritdocuments.org) or [sanskritsahitya](https://sanskritsahitya.org/) - Esoteric Texts
 * [Hindwi](https://hindwi.org/) - Hindi Poems
@@ -1819,7 +1819,7 @@
 * [lupiteam](https://lupiteam.net/) - Corsican / Manga
 * [BalkanDownload](https://balkandownload.org/) - Croatian / Serbian / Slovene / Download / Video / Audio / Games / Books / Comics
 * [WarezHR](https://www.warezhr.org/) - Croatian / Download / Video / Audio / Games / Books / Comics
-* [JockanTV](https://jockantv.eu/) - Croatian / Streaming / Dubbed Cartoons / Use [Adblock](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/#wiki_.25BA_adblocking)
+* [JockanTV](https://jockantv.eu/) - Croatian / Streaming / Dubbed Cartoons / [Use Adblock](https://fmhy.net/privacy#adblocking)
 * [DR.DK](https://www.dr.dk/) - Danish / Movies / TV / Live / Signup Required
 * [⁠Schatkamer](https://schatkamer.beeldengeluid.nl/) - Dutch / Rare Media
 * [CyberSkills](https://discord.com/invite/2tTwMvbSXu) - Danish Cybersecurity Discord
