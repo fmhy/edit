@@ -10,6 +10,7 @@ To easily see which sites are trusted, and which are unsafe, try the **[FMHY Saf
 
 * 🌐 **[Untrusted Sites](https://rentry.org/pgames#untrusted-sites)** / **[Uploaders](https://rentry.org/pgames#untrusted-uploaders)** - More Complete Lists
 * 🌐 **[Fake FitGirl Sites](https://clarasguide.valeena.workers.dev/Guides/FakeFitgirlwebsites/)**
+* 🌐 **[LucentWaves (Roblox Extensions)](https://i.imgur.com/j5UCatd.png)**, [2](https://i.ibb.co/JR7ypGcm/image.png) - Responsilbe for SearchBlox incident that compromised over 200k+ Roblox accounts
 * OceanOfGames - Caught with malware multiple times
 * xGIROx - Caught with malware
 * BBRepacks - Caught with malware
@@ -19,6 +20,7 @@ To easily see which sites are trusted, and which are unsafe, try the **[FMHY Saf
 * GameFabrique - IGG uploads + [adware installers](https://clarasguide.valeena.workers.dev/Announcements/gamefabrique_adware/)
 * SteamUnlocked - [IGG / NosTeam uploads](https://i.ibb.co/VgW2ymY/YUnRNpN.png) + very slow file host
 * game-repack - Shady [fake DL buttons](https://i.ibb.co/tqZSG9M/image.png) / [2](https://i.imgur.com/fbJ16Yq.png) + they remove comments [asking about it](https://i.ibb.co/2qGQQjT/40hzLVh.png) / [2](https://i.imgur.com/40hzLVh.png)
+
 
 ***
 
@@ -80,7 +82,7 @@ To easily see which sites are trusted, and which are unsafe, try the **[FMHY Saf
 
 * Downloadly (video downloader) - Crypto miner
 * Nekogram - Got caught [logging peoples phone numbers](https://x.com/sotanews/status/2039652946233688273) via a hidden backdoor to one of their own bots
-* Nightcord - Got caught [logging peoples discord tokens](https://i.ibb.co/gbG0SYhM/image.png) on previous versions
+* Nightcord - Got caught [logging peoples discord tokens](https://i.imgur.com/eigymir.png), [2](https://i.ibb.co/gbG0SYhM/image.png) on previous versions
 * BlueKik / Bluecord (chat mods) - History of [spam](https://redd.it/12h2v6n) / [spying](https://i.imgur.com/cK9dqQ5.png), [2](https://i.ibb.co/TBzGzFYN/05Bb5eD.png)
 * Kik (messaging app) - App used by many [predators / scammers](https://youtu.be/9sPaJxRmIPc)
 * Flix Vision - Malicious app that [remotely enables TraffMonetizer](https://github.com/fmhy/edit/issues/2835)

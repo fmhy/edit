@@ -85,7 +85,6 @@
 * [Smashystream](https://smashystream.xyz/) - 1080p / External Subs / [Telegram](https://telegram.me/+vekZX4KtMPtiYmRl)
 * [NOVA](https://novahd.cc/) - 1080p / Dual Audio / Popup + Redirect Free
 * [Zoryva X](https://zoryva.me/) - 1080p / Dual Audio / External Subs
-* [Nocturne](https://nocturne.rip/) - 1080p / Popup + Redirect Free
 * [NetPlay](https://netplayz.icu/) or [Cinelove](https://cinelove.top/) - 1080p / External Subs / [Discord](https://discord.gg/NCH4rzxJ36)
 * [Kofi](https://kofi.mov/) - 720p / [Discord](https://discord.com/invite/JsJqRzrjaG)
 * [Movi47](https://movi47.site/) - 4K / Dual Audio
@@ -160,7 +159,6 @@
 * ⭐ **[Fireflix](https://fireflix4.pages.dev/)** - 7 Sources
 * [AuroraScreen](https://www.aurorascreen.mov/), [2](https://www.aurorascreen.org/) - 4 Sources / [Discord](https://discord.com/invite/kPUWwAQCzk)
 * [Vidbox](https://vidbox.wtf/) - 46 Sources / Popup + Redirect Free
-* [Notflix](https://www.notflixtv.com/) - 100+ Sources / Popup + Redirect Free
 * [CandleStream](https://candlestream.xyz/#home) - 21 Sources / Popup + Redirect Free
 * [HydraHD](https://hydrahd.app/), [2](https://hydrahd.com/) - 13 Sources / [Status](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)
 * [HDToday](https://hdtoday.com.tr/) - 38 Sources / Pop up + Redirect Free
@@ -177,7 +175,6 @@
 * [Bingeflix](https://bingeflix.tv/) - 11 Sources / [Discord](https://discord.com/invite/ajRY6Bn3rr)
 * [StreameX](https://streamex.hn/), [2](https://streamex.ws/) - 15 Sources / Popup + Redirect Free
 * [CineNest](https://cine-nest-nine.vercel.app/) - 32 Sources / Popup + Redirect Free
-* [Pawflix](https://pawflix.foo.ng/) - 41 Sources / Redirect + Popup Free / [Invite](https://discord.gg/rwFvbagDTx)
 * [CinebyTV](https://cinebytv.com) - 16 Sources / [Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cinebytv-note.md)
 * [MilkBox](https://milkbox.fyi/) - 40 Sources / Popup + Redirect Free / [Discord](https://discord.gg/N2eUKVWu5e)
 * [FishyStream](https://fishystream-app.pages.dev/) - 24 Sources / Popup + Redirect Free / [GitHub](https://github.com/FishyServices/FishyStream)
@@ -482,7 +479,6 @@
 * [IndianCine](https://indiancine.ma/) - Indian Film Archive
 * [National Film Archive of Japan](https://meiji.filmarchives.jp/) - Japanese Film Archive
 * [Platfo Filmo](https://filmo.platfo.es/pages/home) - Spanish Film Archives
-* [CCLM](https://www.cclm.cl/cineteca-online) - Chilean Film Archives
 * [Cinematheque](https://www.cinematheque.fr/henri/english/) - Rare French Film Archive
 * [Stiftung imai](https://stiftung-imai.de/), [Digitaler Lesesaal](https://digitaler-lesesaal.bundesarchiv.de/en) or [Film Portal](https://www.filmportal.de/en/videos) - German Video Archives
 * [RussianFilmHub](https://russianfilmhub.com/) - Russian Films
@@ -631,6 +627,7 @@
 * [RuTracker Sports](https://rutracker.org/forum/index.php?c=28) - Sports Replays / Torrents / [Tools](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent#wiki_.25BA_torrent_sites)
 * [Sport Video](https://www.sport-video.org.ua/) - Sports Replays / Torrents
 * [MMA Replay All](https://mmareplayall.com/) - MMA Replays
+* [MMAFull](https://mmafull.com/) - MMA Replays / Highlights
 * [WatchProWrestling](https://watchprowrestling.store/) - MMA / Wrestling / Boxing Replays
 * [WatchWrestling.ae](https://watchwrestling.ae/) - MMA / Wrestling Replays
 * [AllWrestling24](https://allwrestling24.com/) - MMA / Wrestling Replays
@@ -1037,6 +1034,7 @@
 * [⁠Zangetsu](https://zangetsu.online/) - Anime Streaming App / Stremio Addons / [Discord](https://discord.gg/F8wX2eN8Yw) / [GitHub](https://github.com/Spyou/Zangetsu)
 * [⁠Tatakai](https://tatakai.app/) - Anime Streaming App / Extension-Based / [Discord](https://discord.com/invite/TWmbr7NYAW) / [GitHub](https://github.com/snozxyx/tatakai)
 * [aDrama](https://adrama.app/) - Asian Drama Streaming App
+* [⁠GrandStand](https://gstandtv.github.io/) - Live Sports / Code: `1189428` / [Telegram](https://t.me/GrandStandApp)
 * [DigilogTV](https://github.com/aldrinzigmundv/digilogtv) - News Streaming App
 * [APKUpdater](https://github.com/rumboalla/apkupdater) - APK Installer / Updater
 * [atvTools](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks) (search) - Install Apps, Run ADB, Shell Commands, etc.

@@ -244,7 +244,6 @@
 * [Tencent Video](https://v.qq.com/) - Movies / TV / Anime / Cartoons / Sub / Dub / 1080p / [Downloader](https://weibomiaopai.com/online-video-downloader/tencent)
 * [MoMoVOD](https://momovod.app/) - Movies / TV / Anime / Sub / 1080p
 * [VidHub](https://vidhub2.top/) - Movies / TV / Anime / Sub / 1080p
-* [xiaobaotv](https://www.xiaobaotv.com/) - Movies / TV / Anime / Hard-Sub / Dub / 1080p
 * [ztv.tw](https://ztv.tw) - Movies / TV / Anime
 * [chinaq.app](https://chinaq.app/) - Movies / TV / Anime
 * [Imaple](https://imaple8.co/) - Movies / TV / Sub / 1080p
@@ -334,12 +333,9 @@
 * [dumanwu](https://dumanwu.com/) - Manga
 * [mkzhan](https://www.mkzhan.com/) - Manga
 * [manhuapi](https://www.manhuapi.cc/) - Manga
-* [36mh](https://www.36mh.org/) - Manga
 * [komiic](https://komiic.com/) - Manga
 * [manben](https://www.manben.com/) - Manga
-* [manhuazhan](https://www.manhuazhan.com/) - Manga
 * [rumanhua](https://www.rumanhua2.com/) - Manga
-* [fengchemh](https://www.fengchemh.com/) - Manga
 * [yibenmanhua](https://www.yibenmanhua.com/) - Manga
 * [dongmanmanhua](https://www.dongmanmanhua.cn/) - Manga
 * [baozimh](https://baozimh.one/) - Manhua
@@ -393,7 +389,6 @@
 * [databazeknih](https://www.databazeknih.cz/) - Czech Book Database
 * [eknihovna](https://eknihovna.maxzone.eu/index.html) - Books
 * [prirucka](https://prirucka.ujc.cas.cz) - Dictionaries
-* [WebArchive](https://webarchiv.cz/) - Documents
 
 ***
 
@@ -745,7 +740,6 @@
 * [CinemaOS](https://cinemaos.live/), [2](https://cinemaos.tech/) - Movies / TV / Anime / Auto-Next / Watch Parties / [Discord](https://discord.gg/38yFnFCJnA)
 * [TamilGun](https://tamilgun.now/) - Tamil Movies / TV / Dub / 1080p / 720p
 * [1Waves](http://1waves.gd/), [1Flex](https://www.1flex.org/) or [1Tube](https://www.1tube.org/) - Movies / TV / Anime / Auto-Next / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1shows-note.md)
-* [TamilCrow](https://www.1tamilcrow.net/) - Tamil Movies
 * [tamilbulb](https://tamilbulb.cc/) - Tamil Movies
 * [tamilblasters](https://www.1tamilblasters.tech/) - Movies / TV / Anime
 * [BollyZone](https://www.bollyzone.to/) - Movies / TV / 1080p
@@ -755,7 +749,7 @@
 * [Abibli](https://abibli.com/) - Movies / TV
 * [myflixbd](https://myflixbd.to/) - Movies / TV / Anime
 * [PRMovies](https://prmovies.exchange/) - Movies / TV / Anime
-* [UniqueStream](https://uniquestream.net/) - Movies / TV / Anime / 720p
+* [UniqueStream](https://uniquestream.net/) - Movies / TV / Anime / 720p / [Discord](https://discord.gg/f2AMMdgbAq)
 * [Screenscape](https://screenscape.me/) - Movies / TV / Anime
 * [Movi](https://www.movi.pk/) - Movies / TV / Dub / 1080p
 * [1tamilyogi](https://1tamilyogi.ro/) - Movies / TV
@@ -850,7 +844,6 @@
 
 * [MIRCrew](https://mircrew-releases.org/) - Movies / TV / Anime
 * [ICV Crew](https://www.icv-crew.com/forum/) - Torrent Forum
-* [TNT Village](https://tntvillage-db.programmiedovetrovarli.it/) - Torrent Aggregator
 
 ## ▷ Streaming
 
@@ -935,7 +928,6 @@
 * [Mangaz](https://www.mangaz.com/) - Manga
 * [shinmoemanga](https://shinmoemanga.neocities.org/) - Manga
 * [Comic Walker](https://comic-walker.com/) - Manga
-* [mangajikan](https://mangajikan.is/) - Manga
 * [Rawkuma](https://rawkuma.com/) - Manga
 * [soraraw](https://soraraw.com/) - Manga
 * [KL](https://klz9.com/idx) - Manga
@@ -981,7 +973,7 @@
 ## ▷ Streaming
 
 * [OnDemandKorean](https://www.ondemandkorea.com/) - Movies / TV / 720p
-* [UniqueStream](https://uniquestream.net/) - Movies / TV / Anime / 720p
+* [UniqueStream](https://uniquestream.net/) - Movies / TV / Anime / 720p / [Discord](https://discord.gg/f2AMMdgbAq)
 * [AQ Stream](https://aqstream.com/) - Live TV / [Discord](https://discord.com/invite/dVhgAgwxHE)
 * [Chzzk](https://chzzk.naver.com/) - Live Streams
 * [eHistory](https://www.ehistory.go.kr/) - Video Archive / Cultural Films
@@ -1452,7 +1444,6 @@
 * [Hackstore.rs](https://hackstore2.com/) - Movies / TV / Anime / 1080p / Latino
 * [MegaPeliculasRip](https://megapeliculasrip.me/) - Movies / Classics / TV / Animation / 1080p / Latino
 * [SeiresHD](https://seireshd.com/) - Movies / TV / Animation / 1080p / Latino
-* [mirandopeliculas](https://www.mirandopeliculas.com/) - Movies / TV / Latino
 * [Cine24h](https://cine24h.online/) - Movies / TV / Sub / Dub / 720p
 * [relampagomovies](https://relampagomovies.com/) - Movies / TV
 * [subtituladas.com](https://subtituladas.com/) - Movies / Sub / 720p
@@ -1545,7 +1536,6 @@
 * [Cinemargentino](https://www.cinemargentino.com/) - Movies / Documentaries / Signup Required
 * [⁠retinalatina](https://www.retinalatina.org/) - Movies / Documentaries
 * [Platfo Filmo](https://filmo.platfo.es/pages/home) - Spanish Film Archives
-* [CCLM](https://www.cclm.cl/cineteca-online) - Chilean Film Archives
 * [Naranjas de Hiroshima](https://www.naranjasdehiroshima.com/) - Documentaries / Archives
 * [DocumaniaTV](https://www.documaniatv.com/) - Documentaries
 * [Area Documental](https://www.area-documental.com/) - Documentaries / [Remove Watermark](https://pastebin.com/e77cHmgm), [2](https://github.com/acridsoul/Clear-Mark)
@@ -1599,7 +1589,6 @@
 * [⁠Animebbg](https://animebbg.net/) - Manga
 * [anzmangashd](https://www.anzmanga25.com/) - Manga
 * [vermanhwa](https://vermanhwa.com/) - Manga
-* [manhwaweb](https://manhwaweb.top/) - Manhwa / Manga / Some NSFW / [Discord](https://discord.com/invite/BRY6qya8uc)
 * [SkyMangas](https://www.skymangas.com/) - Manga / [Discord](https://discord.com/invite/4aS7HBNFkf)
 * [faneo](https://www.faneo.es/) - Manga
 * [⁠RN scalation](https://rncalation.online/) - Manga / [Discord](https://discord.com/invite/drzqCgaZgU)
