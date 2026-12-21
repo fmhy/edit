@@ -983,6 +983,7 @@
 * [DoorsOpen](https://www.doorsopen.co/) - Music Industry Jobs
 * [Job Shell](https://github.com/angelplusultra/job-shell) - Scrape Job Postings
 * [SpeedyApply](https://www.speedyapply.com/) or [AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) - Job Application Autofill Tools
+* [TrabahoFit](https://www.trabahofit.com/) - Free career quiz and job matching for call center and VA jobs in the Philippines
 
 ***
 
