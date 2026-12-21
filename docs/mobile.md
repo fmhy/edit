@@ -1000,6 +1000,7 @@
 * [Radio Garden](https://play.google.com/store/apps/details?id=com.jonathanpuckey.radiogarden) - Radio App
 * [Nightwave Plaza](https://play.google.com/store/apps/details?id=one.plaza.nightwaveplaza) - Nightwave Radio
 * [LISTEN.moe](https://github.com/LISTEN-moe/android-app) - J-Pop / K-Pop Radio
+* [Mawja](https://eyadmkv.vercel.app/mawja) - Arabic Radio / Podcast App / [GitHub](https://github.com/eyadmkv/mawja)
 
 ***
 
