@@ -37,6 +37,13 @@ export interface ModeColors {
     3?: string
   }
 
+  // Border/divider colors (optional - if not specified, VitePress defaults are used)
+  borders?: {
+    divider?: string
+    border?: string
+    gutter?: string
+  }
+
   // Button colors
   button: {
     brand: {
@@ -100,9 +107,38 @@ export interface ModeColors {
   }
 }
 
+export type ThemeCategory = 'color' | 'preset' | 'seasonal'
+
+export type ThemePreview =
+  | { type: 'image'; src: string; scale?: number; bg?: string }
+  | {
+      type: 'color'
+      value: string
+      icon?: string
+      border?: boolean
+      pixelated?: boolean
+      shape?: 'pixel-squircle'
+      scrim?: boolean
+    }
+  | {
+      type: 'gradient'
+      light: [string, string]
+      dark: [string, string]
+      icon?: string
+    }
+
+export interface ThemeBranding {
+  navLogo?: string
+  favicon?: string
+  faviconType?: string
+  appleIcon?: string
+  themeColor?: string
+  heroImage?: string
+  heroUwuImage?: string
+}
+
 export interface Theme {
   displayName: string
-  preview?: string
   modes: {
     light: ModeColors
     dark: ModeColors
@@ -110,10 +146,19 @@ export interface Theme {
   fonts?: {
     body?: string
   }
+  branding?: ThemeBranding
+}
+
+export interface ThemeEntry {
+  id: string
+  displayName: string
+  category: ThemeCategory
+  preview: ThemePreview
+  load: () => Promise<Theme>
 }
 
 export interface ThemeRegistry {
-  [themeName: string]: Theme
+  [themeName: string]: ThemeEntry
 }
 
 export interface ThemeState {

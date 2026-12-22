@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Generous filter bounds (-60% to 220%) prevent blur clipping at stdDeviation 25 / 40 -->
+    <filter id="fmhy-glow-primary" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+    <filter id="fmhy-glow-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="40" />
+    </filter>
+
+    <!--
+      CONTRIBUTOR TEMPLATE:
+      Edit these gradient colors to recolor the glow for any theme.
+      - #0EA5E9 / #2563EB : left & bottom-left blue
+      - #7C3AED           : mid violet bridge
+      - #EC4899           : top-right pink/magenta
+    -->
+    <linearGradient id="fmhy-shadow-grad" x1="10%" y1="90%" x2="88%" y2="12%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="32%" stop-color="#2563EB" />
+      <stop offset="62%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+
+    <!-- Fades to transparent on the bottom-left so pink doesn't wash out the blue -->
+    <linearGradient id="fmhy-highlight-grad" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0" />
+      <stop offset="45%" stop-color="#7C3AED" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer soft ambient halo -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="url(#fmhy-shadow-grad)"
+    opacity="0.6"
+    filter="url(#fmhy-glow-soft)"
+    transform="translate(-6, 6)"
+  />
+
+  <!-- Blue-to-violet shadow shifted left-down -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="url(#fmhy-shadow-grad)"
+    opacity="0.95"
+    filter="url(#fmhy-glow-primary)"
+    transform="translate(-16, 12)"
+  />
+
+  <!-- Pink/magenta highlight isolated to top-right -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="url(#fmhy-highlight-grad)"
+    opacity="0.85"
+    filter="url(#fmhy-glow-primary)"
+    transform="translate(6, -12)"
+  />
+
+  <!-- Main play triangle -->
+  <polygon points="146,98 146,414 420,256" fill="#FFFFFF" />
+</svg>

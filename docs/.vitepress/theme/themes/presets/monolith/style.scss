@@ -1,0 +1,104 @@
+/* JetBrains Mono — OFL 1.1, self-hosted & lazy-loaded with Monolith */
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('./fonts/JetBrainsMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('./fonts/JetBrainsMono-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Monolith Theme — Sharp scrollbar, uppercase headings, squared callouts */
+html[data-theme='monolith'] {
+  .VPDoc {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      letter-spacing: 0.05em;
+    }
+  }
+
+  .VPFeature .title {
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+
+  .vp-doc .custom-block {
+    border-radius: 0 !important;
+    border: 2px solid;
+    border-left-width: 6px;
+    box-shadow: none;
+
+    &.info {
+      border-color: var(--vp-custom-block-info-border);
+      border-left-color: var(--vp-custom-block-info-border);
+    }
+
+    &.tip {
+      border-color: var(--vp-custom-block-tip-border);
+      border-left-color: var(--vp-custom-block-tip-border);
+    }
+
+    &.warning {
+      border-color: var(--vp-custom-block-warning-border);
+      border-left-color: var(--vp-custom-block-warning-border);
+    }
+
+    &.danger {
+      border-color: var(--vp-custom-block-danger-border);
+      border-left-color: var(--vp-custom-block-danger-border);
+    }
+  }
+
+  --fmhy-scrollbar-thumb: var(--vp-c-brand-1);
+  --fmhy-scrollbar-thumb-hover: var(--vp-c-brand-2);
+
+  &.dark.amoled {
+    --fmhy-scrollbar-thumb: var(--vp-c-brand-1);
+    --fmhy-scrollbar-thumb-hover: var(--vp-c-brand-2);
+  }
+
+  --fmhy-scrollbar-radius: 0;
+  --fmhy-scrollbar-category-height: 4px;
+  --fmhy-scrollbar-category-border: 0;
+  --fmhy-scrollbar-category-radius: 0;
+  --fmhy-scrollbar-category-clip: border-box;
+
+  ::-webkit-scrollbar,
+  ::-webkit-scrollbar-thumb {
+    border-radius: 0;
+  }
+
+  .vp-doc pre::-webkit-scrollbar,
+  .VPLocalSearchBox *::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--vp-c-brand-1);
+
+    &:hover {
+      background: var(--vp-c-brand-2);
+    }
+  }
+
+  #nprogress .bar {
+    border-radius: 0;
+  }
+}

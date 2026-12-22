@@ -1,44 +1,45 @@
-/**
- *  Copyright (c) 2025 taskylizard. Apache License 2.0.
- *
- *  Licensed under the Apache License, Version 2.0 (the "License");
- *  you may not use this file except in compliance with the License.
- *  You may obtain a copy of the License at
- *
- *  http://www.apache.org/licenses/LICENSE-2.0
- *
- *  Unless required by applicable law or agreed to in writing, software
- *  distributed under the License is distributed on an "AS IS" BASIS,
- *  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
- *  See the License for the specific language governing permissions and
- *  limitations under the License.
- */
-
 import type { DisplayMode, ModeColors, Theme, ThemeState } from './types'
+import { withBase } from 'vitepress'
 import { computed, onMounted, ref } from 'vue'
-import { themeRegistry } from './configs'
+import { isSeasonalTheme, themeRegistry } from './registry'
+import { getActiveSeason } from './seasons'
 
+const DEFAULT_THEME = 'color-swarm'
 const STORAGE_KEY_THEME = 'vitepress-theme-name'
+const STORAGE_KEY_SEASONAL = 'vitepress-seasonal-theme'
+const STORAGE_KEY_SEASONAL_DISMISSED = 'vitepress-seasonal-dismissed'
+const STORAGE_KEY_SEASONAL_UNLOCKED = 'vitepress-seasonal-unlocked'
 const STORAGE_KEY_MODE = 'vitepress-display-mode'
 const STORAGE_KEY_AMOLED = 'vitepress-amoled-enabled'
 const STORAGE_KEY_VARS = 'vitepress-theme-vars'
+const STORAGE_KEY_VARS_META = 'vitepress-theme-vars-meta'
 
-function resolveThemeName(name?: string | null): string {
-  if (name && themeRegistry[name]) return name
-  if (name && themeRegistry[`color-${name}`]) return `color-${name}`
-  return new Date().getMonth() === 9 ? 'halloween' : 'color-swarm'
+function normalizeBaseTheme(name?: string | null): string {
+  if (!name) return DEFAULT_THEME
+  const candidate = themeRegistry[name]
+    ? name
+    : themeRegistry[`color-${name}`]
+      ? `color-${name}`
+      : null
+
+  if (!candidate || isSeasonalTheme(candidate)) return DEFAULT_THEME
+  return candidate
 }
 
 export class ThemeHandler {
   private state = ref<ThemeState>({
-    currentTheme: 'color-swarm',
+    currentTheme: DEFAULT_THEME,
     currentMode: 'light' as DisplayMode,
     theme: null
   })
   private amoledEnabled = ref(false)
+  private seasonalUnlocked = ref(false)
+  private themeCache = new Map<string, Theme>()
   private prefersDarkMql: MediaQueryList | null = null
   private initialized = false
-  // Arrow field gives a stable, bound reference we can later remove.
+  private loadToken = 0
+  private navLogoToken = 0
+
   private handleSystemThemeChange = (e: MediaQueryListEvent) => {
     if (!localStorage.getItem(STORAGE_KEY_MODE)) {
       this.state.value.currentMode = e.matches ? 'dark' : 'light'
@@ -48,44 +49,108 @@ export class ThemeHandler {
     }
   }
 
-  public initializeTheme() {
+  private resolveEffectiveTheme(): string {
+    const rawBase = localStorage.getItem(STORAGE_KEY_THEME)
+    const baseTheme = normalizeBaseTheme(rawBase)
+
+    // Migrate legacy storage where a seasonal theme was stuck in STORAGE_KEY_THEME
+    if (rawBase && rawBase !== baseTheme) {
+      localStorage.setItem(STORAGE_KEY_THEME, baseTheme)
+    }
+
+    const unlocked = this.seasonalUnlocked.value
+    const activeSeason = getActiveSeason()
+    const rawSeasonal = localStorage.getItem(STORAGE_KEY_SEASONAL)
+    const savedSeasonal =
+      rawSeasonal && isSeasonalTheme(rawSeasonal) ? rawSeasonal : null
+    const dismissedSeason = localStorage.getItem(STORAGE_KEY_SEASONAL_DISMISSED)
+
+    if (activeSeason) {
+      if (dismissedSeason !== activeSeason.key) {
+        return activeSeason.id
+      }
+
+      if (unlocked && savedSeasonal) {
+        return savedSeasonal
+      }
+
+      if (savedSeasonal === activeSeason.id) {
+        return savedSeasonal
+      }
+
+      return baseTheme
+    }
+
+    if (unlocked && savedSeasonal) {
+      return savedSeasonal
+    }
+
+    if (rawSeasonal) {
+      localStorage.removeItem(STORAGE_KEY_SEASONAL)
+    }
+
+    return baseTheme
+  }
+
+  private async loadThemeDefinition(id: string): Promise<Theme | null> {
+    const cached = this.themeCache.get(id)
+    if (cached) return cached
+
+    const entry = themeRegistry[id]
+    if (!entry) return null
+
+    const loaded = await entry.load()
+    this.themeCache.set(id, loaded)
+    return loaded
+  }
+
+  private async activateTheme(id: string) {
+    const token = ++this.loadToken
+    const theme = await this.loadThemeDefinition(id)
+    if (!theme || token !== this.loadToken) return
+
+    this.state.value.currentTheme = id
+    this.state.value.theme = theme
+    this.applyTheme()
+  }
+
+  public async initializeTheme() {
     if (typeof window === 'undefined' || this.initialized) return
     this.initialized = true
 
-    const savedTheme = resolveThemeName(localStorage.getItem(STORAGE_KEY_THEME))
+    this.seasonalUnlocked.value =
+      localStorage.getItem(STORAGE_KEY_SEASONAL_UNLOCKED) === 'true'
+    this.amoledEnabled.value =
+      localStorage.getItem(STORAGE_KEY_AMOLED) === 'true'
 
     const savedMode = localStorage.getItem(
       STORAGE_KEY_MODE
     ) as DisplayMode | null
-    const savedAmoled = localStorage.getItem(STORAGE_KEY_AMOLED) === 'true'
 
-    this.state.value.currentTheme = savedTheme
-    this.state.value.theme = themeRegistry[savedTheme]
-
-    // Set amoled preference
-    this.amoledEnabled.value = savedAmoled
-
-    // Set mode
     if (savedMode) {
       this.state.value.currentMode = savedMode
     } else {
-      // Detect system preference for initial mode
       const prefersDark = window.matchMedia(
         '(prefers-color-scheme: dark)'
       ).matches
       this.state.value.currentMode = prefersDark ? 'dark' : 'light'
     }
 
-    this.applyTheme()
+    const effectiveTheme = this.resolveEffectiveTheme()
+    this.state.value.currentTheme = effectiveTheme
 
-    // Listen for system theme changes (only if user hasn't set a preference).
-    // Remove any prior listener first so repeated init calls don't stack.
+    // Sync DOM classes/data-theme immediately, then hydrate full variables once chunk loads
+    this.applyDOMClasses(this.state.value.currentMode)
+    document.documentElement.dataset.theme = effectiveTheme
+
     this.prefersDarkMql?.removeEventListener(
       'change',
       this.handleSystemThemeChange
     )
     this.prefersDarkMql = window.matchMedia('(prefers-color-scheme: dark)')
     this.prefersDarkMql.addEventListener('change', this.handleSystemThemeChange)
+
+    await this.activateTheme(effectiveTheme)
   }
 
   public applyTheme() {
@@ -101,12 +166,56 @@ export class ThemeHandler {
 
     const modeColors = theme.modes[currentMode]
     this.applyCSSVariables(modeColors, theme)
+    this.applyBranding(theme)
     this.persistInlineVars()
   }
 
-  // Snapshot the inline --vp-* CSS variables so the head bootstrap script
-  // can replay them on the next page load before hydration, avoiding the
-  // flash of the default theme.
+  public syncBranding() {
+    if (typeof document === 'undefined' || !this.state.value.theme) return
+    this.applyBranding(this.state.value.theme)
+  }
+
+  private applyBranding(theme: Theme) {
+    if (typeof document === 'undefined') return
+
+    const themeColor = document.querySelector<HTMLMetaElement>(
+      "meta[name='theme-color']"
+    )
+    if (themeColor) {
+      themeColor.content = theme.branding?.themeColor ?? '#7bc5e4'
+    }
+
+    const navLogo = document.querySelector<HTMLImageElement>(
+      '.VPNavBarTitle .logo'
+    )
+    const targetNavLogo =
+      theme.branding?.navLogo ?? withBase('/fmhy-nav-logo.svg')
+    const root = document.documentElement
+
+    if (!navLogo) {
+      delete root.dataset.navPending
+      return
+    }
+
+    if (navLogo.getAttribute('src') === targetNavLogo) {
+      delete root.dataset.navPending
+      return
+    }
+
+    const token = ++this.navLogoToken
+    const preloader = new Image()
+    preloader.onload = () => {
+      if (token !== this.navLogoToken) return
+      navLogo.src = targetNavLogo
+      delete root.dataset.navPending
+    }
+    preloader.onerror = () => {
+      if (token !== this.navLogoToken) return
+      delete root.dataset.navPending
+    }
+    preloader.src = targetNavLogo
+  }
+
   private persistInlineVars() {
     if (typeof window === 'undefined' || typeof document === 'undefined') return
     const root = document.documentElement
@@ -119,6 +228,18 @@ export class ThemeHandler {
     }
     try {
       localStorage.setItem(STORAGE_KEY_VARS, JSON.stringify(vars))
+      const branding = this.state.value.theme?.branding
+      localStorage.setItem(
+        STORAGE_KEY_VARS_META,
+        JSON.stringify({
+          theme: this.state.value.currentTheme,
+          mode: this.state.value.currentMode,
+          amoled: this.amoledEnabled.value,
+          navLogo: branding?.navLogo ?? null,
+          heroImage: branding?.heroImage ?? null,
+          heroUwuImage: branding?.heroUwuImage ?? null
+        })
+      )
     } catch {
       // localStorage may be unavailable (quota, privacy mode); ignore.
     }
@@ -160,18 +281,15 @@ export class ThemeHandler {
       bgElvColor = '#121212'
     }
 
-    // Apply brand colors
     root.style.setProperty('--vp-c-brand-1', colors.brand[1])
     root.style.setProperty('--vp-c-brand-2', colors.brand[2])
     root.style.setProperty('--vp-c-brand-3', colors.brand[3])
     root.style.setProperty('--vp-c-brand-soft', colors.brand.soft)
 
-    // Apply background colors
     root.style.setProperty('--vp-c-bg', bgColor)
     root.style.setProperty('--vp-c-bg-alt', bgAltColor)
     root.style.setProperty('--vp-c-bg-elv', bgElvColor)
 
-    // Apply text colors - always set them to ensure proper theme switching
     if (colors.text) {
       if (colors.text[1])
         root.style.setProperty('--vp-c-text-1', colors.text[1])
@@ -180,14 +298,27 @@ export class ThemeHandler {
       if (colors.text[3])
         root.style.setProperty('--vp-c-text-3', colors.text[3])
     } else {
-      // Remove inline styles if theme doesn't specify text colors
-      // This allows CSS variables from style.scss to take effect
       root.style.removeProperty('--vp-c-text-1')
       root.style.removeProperty('--vp-c-text-2')
       root.style.removeProperty('--vp-c-text-3')
     }
 
-    // Apply button colors
+    if (colors.borders?.divider) {
+      root.style.setProperty('--vp-c-divider', colors.borders.divider)
+    } else {
+      root.style.removeProperty('--vp-c-divider')
+    }
+    if (colors.borders?.border) {
+      root.style.setProperty('--vp-c-border', colors.borders.border)
+    } else {
+      root.style.removeProperty('--vp-c-border')
+    }
+    if (colors.borders?.gutter) {
+      root.style.setProperty('--vp-c-gutter', colors.borders.gutter)
+    } else {
+      root.style.removeProperty('--vp-c-gutter')
+    }
+
     root.style.setProperty('--vp-button-brand-bg', colors.button.brand.bg)
     root.style.setProperty(
       '--vp-button-brand-border',
@@ -229,7 +360,6 @@ export class ThemeHandler {
       colors.button.alt.hoverText
     )
 
-    // Apply custom block colors
     const blocks = ['info', 'tip', 'warning', 'danger'] as const
     blocks.forEach((block) => {
       const blockColors = colors.customBlock[block]
@@ -248,10 +378,8 @@ export class ThemeHandler {
       )
     })
 
-    // Apply selection color
     root.style.setProperty('--vp-c-selection-bg', colors.selection.bg)
 
-    // Apply home hero colors (if defined)
     if (colors.home) {
       root.style.setProperty(
         '--vp-home-hero-name-color',
@@ -270,14 +398,12 @@ export class ThemeHandler {
         colors.home.heroImageFilter
       )
     } else {
-      // Remove home hero color styles if theme doesn't specify them
       root.style.removeProperty('--vp-home-hero-name-color')
       root.style.removeProperty('--vp-home-hero-name-background')
       root.style.removeProperty('--vp-home-hero-image-background-image')
       root.style.removeProperty('--vp-home-hero-image-filter')
     }
 
-    // Apply fonts (if defined)
     if (theme.fonts?.body) {
       root.style.setProperty('--vp-font-family-base', theme.fonts.body)
     } else {
@@ -285,13 +411,38 @@ export class ThemeHandler {
     }
   }
 
-  public setTheme(name: string) {
-    const themeName = resolveThemeName(name)
+  public async setTheme(name: string) {
+    const resolvedId = themeRegistry[name]
+      ? name
+      : themeRegistry[`color-${name}`]
+        ? `color-${name}`
+        : DEFAULT_THEME
 
-    this.state.value.currentTheme = themeName
-    this.state.value.theme = themeRegistry[themeName]
-    localStorage.setItem(STORAGE_KEY_THEME, themeName)
-    this.applyTheme()
+    const entry = themeRegistry[resolvedId]
+    const activeSeason = getActiveSeason()
+
+    if (entry.category === 'seasonal') {
+      if (!this.seasonalUnlocked.value && activeSeason?.id !== entry.id) {
+        return
+      }
+
+      localStorage.setItem(STORAGE_KEY_SEASONAL, entry.id)
+      if (activeSeason) {
+        if (entry.id === activeSeason.id) {
+          localStorage.removeItem(STORAGE_KEY_SEASONAL_DISMISSED)
+        } else {
+          localStorage.setItem(STORAGE_KEY_SEASONAL_DISMISSED, activeSeason.key)
+        }
+      }
+    } else {
+      localStorage.setItem(STORAGE_KEY_THEME, entry.id)
+      localStorage.removeItem(STORAGE_KEY_SEASONAL)
+      if (activeSeason) {
+        localStorage.setItem(STORAGE_KEY_SEASONAL_DISMISSED, activeSeason.key)
+      }
+    }
+
+    await this.activateTheme(entry.id)
   }
 
   public setAppearance(mode: DisplayMode, amoled: boolean) {
@@ -302,8 +453,35 @@ export class ThemeHandler {
     this.applyTheme()
   }
 
+  public async setSeasonalUnlocked(unlocked: boolean) {
+    this.seasonalUnlocked.value = unlocked
+    localStorage.setItem(STORAGE_KEY_SEASONAL_UNLOCKED, unlocked.toString())
+
+    if (unlocked) {
+      console.log(
+        '✨ Seasonal themes unlocked! Reverse the color sequence to lock them again.'
+      )
+    } else {
+      console.log('🔒 Seasonal themes locked.')
+    }
+
+    if (!unlocked) {
+      const current = this.state.value.currentTheme
+      const activeSeason = getActiveSeason()
+      if (isSeasonalTheme(current) && activeSeason?.id !== current) {
+        localStorage.removeItem(STORAGE_KEY_SEASONAL)
+        const fallback = this.resolveEffectiveTheme()
+        await this.activateTheme(fallback)
+      }
+    }
+  }
+
   public getAmoledEnabledRef() {
     return this.amoledEnabled
+  }
+
+  public getSeasonalUnlockedRef() {
+    return this.seasonalUnlocked
   }
 
   public getState() {
@@ -311,7 +489,6 @@ export class ThemeHandler {
   }
 }
 
-// Global theme handler instance
 let themeHandlerInstance: ThemeHandler | null = null
 
 export function useThemeHandler() {
@@ -321,21 +498,26 @@ export function useThemeHandler() {
   return themeHandlerInstance
 }
 
-// Composable for use in Vue components
 export function useTheme() {
   const handler = useThemeHandler()
   const state = handler.getState()
 
   onMounted(() => {
-    handler.initializeTheme()
+    void handler.initializeTheme().then(() => {
+      handler.syncBranding()
+    })
   })
 
   return {
     mode: computed(() => state.value.currentMode),
     themeName: computed(() => state.value.currentTheme),
+    branding: computed(() => state.value.theme?.branding ?? null),
     amoledEnabled: handler.getAmoledEnabledRef(),
+    seasonalUnlocked: handler.getSeasonalUnlockedRef(),
     setTheme: (themeName: string) => handler.setTheme(themeName),
     setAppearance: (mode: DisplayMode, amoled: boolean) =>
-      handler.setAppearance(mode, amoled)
+      handler.setAppearance(mode, amoled),
+    setSeasonalUnlocked: (unlocked: boolean) =>
+      handler.setSeasonalUnlocked(unlocked)
   }
 }

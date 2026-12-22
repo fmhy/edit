@@ -1,14 +1,11 @@
-import type { Theme } from '../types'
+import type { Theme } from '../../types'
+
+import './style.scss'
 
 const nfoFont = "'PxPlus IBM VGA8', 'Lucida Console', 'Courier New', monospace"
 
-// 1-bit pixel art 3.5" Floppy Disk with NFO label
-const nfoPreviewIcon =
-  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32' shape-rendering='crispEdges'%3E%3Crect width='32' height='32' fill='%23000000'/%3E%3Crect x='5' y='4' width='19' height='1' fill='%23ffffff'/%3E%3Crect x='24' y='5' width='1' height='1' fill='%23ffffff'/%3E%3Crect x='25' y='6' width='1' height='1' fill='%23ffffff'/%3E%3Crect x='26' y='7' width='1' height='1' fill='%23ffffff'/%3E%3Crect x='27' y='7' width='1' height='21' fill='%23ffffff'/%3E%3Crect x='4' y='4' width='1' height='25' fill='%23ffffff'/%3E%3Crect x='5' y='28' width='23' height='1' fill='%23ffffff'/%3E%3Crect x='5' y='5' width='22' height='23' fill='%230d0d0d'/%3E%3Crect x='9' y='5' width='13' height='7' fill='%238c8c8c'/%3E%3Crect x='12' y='6' width='3' height='5' fill='%23000000'/%3E%3Crect x='7' y='14' width='18' height='11' fill='%231a1a1a'/%3E%3Crect x='7' y='14' width='18' height='1' fill='%23444444'/%3E%3Cg fill='%23ffffff'%3E%3Crect x='9' y='17' width='1' height='5'/%3E%3Crect x='10' y='18' width='1' height='1'/%3E%3Crect x='11' y='19' width='1' height='1'/%3E%3Crect x='12' y='17' width='1' height='5'/%3E%3Crect x='14' y='17' width='1' height='5'/%3E%3Crect x='15' y='17' width='3' height='1'/%3E%3Crect x='15' y='19' width='2' height='1'/%3E%3Crect x='19' y='17' width='1' height='5'/%3E%3Crect x='22' y='17' width='1' height='5'/%3E%3Crect x='20' y='17' width='2' height='1'/%3E%3Crect x='20' y='21' width='2' height='1'/%3E%3C/g%3E%3Crect x='23' y='24' width='2' height='2' fill='%23000000'/%3E%3C/svg%3E"
-
 export const nfoTheme: Theme = {
   displayName: 'NFO',
-  preview: `url("${nfoPreviewIcon}") center/contain no-repeat #000000`,
   fonts: {
     body: nfoFont
   },
@@ -155,3 +152,5 @@ export const nfoTheme: Theme = {
     }
   }
 }
+
+export default nfoTheme

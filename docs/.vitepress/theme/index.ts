@@ -33,7 +33,6 @@ import FloatingVue from 'floating-vue'
 import Feedback from './components/Feedback.vue'
 
 import 'floating-vue/dist/style.css'
-import './nfo.scss'
 
 import CriticalBadge from './components/CriticalBadge.vue'
 import GradientCard from './components/GradientCard.vue'
@@ -67,50 +66,6 @@ function removedDateTooltip(date: string): string {
   return `<strong>${relative}</strong><br><time datetime="${date}">${removalDateFormat.format(removedAt)}</time>`
 }
 
-const applySeasonalBranding = () => {
-  const month = new Date().getMonth()
-  const isJune = month === 5
-  const isOctober = month === 9
-
-  document.documentElement.classList.toggle('june', isJune)
-  document.documentElement.classList.toggle('halloween', isOctober)
-
-  const favicon = document.querySelector<HTMLLinkElement>("link[rel='icon']")
-  if (favicon) {
-    favicon.href = isJune
-      ? '/june_icon.webp'
-      : isOctober
-        ? '/hall.png'
-        : '/fmhy.ico'
-    favicon.type = isJune
-      ? 'image/webp'
-      : isOctober
-        ? 'image/png'
-        : 'image/x-icon'
-  }
-
-  const alternateIcon = document.querySelector<HTMLLinkElement>(
-    "link[rel='alternate icon']"
-  )
-  if (alternateIcon) {
-    alternateIcon.href = isOctober ? '/hall.png' : '/pwa_icon.png'
-  }
-
-  const appleIcon = document.querySelector<HTMLLinkElement>(
-    "link[rel='apple-touch-icon']"
-  )
-  if (appleIcon) {
-    appleIcon.href = isOctober ? '/hall.png' : '/pwa_icon.png'
-  }
-
-  const themeColor = document.querySelector<HTMLMetaElement>(
-    "meta[name='theme-color']"
-  )
-  if (themeColor) {
-    themeColor.content = isOctober ? '#EA580C' : '#7bc5e4'
-  }
-}
-
 export default {
   extends: DefaultTheme,
   Layout,
@@ -134,9 +89,6 @@ export default {
     loadProgress(router)
 
     if (typeof window !== 'undefined') {
-      applySeasonalBranding()
-      requestAnimationFrame(applySeasonalBranding)
-
       const originalBefore = router.onBeforeRouteChange
       const originalAfter = router.onAfterRouteChanged
 
@@ -182,8 +134,6 @@ export default {
 
         originalAfter?.(to)
 
-        requestAnimationFrame(applySeasonalBranding)
-
         // Scroll to the exact matching text after a search-result navigation
         if (hasPendingSearch) {
           const { query, matchContext } = pendingScrollQuery.value!
@@ -195,6 +145,9 @@ export default {
     }
 
     // Initialize theme handler
-    useThemeHandler()
+    const themeHandler = useThemeHandler()
+    if (typeof window !== 'undefined') {
+      void themeHandler.initializeTheme()
+    }
   }
 } satisfies Theme
