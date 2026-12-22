@@ -67,7 +67,6 @@
 ## ▷ PDF Search
 
 * ⭐ **[OceanOfPDF](https://oceanofpdf.com/)** - Books / Comics
-* [pdfroom](https://pdfroom.com/) - Books / Comics
 * [Ebook PDF](https://ebookpdf.com/) - Books
 * [KuPDF](https://kupdf.net/) - Books
 * [ePDF](https://epdf.pub/), [2](https://epdf.pub/) - Books

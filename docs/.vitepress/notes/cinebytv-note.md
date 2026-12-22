@@ -1,3 +1,3 @@
 #### CinebyTV Note
 
-Note that neither CinebyTV nor Cineby (gdn) is affiliated with the original Cineby site.
+Note that CinebyTV is not affiliated with the original Cineby site.
