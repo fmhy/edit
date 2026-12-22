@@ -890,7 +890,7 @@
 * 🌐 **[NuvioHub](https://nuviohub.pages.dev/)** - Nuvio Resources / [Subreddit](https://www.reddit.com/r/NuvioHub) / [Discord](https://discord.com/invite/SYACcFKN8a) / [GitHub](https://github.com/jollran2005/NuvioHub)
 * 🌐 **[Stremio Addons](https://stremio-addons.net/)** / [Subreddit](https://www.reddit.com/r/StremioAddons/) / [Discord](https://discord.com/invite/zNRf6YF) or [Midnight's Addons](https://addonsfortheweebs.midnightignite.me/addons) - Stremio Addons
 * ⭐ **[Viren070's Guides](https://guides.viren070.me/stremio)** / [Discord](https://discord.com/invite/9Dn9mSxW6t) / [GitHub](https://github.com/Viren070/guides), **[Bye Sudo](https://stremio.ar0.eu/)** or [Streaming Perfect Setup](https://numb3rs.stream/) / [GitHub](https://github.com/luckynumb3rs/stremio-perfect-setup) - Stremio Guides
-* **[Eclipsia](https://eclipsia.dpdns.org)** / [Addon](https://f7314853d757-eclipsia-docker.baby-beamup.club) / [Discord](https://discord.gg/7vnwvCTYQc) / [GitHub](https://codefloe.com/eclipsia) - Nuvio Plugin
+* **[Eclipsia](https://eclipsia.dpdns.org)** / [Guide](https://eclipsia.dpdns.org/guide) / [Addon](https://f7314853d757-eclipsia-docker.baby-beamup.club) / [Discord](https://discord.gg/7vnwvCTYQc) / [GitHub](https://codefloe.com/eclipsia) - Nuvio Plugin
 * [Stremio Addon Manager](https://addon-manager.viren070.me/) - Addon Manager / [GitHub](https://github.com/pancake3000/stremio-addon-manager)
 * [⁠IbbyLabs Uptime Tracker](https://uptime.ibbylabs.dev/) - Stremio Addon Status
 * [Stremio Account Bootstrapper](https://github.com/DryKillLogic/stremio-account-bootstrapper) - Easy Stremio Setup
