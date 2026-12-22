@@ -543,7 +543,7 @@
 * [⁠Historic Spacecraft](https://historicspacecraft.com/) - Spacecraft / Rocket Photos & illustrations
 * [⁠HeroicRelics](http://heroicrelics.org/) - Spacecraft Technical Information Archive
 * [⁠Encyclopedia Astronautica](http://www.astronautix.com/) - Spaceflight & Rocketry History Encyclopedia
-* [⁠Starship Telemetry](https://telemetry.starshipspaceprogram.com/) - Starship Flight Test Replays + Telemetry / [X](https://x.com/fael097) / [Discord](https://discord.gg/2VeySaYN3x)
+* [⁠StarDash](https://stardash.live/) - Starship Flight Telemetry / [X](https://x.com/stardashlive)
 * [⁠Ringwatchers](https://ringwatchers.com/) - Starship Diagrams / Articles / Community / [X](https://x.com/ringwatchers) / [Discord](https://discord.com/invite/ringwatchers)
 * [Energia-Buran Archive](https://buranarchive.space/) - Energia-Buran Image Archive / [X](https://x.com/11K25_Energia)
 * [Andegraf Rockets](https://rockets.andegraf.com/) - Rocket Diagrams

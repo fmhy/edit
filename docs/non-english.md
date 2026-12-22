@@ -1782,6 +1782,7 @@
 * [SachHay](https://www.sachhayonline.com/) - Books
 * [tailieuonthi](https://tailieuonthi.edu.vn/) - Textbooks
 * [TruyenQQ](https://truyenqqko.com/) - Manga / Manhwa / Manhua
+* [⁠Cứu Truyện](https://cuutruyen.net/) - Manga
 * [COMI](https://comi.mobi/) - Manga / Manhwa / Manhua / Novel
 * [Sonako](https://sonako.fandom.com/vi/wiki/Sonako_Light_Novel) - Light Novels / [Facebook](https://www.facebook.com/SonakoWiki/)
 * [TruyenFull](https://truyenfull.live/) - Manga / Light Novels
