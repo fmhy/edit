@@ -1,0 +1,88 @@
+html[data-theme='june'] {
+  &:not(.dark) {
+    --vp-c-brand-1: #9333ea;
+    --vp-c-brand-2: #ec4899;
+    --vp-c-brand-3: #0284c7;
+    --vp-c-brand-soft: #f3e8ff;
+    --vp-c-bg: #faf8fc;
+    --vp-c-bg-alt: #f3eef8;
+    --vp-c-bg-elv: rgba(255, 255, 255, 0.85);
+    --vp-c-text-1: #1e1b2e;
+    --vp-c-text-2: #47425b;
+    --vp-c-text-3: #6f6985;
+    --vp-button-brand-bg: #9333ea;
+    --vp-button-brand-border: #7e22ce;
+    --vp-button-brand-text: #ffffff;
+    --vp-home-hero-name-color: transparent;
+    --vp-home-hero-name-background: linear-gradient(
+      120deg,
+      #ff6763,
+      #feb044,
+      #fcfd96,
+      #9ee09e,
+      #9ec1ce,
+      #cc99c8
+    ) !important;
+    --vp-home-hero-image-background-image: linear-gradient(
+      -45deg,
+      #ff6763,
+      #feb044,
+      #9ee09e,
+      #9ec1ce,
+      #cc99c8
+    );
+  }
+
+  &.dark {
+    --vp-home-hero-name-color: transparent;
+    --vp-home-hero-name-background: linear-gradient(
+      120deg,
+      #ff6763,
+      #feb044,
+      #fcfd96,
+      #9ee09e,
+      #9ec1ce,
+      #cc99c8
+    ) !important;
+    --vp-c-brand-1: #c084fc;
+    --vp-c-brand-2: #f472b6;
+    --vp-c-brand-3: #38bdf8;
+    --vp-c-brand-soft: #3b0764;
+    --vp-c-bg: #181620;
+    --vp-c-bg-alt: #13111a;
+    --vp-c-bg-elv: rgba(24, 22, 32, 0.85);
+    --vp-button-brand-bg: #a855f7;
+    --vp-button-brand-border: #c084fc;
+    --vp-button-brand-text: #ffffff;
+    --vp-home-hero-image-background-image:
+      radial-gradient(
+        circle at 28% 35%,
+        rgba(255, 59, 92, 0.95),
+        transparent 55%
+      ),
+      radial-gradient(
+        circle at 72% 28%,
+        rgba(250, 204, 21, 0.9),
+        transparent 52%
+      ),
+      radial-gradient(
+        circle at 68% 72%,
+        rgba(56, 189, 248, 0.95),
+        transparent 55%
+      ),
+      radial-gradient(
+        circle at 30% 72%,
+        rgba(168, 85, 247, 0.95),
+        transparent 55%
+      ),
+      linear-gradient(
+        135deg,
+        #ff3b5c 0%,
+        #fb923c 22%,
+        #facc15 42%,
+        #4ade80 62%,
+        #38bdf8 80%,
+        #a855f7 100%
+      );
+  }
+}

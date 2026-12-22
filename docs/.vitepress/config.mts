@@ -25,6 +25,7 @@ import { defs, emojiRender, movePlugin } from './markdown/emoji'
 import { headersPlugin } from './markdown/headers'
 import { localLinksPlugin } from './markdown/localLinks'
 import { toggleStarredPlugin } from './markdown/toggleStarred'
+import { SEASONAL_WINDOWS } from './theme/themes/seasons'
 import { transformsPlugin } from './transformer'
 import { replaceNoteLink } from './utils/markdown'
 
@@ -89,8 +90,11 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#7bc5e4' }],
     ['meta', { name: 'og:type', content: 'website' }],
     ['meta', { name: 'og:locale', content: 'en' }],
-    // ['meta', { 'http-equiv': 'onion-location', content: 'http://fnp47tywqhwygfkkik3dkgreocdbevjslzs6fw4zbotomcbqeuyahjqd.onion' }],
-    ['link', { rel: 'icon', href: '/fmhy.ico' }],
+    [
+      'link',
+      { rel: 'icon', type: 'image/svg+xml', href: '/fmhy-nav-logo.svg' }
+    ],
+    ['link', { rel: 'alternate icon', href: '/fmhy.ico' }],
     [
       'link',
       {
@@ -153,13 +157,49 @@ export default defineConfig({
         (function() {
           try {
             var d = document.documentElement;
-            var mode = localStorage.getItem('vitepress-display-mode');
-            var amoled = localStorage.getItem('vitepress-amoled-enabled') === 'true';
-            var themeName = localStorage.getItem('vitepress-theme-name') || (new Date().getMonth() === 9 ? 'halloween' : 'color-swarm');
-            var varsJson = localStorage.getItem('vitepress-theme-vars');
+            var seasons = ${JSON.stringify(SEASONAL_WINDOWS)};
+            var now = new Date();
+            var month = now.getMonth();
+            var activeSeason = null;
+            for (var i = 0; i < seasons.length; i++) {
+              if (seasons[i].month === month) {
+                activeSeason = { id: seasons[i].id, key: seasons[i].id + ':' + now.getFullYear() };
+                break;
+              }
+            }
 
+            var isSeasonal = function(id) {
+              for (var j = 0; j < seasons.length; j++) {
+                if (seasons[j].id === id) return true;
+              }
+              return false;
+            };
+
+            var mode = localStorage.getItem('vitepress-display-mode');
             if (!mode) {
               mode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            var amoled = localStorage.getItem('vitepress-amoled-enabled') === 'true';
+
+            var baseTheme = localStorage.getItem('vitepress-theme-name') || 'color-swarm';
+            if (isSeasonal(baseTheme)) baseTheme = 'color-swarm';
+
+            var unlocked = localStorage.getItem('vitepress-seasonal-unlocked') === 'true';
+            var savedSeasonal = localStorage.getItem('vitepress-seasonal-theme');
+            if (savedSeasonal && !isSeasonal(savedSeasonal)) savedSeasonal = null;
+            var dismissed = localStorage.getItem('vitepress-seasonal-dismissed');
+
+            var themeName = baseTheme;
+            if (activeSeason) {
+              if (dismissed !== activeSeason.key) {
+                themeName = activeSeason.id;
+              } else if (unlocked && savedSeasonal) {
+                themeName = savedSeasonal;
+              } else if (savedSeasonal === activeSeason.id) {
+                themeName = savedSeasonal;
+              }
+            } else if (unlocked && savedSeasonal) {
+              themeName = savedSeasonal;
             }
 
             if (mode === 'dark') {
@@ -174,8 +214,39 @@ export default defineConfig({
             else d.classList.remove('amoled');
 
             d.dataset.theme = themeName;
+            var isUwu = localStorage.getItem('uwu') === 'true';
+            var metaJson = localStorage.getItem('vitepress-theme-vars-meta');
+            var meta = metaJson ? JSON.parse(metaJson) : null;
+            var metaMatchesTheme = meta && meta.theme === themeName;
 
-            if (varsJson) {
+            var preloadImg = function(href) {
+              if (!href || !document.head) return;
+              var link = document.createElement('link');
+              link.rel = 'preload';
+              link.as = 'image';
+              link.href = href;
+              document.head.appendChild(link);
+            };
+
+            if (metaMatchesTheme && meta.navLogo) {
+              d.dataset.navPending = 'true';
+              preloadImg(meta.navLogo);
+            } else if (isSeasonal(themeName)) {
+              d.dataset.navPending = 'true';
+            }
+
+            var cachedHero = metaMatchesTheme
+              ? (isUwu ? meta.heroUwuImage : meta.heroImage)
+              : null;
+            if (cachedHero) {
+              d.dataset.heroPending = 'true';
+              preloadImg(cachedHero);
+            } else if (isSeasonal(themeName) || isUwu) {
+              d.dataset.heroPending = 'true';
+            }
+
+            var varsJson = localStorage.getItem('vitepress-theme-vars');
+            if (varsJson && metaMatchesTheme && meta.mode === mode && Boolean(meta.amoled) === amoled) {
               var vars = JSON.parse(varsJson);
               for (var k in vars) {
                 if (Object.prototype.hasOwnProperty.call(vars, k) && k.indexOf('--vp-') === 0) {
@@ -353,7 +424,7 @@ export default defineConfig({
     },
     outline: 'deep',
     logo: {
-      src: '/fmhy.ico',
+      src: '/fmhy-nav-logo.svg',
       alt: 'FMHY Logo'
     },
     nav,

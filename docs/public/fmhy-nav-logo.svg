@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <clipPath id="fmhy-nav-circle-clip">
+      <circle cx="256" cy="256" r="256" />
+    </clipPath>
+
+    <filter id="fmhy-nav-glow-primary" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+    <filter id="fmhy-nav-glow-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="40" />
+    </filter>
+
+    <linearGradient id="fmhy-nav-shadow-grad" x1="10%" y1="90%" x2="88%" y2="12%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="32%" stop-color="#2563EB" />
+      <stop offset="62%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+
+    <linearGradient id="fmhy-nav-highlight-grad" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0" />
+      <stop offset="45%" stop-color="#7C3AED" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#fmhy-nav-circle-clip)">
+    <circle cx="256" cy="256" r="256" fill="#000000" />
+
+    <g transform="translate(256, 256) scale(0.87) translate(-250, -256)">
+      <polygon
+        points="146,98 146,414 420,256"
+        fill="url(#fmhy-nav-shadow-grad)"
+        opacity="0.6"
+        filter="url(#fmhy-nav-glow-soft)"
+        transform="translate(-6, 6)"
+      />
+      <polygon
+        points="146,98 146,414 420,256"
+        fill="url(#fmhy-nav-shadow-grad)"
+        opacity="0.95"
+        filter="url(#fmhy-nav-glow-primary)"
+        transform="translate(-16, 12)"
+      />
+      <polygon
+        points="146,98 146,414 420,256"
+        fill="url(#fmhy-nav-highlight-grad)"
+        opacity="0.85"
+        filter="url(#fmhy-nav-glow-primary)"
+        transform="translate(6, -12)"
+      />
+      <polygon points="146,98 146,414 420,256" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>

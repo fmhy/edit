@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <clipPath id="hall-nav-circle-clip">
+      <circle cx="256" cy="256" r="256" />
+    </clipPath>
+    <filter id="hall-nav-glow-primary" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+    <filter id="hall-nav-glow-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="40" />
+    </filter>
+    <linearGradient id="hall-nav-orange-grad" x1="12%" y1="88%" x2="88%" y2="12%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="55%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#FB923C" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#hall-nav-circle-clip)">
+    <circle cx="256" cy="256" r="256" fill="#000000" />
+
+    <g transform="translate(256, 256) scale(0.85) translate(-250, -256)">
+      <!-- Orange glow -->
+      <polygon points="146,98 146,414 420,256" fill="#F97316" opacity="0.52" filter="url(#hall-nav-glow-soft)" transform="translate(-6, 6)" />
+      <polygon points="146,98 146,414 420,256" fill="url(#hall-nav-orange-grad)" opacity="0.92" filter="url(#hall-nav-glow-primary)" transform="translate(-14, 10)" />
+      <polygon points="146,98 146,414 420,256" fill="#FB923C" opacity="0.6" filter="url(#hall-nav-glow-primary)" transform="translate(6, -10)" />
+
+      <!-- Play triangle -->
+      <polygon points="146,98 146,414 420,256" fill="#FFFFFF" />
+
+      <!-- Spider -->
+      <g transform="matrix(.57 0 0 .57 -38.1 -30.25)" stroke="#000" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke-width="2" d="M702.5 445.5C699 448.5 695 449.3 690 449C684.5 448.6 679.5 449.5 677 452.5C675 455 676 458 675.5 462" />
+        <g stroke-width="3.8">
+          <path d="M625 471L616 457.5L588 459" />
+          <path d="M617 485L599 473.5L575 475" />
+          <path d="M616 497L589.5 487.5L571.5 497.5" />
+          <path d="M619 505L596.5 508L587.5 525" />
+          <path d="M701 489L719.5 484L742.5 498.5" />
+          <path d="M701 505L724.5 503L743.5 519.5" />
+          <path d="M698 516L722.5 520L732 540" />
+          <path d="M689 521L703.5 532L702 552.5" />
+        </g>
+        <path fill="#000" stroke="none" d="M612 490C612 470 628 455.5 652 455C681 454.5 704 472 705 498C706 517 694 528 678 527.5C662 527 640 522 627 513C617 506 612 500 612 490Z" />
+        <g stroke="none">
+          <ellipse cx="638.5" cy="493" rx="16.5" ry="17.5" transform="rotate(-20 638.5 493)" fill="#FFF" />
+          <ellipse cx="678.5" cy="505.5" rx="18" ry="15.5" transform="rotate(14 678.5 505.5)" fill="#FFF" />
+          <circle cx="640.5" cy="495" r="7" fill="#000" />
+          <circle cx="674" cy="504.5" r="7" fill="#000" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

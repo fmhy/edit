@@ -1,8 +1,7 @@
-import type { Theme } from '../types'
+import type { Theme } from '../../types'
 
 export const draculaTheme: Theme = {
   displayName: 'Dracula',
-  preview: 'https://draculatheme.com/images/hero/default.svg',
   modes: {
     light: {
       brand: {
@@ -91,6 +90,11 @@ export const draculaTheme: Theme = {
         2: '#C3C7D5',
         3: '#6272A4'
       },
+      borders: {
+        divider: '#44475a',
+        border: '#6272a4',
+        gutter: '#191a21'
+      },
       button: {
         brand: {
           bg: '#BD93F9',
@@ -150,3 +154,5 @@ export const draculaTheme: Theme = {
     }
   }
 }
+
+export default draculaTheme
