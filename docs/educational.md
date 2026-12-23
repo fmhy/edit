@@ -1274,6 +1274,7 @@
 * [DelvinLanguage](http://delvinlanguage.com/) - Fill in Missing Japanese Words
 * [Jlpt N3](https://dethitiengnhat.com/en/) or [JapaneseTest4You](https://japanesetest4you.com/) - Jlpt Exam Questions / [Grammar](https://jlptgrammarlist.neocities.org/)
 * [GetKanda](https://getkana.com/app/), [Nihonoari](https://github.com/aeri/Nihonoari-App), [⁠Kana](https://vedxyz.github.io/kana/) or [RealKana](https://realkana.com/) - Learn Kana
+* [JLPT Read](https://jlptread.com/) - Japanese Graded Reading (N5–N1), Audio, Furigana & Kana/Kanji Tools
 
 ***
 
