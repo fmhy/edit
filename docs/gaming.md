@@ -839,6 +839,7 @@
 * [fern](https://fern.best/) - Browser Games / Ports / [Discord](https://discord.com/invite/TV2tWzSU7x)
 * [UBG365](https://ubg365.github.io/) - Browser Games
 * [Truffled](https://truffled.lol/g) - Browser Games / Ports / **Disable Ads in Settings** / [Discord](https://discord.com/invite/truffled)
+* [monkey3three](https://monkey3three.com/), [2](https://mathnotes.us.to/), [3](https://learnmaths.chickenkiller.com/), [4](https://monk.root.sx/) - Browser Games
 
 ***
 
