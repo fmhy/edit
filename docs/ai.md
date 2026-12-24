@@ -359,7 +359,7 @@
 
 # ► AI Tools
 
-* 🌐 **[AI Price Compare](https://countless.dev/)**, **[AI Plan Value](https://melo-foundation.github.io/ai-plan-value/)**, **[LLM Pricing](https://www.llm-prices.com/)** / [GitHub](https://github.com/simonw/llm-prices), **[Models.dev](https://models.dev/)** / [GitHub](https://github.com/anomalyco/models.dev) / [Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelsdev.md) or **[PricePerToken](https://pricepertoken.com/)** - AI / LLM API Price Comparisons
+* 🌐 **[AI Price Compare](https://countless.dev/)**, **[AI Plan Value](https://melo.tngl.sh/ai-plan-value/)**, **[LLM Pricing](https://www.llm-prices.com/)** / [GitHub](https://github.com/simonw/llm-prices), **[Models.dev](https://models.dev/)** / [GitHub](https://github.com/anomalyco/models.dev) / [Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/modelsdev.md) or **[PricePerToken](https://pricepertoken.com/)** - AI / LLM API Price Comparisons
 * 🌐 **[sindresorhus's Awesome ChatGPT](https://github.com/sindresorhus/awesome-chatgpt)** or [Awesome ChatGPT](https://github.com/uhub/awesome-chatgpt) - AI Resources
 * 🌐 **[Every ChatGPT GUI](https://github.com/billmei/every-chatgpt-gui)** - ChatGPT GUI Index
 * ↪️ **[AI API Tools](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/dev-tools/#wiki_.25B7_api_tools)**

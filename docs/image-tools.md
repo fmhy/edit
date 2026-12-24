@@ -525,6 +525,7 @@
 * [The Poster DB](https://theposterdb.com/) / [Subreddit](https://www.reddit.com/r/ThePosterDB) / [Discord](https://discord.com/invite/NARZqQX), [DVD Covers](https://www.dvd-covers.org/) or [MediUX](https://mediux.pro/) - Movies / TV
 * [Movie Posters Gallery](https://www.moviepostersgallery.com/), [Film On Paper](https://www.filmonpaper.com/posters/), [The Poster Collector](https://postercollector.co.uk/) or [IMP Awards](http://www.impawards.com/) - Movies
 * [GameTDB](https://www.gametdb.com/), [The Cover Project](https://www.thecoverproject.net/), [LibRetro Thumbnails](https://thumbnails.libretro.com/) or [Gaming Alexandria](https://www.gamingalexandria.com/wp/#) - Games
+* [SteamGridDB](https://www.steamgriddb.com/) - Custom Video Game Covers / [Automation](https://www.steamgriddb.com/boop)
 * [Cover Century](https://www.covercentury.com/) - Movies / Games
 * [FanArt](https://fanart.tv/) - Poster Fanart / [Discord](https://discord.gg/r9VufRk)
 * [r/MoviePosterPorn](https://www.reddit.com/r/MoviePosterPorn/) - Movie Poster Subreddit
@@ -596,7 +597,7 @@
 * [⁠Kiri:Moto](https://grid.space/kiri/) - Web-Based 3D Model Slicer
 * [3D Transformer](https://www.3dtransformer.com/) - Rotate 3D Images
 * [3DConvert](https://3d-convert.com/en/) - Online 3D Image Converter
-* [PaintUp](http://technohippy.github.io/teddyjs/) or [⁠VGGT](https://huggingface.co/spaces/facebook/vggt) - Make 2D Art into 3D
+* [PaintUp](http://technohippy.github.io/teddyjs/) - Make 2D Art into 3D
 * [⁠Normal Map Generator](https://normalmapgenerator.art/) - 2D to 3D Texture Map Converter
 * [Mixer](https://quixel.com/mixer) - 3D Texture Creation Software
 * [Keygen](https://keygen.co/) - 3D Key Model Generator

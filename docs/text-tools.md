@@ -103,6 +103,7 @@
 * [Vibe](https://thewh1teagle.github.io/vibe/) - Audio Transcription / Windows, macOS, Linux
 * [Buzz](https://github.com/chidiwilliams/buzz) - Audio Transcription Tool / Windows, macOS, Linux
 * [Handy](https://handy.computer/) - Audio Transcription Tool / Windows, macOS, Linux / [Discord](https://discord.gg/WVBeWsNXK4) / [GitHub](https://github.com/cjpais/Handy)
+* [⁠Hex](https://anoma.ly/hex/) - Audio Transcription Tool / All Platforms
 * [Parakeet](https://huggingface.co/spaces/nvidia/parakeet-tdt-0.6b-v2) - Audio Transcription / Web
 * [SpeechNotes](https://speechnotes.co/) - Speech Recognition Notes App / Web
 * [VoiceNotebook](https://voicenotebook.com/) - Speech Transcription Notebook / Android, iOS, Web
@@ -313,6 +314,7 @@
 * [ZippyJot](https://www.zippyjot.com/) - Cloud Saves
 * [TinyList](https://tinylist.app/) - Cloud Saves / [GitHub](https://github.com/baggachipz/tinylist)
 * [TextSlave](https://www.textslave.com/) - Cloud Saves
+* [Self-Destructing Notes](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_notes)
 
 ***
 
@@ -399,7 +401,7 @@
 * [⁠Neo](https://github.com/hughhowey/neo) - Novel Editor
 * [Novelist](https://beta.novelist.app) - Novel Editor
 * [Bibisco](https://bibisco.com/) - Novel Editor
-* [Infinite Story](https://infinite-story.com/), [Strand](https://strand.jinay.dev/), [Agora](https://www.agorawriter.com/) or [WriteAlong](https://www.writealong.io/) - Collaborative Writing / Feedback
+* [Infinite Story](https://infinite-story.com/), [Strand](https://strand.jinay.dev/) or [Agora](https://www.agorawriter.com/) - Collaborative Writing / Feedback
 * [Gateway Forge](https://gatewayforge.com/) / [Modules](https://gatewayforge.com/resources) / [Discord](https://discord.gg/c3PEQxxKfn) or [Chronicler](https://chronicler.pro/) / [Discord](https://discord.gg/cXJwcbe2b7) / [GitHub](https://github.com/mak-kirkland/chronicler) - Worldbuilding / Story Writing Apps
 * [⁠Heavyweight](https://heavyweight.cc/) - Generate Important-Looking Letters
 * [LanguageIsAVirus](https://www.languageisavirus.com/) - Writing Prompts
