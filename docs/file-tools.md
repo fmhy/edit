@@ -245,6 +245,7 @@
 * [⁠PDFkind](https://pdfkind.com/) - Client-Side
 * [DigiPDF](https://digipdf.app/?lang=en_US) - Client-Side / [Source Code](https://codeberg.org/ladigitale/digipdf)
 * [⁠FixMyPDFs](https://fixmypdfs.cc/) - Client-Side
+* [Darkline](https://anoma.ly/darkline/app/) - Client-Side / [GitHub](https://github.com/anomalyco/darkline)
 * [Sejda](https://www.sejda.com/) - Server-Side
 * [ILovePDF](https://www.ilovepdf.com/) - Server-Side
 * [⁠PDFResizer](https://pdfresizer.com/) - Server-Side
@@ -262,6 +263,7 @@
 * [Foxit](https://www.foxit.com/pdf-reader/) / All Platforms / [Features](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/download#wiki_.25BA_software_sites) (search) / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/foxit-critical.md)
 * [xPDFReader](https://www.xpdfreader.com/) / Windows, macOS, Linux
 * [PDF Arranger](https://github.com/pdfarranger/pdfarranger) / Windows, Linux
+* [Darkline](https://anoma.ly/darkline/) / Windows, macOS, Linux / [GitHub](https://github.com/anomalyco/darkline)
 
 ***
 
