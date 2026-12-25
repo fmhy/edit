@@ -12,7 +12,6 @@
 
 ***
 
-* 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/), [3](https://7movies.la/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)
 * 🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)
 * 🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle
 * 🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle
@@ -25,7 +24,7 @@
 * 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle
 * 🌟 **[Movy](http://movy.sc/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle
 * 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle
-* ⭐ **[moanatv.](https://moanatv.live/)**, [2](https://moanatv.lfmx.app/beta) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)
+* 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/), [3](https://7movies.la/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)
 * ⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle
 * ⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)
 * ⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs
@@ -40,6 +39,7 @@
 * ⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)
 * ⭐ **[Way2Movies](https://way2movies.vip/)**, [2](https://old.way2movies.vip), [3](https://beta.way2movies.live/), [4](https://way2movies.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Telegram](https://t.me/Way2MoviesFun) / [Discord](https://discord.gg/mH4zsaAmv7)
 * ⭐ **[Daoban](https://daoban.lol/)** - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)
+* ⭐ **[moanatv.](https://moanatv.live/)**, [2](https://moanatv.lfmx.app/beta) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)
 * [RIVO](https://rivo.st/) - 4K / Dual Audio / Ad-Toggle / [Discord](https://discord.gg/jKRZrTTWd4)
 * [watched](https://watched.cx/) - 4K / Dual Audio / External Subs / Popup + Redirect Free
 * [Moonflix](https://moonflix.website/) - 1080p / Dual Audio / Ad-Toggle / [Telegram](https://t.me/Moonflix_official_Channel) / [Discord](https://discord.com/invite/XgndcbuKNG)
