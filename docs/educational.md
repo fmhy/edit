@@ -1090,6 +1090,7 @@
 * [Chess Vision](https://chessvision.ai/) or [Chess OCR](https://helpman.komtera.lt/chessocr/) - Scan Chessboard Diagrams & Images Into Engine Analysis
 * [Chess Monitor](https://www.chessmonitor.com/) - Performance & Analytics Dashboard for Lichess and Chess.com
 * [WintrChess](https://wintrchess.com/), [Chesskit](https://chesskit.org/) / [GitHub](https://github.com/GuillaumeSD/Chesskit) or [Chess Analysis](https://chess-analysis.org/) / [Discord](https://discord.gg/hvrEXhX8qA) - Web Game Review & Engine Analysis
+* [chess.rodeo](https://chess.rodeo/) - Modular Stockfish 19 Game Analyzer & MP4 Game-Video Exporter / [Extension](https://chromewebstore.google.com/detail/chikgakoigfibdfhgfichmgonahfpool)
 * [ChessBlunders](https://chessblunders.org/) - Analyze Match Mistakes
 * [ChessMD](https://chessmd.org/) - Chess Training / Match Analysis / [GitHub](https://github.com/ChessMD/ChessMD)
 * [Syzygy Tables](https://syzygy-tables.info/) - 7-Piece Endgame Tablebase Explorer
