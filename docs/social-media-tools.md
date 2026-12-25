@@ -641,7 +641,7 @@
 # ► TikTok Tools
 
 * ⭐ **[EinzzTools](https://einzzcookie.org/)** - TikTok User Lookup/Archive/Monitor / Link Tracker / Comment & Video Downloader & more / [Telegram](https://t.me/s/einzztools)
-* [Urlebird](https://urlebird.com/), [⁠tikvib](https://www.tikvib.com/) or [⁠PeekProfile](https://peekprofile.com/) - TikTok Frontend / Viewers
+* [Urlebird](https://urlebird.com/), [⁠tikvib](https://www.tikvib.com/), [⁠PeekProfile](https://peekprofile.com/) or [TikExporter](https://tikexporter.com/) - TikTok Frontend / Viewers
 * [myfaveTT](https://myfavett.com/), [⁠tikvib](https://www.tikvib.com/), [TokSave](https://toksave.social/), [SSSTik](https://ssstik.io/), [⁠TikWM](https://tikwm.com/originalDownloader.html) or [tiktok-to-ytdlp](https://github.com/Dinoosauro/tiktok-to-ytdlp) - TikTok Video Downloaders
 * [TikTok Tools](https://omar-thing.site/) - TikTok User Finder / Search / Story Viewer / Downloader / Link Tracker & more / [Telegram](https://t.me/tiktokinfosite)
 * [⁠BXD Enhancer](https://method.billoxd.site/) - Bypass TikTok Compression
