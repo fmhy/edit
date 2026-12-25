@@ -114,7 +114,7 @@
 * [Orange](https://0-range.github.io/) - File Search Engine / [GitHub](https://github.com/naaive/orange)
 * [AnyTXT](https://anytxt.net/) - File Search Engine
 * [⁠Anything](https://github.com/prash-p/anything) - File Search Engine
-* [⁠Lertaro](https://github.com/Lertaro/Lertaro) - File Search Engine
+* [⁠Lertaro](https://lertaro.github.io/) - File Search Engine / [GitHub](https://github.com/Lertaro/Lertaro)
 * [WizFile](https://antibody-software.com/wizfile/) - File Search Engine
 * [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) or [dnGrep](https://dngrep.github.io/) - Windows GUI Grep Utilities
 * [fselect](https://github.com/jhspetersson/fselect) - SQL-like Search Engine
@@ -132,7 +132,7 @@
 * [gocryptfs](https://github.com/bailey27/cppcryptfs) - File Encryptor
 * [Kryptor](https://www.kryptor.co.uk/) - File Encryptor
 * [⁠VERNAM](https://vernam.app/) - File Encryptor / Web / [GitHub](https://github.com/LifetimeLabsDev/VERNAM)
-* [⁠AES-256-GCM](https://d9.codeberg.page/aes-256-gcm-file-encryption.html) - AES-256-GCM File Encryptor / Web
+* [⁠AES-256-GCM](https://d9.codeberg.page/aes-256-gcm-file-encryption.html) - AES-256-GCM File Encryptor / Web / [GitHub](https://codeberg.org/d9/aes-256-gcm-file-encryption)
 
 ***
 

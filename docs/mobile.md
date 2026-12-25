@@ -184,7 +184,7 @@
 * [⁠Boorusama](https://play.google.com/store/apps/details?id=com.degenk.boorusama) / [GitHub](https://github.com/khoadng/Boorusama) or [Waifu Deck](https://waifudeck.app/) / [GitHub](https://github.com/fancydirty/waifu-deck) - Multi-Booru Apps
 * [TikTokModCloud](https://t.me/TikTokModCloud), [2](https://t.me/modsfortt) - Modded TikTok Client
 * [Telegram-Themer](https://github.com/therxmv/Telegram-Themer) or [Telegram Monet](https://github.com/mi-g-alex/Telegram-Monet) / [Telegram](https://t.me/tgmonet) - Telegram Theme Creators
-* [InstaEclipse](https://eclipsemods.com/) - Modded Instagram Client / [Telegram](https://t.me/Eclipse_mods_a) / [Discord](https://discord.gg/DWTGnjgMYS) / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md)
+* [InstaEclipse](https://eclipsemods.com/) - Modded Instagram Client / [Telegram](https://t.me/Eclipse_mods_a) / [Discord](https://discord.gg/DWTGnjgMYS) / [Source Code](https://git.eclipsemods.com/eclipse/InstaEclipse) / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/insta-android-critical.md)
 * [Launch Chat](https://github.com/vinaygopinath/launch-chat), [WhatsAppNoContact](https://github.com/theolm/WhatsAppNoContact) or [Tellurium](https://play.google.com/store/apps/details?id=com.quadren.tellurium) - Number-Free WhatsApp Chat
 * [WaEnhancer](https://github.com/Dev4Mod/WaEnhancer) (root) - WhatsApp Patcher / [Telegram](https://t.me/waenhancer)
 * [Whatsapp Backup Reader](https://whatsappbr.netlify.app/) - Read Exported WhatsApp Chats
@@ -222,11 +222,12 @@
 
 ## ▷ Device Managers / Controllers
 
-* ⭐ **[Aya](https://aya.liriliri.io/)** - Device Manager / Controller
-* **[scrcpy](https://github.com/Genymobile/scrcpy)** - Device Manager / Controller / [Mobile App](https://github.com/zwc456baby/ScrcpyForAndroid) / [Subreddit](https://www.reddit.com/r/scrcpy)
-* **[PlainApp](https://github.com/plainhub/plain-app)** - Device Manager / Controller
+* ⭐ **[scrcpy](https://github.com/Genymobile/scrcpy)** - Device Manager / Controller / [Mobile](https://github.com/zwc456baby/ScrcpyForAndroid) (unofficial) / [Subreddit](https://www.reddit.com/r/scrcpy)
+* ⭐ **[PlainApp](https://github.com/plainhub/plain-app)** - Device Manager / Controller
+* [Aya](https://aya.liriliri.io/) - Device Manager / Controller
 * [ADB AppControl](https://adbappcontrol.com/en/) - Device Manager / Controller / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/)
 * [WebADB](https://app.webadb.com/) - Device Manager / Controller
+* [Sefirah](https://github.com/shrimqy/Sefirah) - Device Manager / Controller
 * [⁠Linksy](https://linksy.diary.mg/) - Device Manager / Controller / Linux / [GitHub](https://github.com/LinkSy-mg/linksy-desktop)
 * [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Device Manager / Controller
 * [Octi](https://github.com/d4rken-org/octi) - Device Manager / Controller
@@ -533,7 +534,7 @@
 * [PermissionManagerX](https://github.com/mirfatif/PermissionManagerX) - App Permission Manager
 * [Orbot](https://orbot.app/en/), [2](https://guardianproject.info/apps/org.torproject.android/) - Tor Proxy Apps
 * [Privacy Guides](https://www.privacyguides.org/en/android/), [2](https://privacyguides.github.io/privacyguides.org/), [3](https://privacyguides-org-production.b-cdn.net/en/) - Educational Guide / [Discuss](https://discuss.privacyguides.net/) / [.onion](http://www.xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion/) / [Matrix](https://matrix.to/#/#privacyguides:matrix.org) / [GitHub](https://github.com/privacyguides/privacyguides.org)
-* [DroidFS](https://forge.chapril.org/hardcoresushi/DroidFS) - Encrypted File Manager
+* [DroidFS](https://github.com/hardcore-sushi/DroidFS) - Encrypted File Manager
 * [Network Survey](https://github.com/christianrowlands/android-network-survey) - Mobile Network Scanner / Survey Tool
 * [TrackerControl](https://trackercontrol.org/) / [GitHub](https://github.com/TrackerControl/tracker-control-android) or [⁠Privacy Guard](https://play.google.com/store/apps/details?id=com.franko.privacyguard) - Tracker Monitors / Controllers
 * [LibChecker](https://github.com/LibChecker/LibChecker) - View App Third-Party Libraries

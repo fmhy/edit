@@ -16,7 +16,7 @@
 * [⁠Elfehrest](https://elfehrest.com/) - Blog Aggregator
 * [ZeroTaxJobs](https://zerotaxjobs.com/) - Software Engineer Jobs
 * [⁠MiraiAnime](https://miraianime.net/) - Anime Subtitles
-* [⁠Alfehrest](https://alfehrest.org/) - Interactive Islamic History 
+* [⁠Alfehrest](https://alfehrest.org/) - Interactive Islamic History
 
 ## ▷ Downloading / تحميل
 
@@ -440,7 +440,7 @@
 * [Remonterletemps](https://remonterletemps.ign.fr) - France Geographic / Forestry Info and Maps
 * [nooSFere](https://www.noosfere.org/) - Science Fiction Media Database
 * [Perspective Monde](https://perspective.usherbrooke.ca/) - Datasets / Statistics
-* [carto.tchoo](https://carto.tchoo.net/) - Live Train Map
+* [carto.tchoo](https://carto.tchoo.net/) or [⁠Trayn](https://trayn.fr/) - Live Train Maps / Tracking
 * [Prix Carburants](https://www.prix-carburants.gouv.fr/) - Gas Prices
 * [Donnons](https://donnons.org/) or [⁠Geev](https://www.geev.com/) - Free Stuff Exchange / Gifting
 * [Signsuisse](https://www.sgb-fss.ch/signsuisse/fr/), [lsfdico](https://lsfdico.injs-metz.fr/) or [LSQ](https://lsq-fr.ca/) - French Sign Language Dictionaries
@@ -465,7 +465,7 @@
 ## ▷ Streaming
 
 * ⭐ **[⁠FlixVison](https://flixvision.xyz/)** - Movies / TV / Anime
-* [yablom](https://pirvab.com/) - Movies / TV / Anime
+* [yablom](https://pirvab.com/), [2](https://dadfoz.com/) - Movies / TV / Anime
 * [French Stream](https://fs27.lol/), [2](https://fsurl.top/) - Movies / TV / Anime / [Status](https://fstream.info/)
 * [⁠Purstream](https://purstream.wiki/) - Movies / TV / Anime
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Extensions](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)

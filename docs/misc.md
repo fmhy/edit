@@ -67,12 +67,16 @@
 
 * 🌐 **[⁠Delightful Libre Hosters](https://codeberg.org/jonatasbaldin/delightful-libre-hosters)** or [⁠Surge Indexes](https://cordoba.codeberg.page/surge/public-hosting.html) / [Source Code](https://codeberg.org/Cordoba/surge) - Indexes of FOSS Service Hosts
 * ⭐ **[Disroot](https://disroot.org/en/services)**
+* [⁠tchncs](https://tchncs.de/)
+* [⁠Ou0.cc](https://ou0.cc/)
+* [adminForge](https://adminforge.de/#services)
+* [Framasoft](https://degooglisons-internet.org/)
+* [Private.coffee](https://private.coffee/services.html)
 * [Hoffnung für die Zukunft](https://hoffnungfuerdiezukunft.net/), [2](https://evilasswebsite.com/)
 * [⁠Radical Servers](https://help.riseup.net/en/security/resources/radical-servers)
 * [canine.tools](https://canine.tools/services)
 * [4d2](https://4d2.org/)
 * [bloat.cat](https://bloat.cat/)
-* [⁠tchncs](https://tchncs.de/)
 * [⁠NoLog](https://nolog.cz/en/)
 * [⁠systemli](https://www.systemli.org/en/service/)
 * [⁠woodpecker](https://woodpeckersnest.space/)
@@ -82,7 +86,6 @@
 * [⁠Privacy Redirect](https://privacyredirect.com/)
 * [⁠Nadeko](https://nadeko.net/)
 * [⁠Meowing](https://meowing.de/)
-* [adminForge](https://adminforge.de/#services) 
 
 ***
 
@@ -358,7 +361,7 @@
 * [⁠EntertainMe](https://www.entertainme.fun/) - Sports Calendars / Schedules
 * [Sofascore](https://www.sofascore.com/) or [⁠FlashScore](https://www.flashscore.com/) - Sport Scores, Standing & Schedules
 * [⁠Sports Reference](https://www.sports-reference.com/), [⁠Real Sports](https://www.realapp.com/) or [Opta Analyst](https://theanalyst.com/) - Sports Stats / Scores / Analytics
-* [⁠HideScore](https://hidescore.com/) - Spoiler-Free Sports Scores / Highlights
+* [⁠HideScore](https://hidescore.com/) - Spoiler-Free Sports Highlights / Ratings / Schedule
 * [⁠spotrac](https://www.spotrac.com/) - Sports Financial Database / Contracts
 * [The Number Wall](https://thenumberwall.com/) - Jersey Number Database
 * [⁠PROGRID](https://www.progrid.org/) - NFL Calendar / Schedule Chart
@@ -472,7 +475,7 @@
 * ⭐ **[OpenStreetMap](https://www.openstreetmap.org/)** or [MapComplete](https://mapcomplete.org/) / [Source Code](https://source.mapcomplete.org/MapComplete/MapComplete/) - Open Community Maps
 * ⭐ **[StreetComplete](https://streetcomplete.app/)** - OpenStreetMap Surveyor App / Quests / [GitHub](https://github.com/streetcomplete/streetcomplete)
 * ⭐ **OpenStreetMap Tools** - [Resources](https://github.com/osmlab/awesome-openstreetmap) / [Features](https://github.com/deevroman/better-osm-org) / [Advanced Search](https://nominatim.openstreetmap.org/ui/search.html) / [Advanced Editor](https://level0.osmz.ru/) / [AI Editor](https://rapideditor.org/) / [⁠Opening Hours Validation](https://opening-hours.pages.dev/) / [Overpass API GUI](https://overpass-turbo.eu/)
-* [Waze](https://www.waze.com/) - Driving / Navigation Focused Map / [Editor](https://www.waze.com/en-US/editor)
+* [Waze](https://www.waze.com/) / [Editor](https://www.waze.com/en-US/editor) or [⁠Kite Maps](https://github.com/MatteoFX1/kite-maps) - Driving / Navigation Focused Maps
 * [GMaps WV](https://f-droid.org/packages/us.spotco.maps/) - Restricted Google Maps WebView Wrapper / [GitHub](https://github.com/woheller69/maps)
 * [CubeTrek](https://cubetrek.com/) - GPS Track Manager
 * [⁠GPS Visualizer](https://www.gpsvisualizer.com/) - Create Maps + Profiles from GPS Data
@@ -1445,15 +1448,12 @@
 * ⭐ **[⁠HeyTools](https://heytools.app/)** - Text / PDF / Image / Code
 * ⭐ **[PineTools](https://pinetools.com/)** - Text / Multimedia / Colors / Code
 * [⁠Jellykit](https://jellykit.site/) - Image / Text / Code / PDF
-* [⁠Ou0.cc](https://ou0.cc/) - Text / Social Media / Code / Multimedia
 * [GoOnlineTools](https://goonlinetools.com/) - Text / Encode-Decode / Code / Random / Image
 * [⁠99Tools](https://99tools.net/) - Text / Encode-Decode / Code / Random / Image
 * [⁠Edge Tools](https://edgetools.io/) - Image / Text / PDF / Code
-* [Framasoft](https://degooglisons-internet.org/) - Text / Collaboration
 * [10015.io](https://10015.io/) - Text / Image / Code / Colors
 * [⁠ClipZeal](https://clipzeal.com/) - Video / Audio / Image / GIF
 * [ToolBox](https://footrue.com/) - Image / Text / Code / PDF
-* [Private.coffee](https://private.coffee/services.html) - Text / Code
 * [RandomTools](https://randomtools.io/) - Social Media / Text / Image / Code
 * [delphitools](https://delphi.tools/) - Social Media / Text / Image
 * [OmniTools](https://omnitools.app/) - Social Media / Text / Image / Code

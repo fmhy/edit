@@ -328,7 +328,7 @@
 
 ## ▷ Game Assets
 
-* ↪️ **[Sound Effect Sites](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_sfx_.2F_loops)**
+* ↪️ **[Sound Effect Sites](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/audio#wiki_.25B7_sfx_.2F_samples)**
 * ⭐ **[Kenney](https://www.kenney.nl/)** - Free Game Assets
 * [Itch.io Assets](https://itch.io/game-assets/free) - Free Game Assets
 * [Dev Assets](https://devassets.com/) - Free Game Assets
