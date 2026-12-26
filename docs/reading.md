@@ -897,7 +897,7 @@
 * [84000](https://84000.co/) - Buddhism
 * [Encyclopedia Of Buddhism](https://archive.org/details/EdwardA.IronsEncyclopediaOfBuddhismEncyclopediaOfWorldReligions/) - Buddhist Encyclopedia
 * [Buddhism Dictionary](http://www.buddhism-dict.net/ddb/) - Buddhist Dictionary
-* [Sutta Central](https://suttacentral.net/) - Esoterica / Buddhism
+* [Sutta Central](https://suttacentral.net/) - Buddhist Scriptures
 * [Dhamma Talks](https://www.dhammatalks.org/) - Esoterica / Buddhism
 * [Sri Granth](https://www.srigranth.org/) - Guru Granth Sahib Translation
 * [SikhBookClub](https://sikhbookclub.com/) - Sikhism Book / Sign-Up

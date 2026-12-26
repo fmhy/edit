@@ -1496,6 +1496,7 @@
 * [CodinGame](https://www.codingame.com/) - Games to Practice Coding / Programming
 * [Advent of Code](https://adventofcode.com/) - Programming Puzzles
 * [Interview University](https://github.com/jwasham/coding-interview-university) - Software Engineer Study Guides
+* [⁠Technical Writing](https://developers.google.com/tech-writing) - Technical Writing Courses for Software Engineers
 * [System Design 101](https://github.com/ByteByteGoHq/system-design-101) or [system-design-primer](https://github.com/donnemartin/system-design-primer) - System Design Guides
 * [CLIG](https://clig.dev/) - CLI Design Guide / [Discord](https://discord.gg/EbAW5rUCkE)
 * [LearnToCloud](https://learntocloud.guide/) - Cloud Computing Guide
@@ -2031,4 +2032,4 @@
 * [WikiNearby](https://wikinearby.toolforge.org/) - Location Search
 * [⁠Cite Unseen](https://meta.wikimedia.org/wiki/Cite_Unseen) - Adds Reliability Symbols to Sources / Account Required
 * [EntiTree](https://www.entitree.com/) - WikiData Visualization Tool / [GitHub](https://github.com/codeledge/entitree)
-* [The ⁠Museum of All Things](https://may.as/moat/) / [GitHub](https://github.com/m4ym4y/museum-of-all-things) or [⁠The Endless Museum](https://theendlessmuseum.com/)- 3D Virtual Wikipedia Museums
+* [The ⁠Museum of All Things](https://may.as/moat/) / [GitHub](https://github.com/m4ym4y/museum-of-all-things), [⁠Wikilib](https://thewikilib.com/) or [⁠The Endless Museum](https://theendlessmuseum.com/) - 3D Virtual Wikipedia Museums / Libraries

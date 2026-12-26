@@ -724,6 +724,7 @@
 
 ## ▷ Streaming
 
+* ⭐ **[Screenscape](https://screenscape.me/)** - Movies / TV / Anime
 * ⭐ **[Kartoons](https://kartoons.to/home)** - Cartoons / [Discord](https://discord.com/invite/5fKH3TYVmE)
 * ⭐ **[PirateXPlay](https://piratexplay.cc/)** - Cartoons / Anime / [Mirrors](https://piratexplay.com/)
 * ⭐ **[ToonStream](https://toonstream.vip/)** - Cartoons / Anime / 1080p / [Telegram](https://telegram.me/toonstream)
@@ -745,7 +746,6 @@
 * [myflixbd](https://myflixbd.to/) - Movies / TV / Anime
 * [PRMovies](https://prmovies.exchange/) - Movies / TV / Anime
 * [UniqueStream](https://uniquestream.net/) - Movies / TV / Anime / 720p / [Discord](https://discord.gg/f2AMMdgbAq)
-* [Screenscape](https://screenscape.me/) - Movies / TV / Anime
 * [Movi](https://www.movi.pk/) - Movies / TV / Dub / 1080p
 * [1tamilyogi](https://1tamilyogi.ro/) - Movies / TV
 * [5movierulz](https://www.5movierulz.fitness/) - Movies / TV / Anime
@@ -762,7 +762,7 @@
 * [desitv](https://www.desitv.to/) - TV
 * [⁠All In One Live TV](https://allinonelivetv.pages.dev/) - Live TV
 * [crickmail](https://crickmail.pages.dev/channel-13) - Live Cricket
-* [Vega App](https://github.com/Zenda-Cross/vega-app) - Movies / TV / Android App
+* [Vega App](https://github.com/vega-org/vega-app) - Movies / TV / Anime / Android App / [Plugins](https://github.com/Zenda-Cross/vega-providers) / [Discord](https://discord.com/invite/cr42m6maWy)
 * [Indian IPTV App](https://github.com/kananinirav/Indian-IPTV-App) - IPTV Android App
 * [GPTRTV](https://gptrtv.site/) - Live TV / Android
 * [OnlineFMRadio](https://www.onlinefmradio.in/) - Radio
@@ -1131,6 +1131,7 @@
 * [Libreflix](https://libreflix.org) - Portuguese TV / Documentaries / 720p
 * [AnimeFire](https://animefire.one/) - Anime / Sub / 1080p
 * [redecanais](https://redecanais.af/) - Movies / TV / Anime
+* [Pomfy](https://pomfy.my/), [2](https://pomfy.stream/) - Movies / TV / Anime
 * [goyabu](https://goyabu.io/) - Anime / Sub
 * [NetMovies](https://www.netmovies.com.br) - Movies / TV / Requires Login
 * [Bombozila](https://bombozila.com) - Movies / TV / Requires Login
@@ -1436,6 +1437,7 @@
 * [MegaPeliculasRip](https://megapeliculasrip.me/) - Movies / Classics / TV / Animation / 1080p / Latino
 * [SeiresHD](https://seireshd.com/) - Movies / TV / Animation / 1080p / Latino
 * [Cine24h](https://cine24h.online/) - Movies / TV / Sub / Dub / 720p
+* [⁠Hackstore](https://hackstore.is/) - Movies / TV
 * [relampagomovies](https://relampagomovies.com/) - Movies / TV
 * [subtituladas.com](https://subtituladas.com/) - Movies / Sub / 720p
 * [Bajalo Gratis](https://bajalogratis.com/) - Movies / Latino

@@ -223,10 +223,13 @@
 ## ▷ Device Managers / Controllers
 
 * ⭐ **[scrcpy](https://github.com/Genymobile/scrcpy)** - Device Manager / Controller / [Mobile](https://github.com/zwc456baby/ScrcpyForAndroid) (unofficial) / [Subreddit](https://www.reddit.com/r/scrcpy)
-* ⭐ **[PlainApp](https://github.com/plainhub/plain-app)** - Device Manager / Controller
+* ⭐ **[PlainApp](https://plainapp.app/)** - Device Manager / Controller / [GitHub](https://github.com/plainhub/plain-app)
+* ⭐ **[Unified Remote](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks)** (search), [2](https://www.unifiedremote.com/) - Device Manager / Controller
 * [Aya](https://aya.liriliri.io/) - Device Manager / Controller
 * [ADB AppControl](https://adbappcontrol.com/en/) - Device Manager / Controller / [Setup Guide](https://rentry.co/adb101) / [Cheat Sheet](https://celenity.dev/posts/resources/adb/)
 * [WebADB](https://app.webadb.com/) - Device Manager / Controller
+* [⁠NectarLink](https://github.com/thtbee/nectarlink) - Device Manager / Controller
+* [KDE Connect](https://kdeconnect.kde.org/) - Device Manager / Controller
 * [Sefirah](https://github.com/shrimqy/Sefirah) - Device Manager / Controller
 * [⁠Linksy](https://linksy.diary.mg/) - Device Manager / Controller / Linux / [GitHub](https://github.com/LinkSy-mg/linksy-desktop)
 * [QtScrcpy](https://github.com/barry-ran/QtScrcpy) - Device Manager / Controller
@@ -455,7 +458,6 @@
 ## ▷ Android Utilities
 
 * ⭐ **[MacroDroid](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks)** (search) / [Subreddit](https://www.reddit.com/r/macrodroid/), [Tasker](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks) (search) or [Automate](https://llamalab.com/automate/) / [Subreddit](https://www.reddit.com/r/AutomateUser/) - Android Automation
-* ⭐ **[Unified Remote](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks)** (search), [2](https://www.unifiedremote.com/) or [KDE Connect](https://kdeconnect.kde.org/) - Phone / PC Controllers + Connectors
 * ⭐ **[Gadgetbridge](https://gadgetbridge.org/)** - Gadget Manager / [Supported Devices](https://gadgetbridge.org/gadgets/) / [Source Code](https://codeberg.org/Freeyourgadget/Gadgetbridge)
 * [FMHY Android](https://omeg4-dev.github.io/fmhy-android/) - FMHY Android App / [GitHub](https://github.com/omeg4-dev/fmhy-android)
 * [⁠Life Tool](https://play.google.com/store/apps/details?id=com.bryanf.tool), [Tooly](https://play.google.com/store/apps/details?id=com.yousx.thetoolsapp) or [fooView](https://play.google.com/store/apps/details?id=com.fooview.android.fooview) - Multi-Tool Apps
@@ -1065,7 +1067,7 @@
 * [FilmPlus](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks) (search) - Movies / TV / Requires BPlayer
 * [Syncler](https://syncler.net/) or [Syncler Beta](https://beta.syncler.net/) - Movies / TV / [Providers](https://www.reddit.com/r/providers4syncler/)
 * [Flixclusive](https://github.com/flixclusiveorg/Flixclusive) - Movies / TV / [Plugins](https://discord.com/invite/7yPSPveReu)
-* [Vega App](https://github.com/Zenda-Cross/vega-app) - Movies / TV
+* [Vega App](https://github.com/vega-org/vega-app) - Movies / TV / Anime / [Plugins](https://github.com/Zenda-Cross/vega-providers) / [Discord](https://discord.com/invite/cr42m6maWy)
 * [⁠Fly Stream](https://flystream.net/apps) - Movies / TV / Anime / [Discord](https://discord.gg/flystream)
 * [Nxsha](https://nxsha.app/) - Movies / TV
 * [Nexa App](https://nexa.mov/apps) - Movies / TV / Anime
@@ -1172,6 +1174,7 @@
 * [Santander](https://github.com/NSAntoine/Santander) or [Documents](https://apps.apple.com/app/documents-file-manager-docs/id364901807) - File Managers
 * [⁠WQ Files](https://github.com/kolbicz/WQFiles) - Data Manager + Cache Cleaner / iOS 15-27
 * [fGet](https://apps.apple.com/app/fget-file-manager-browser/id1582654012) - Download Manager
+* [Palladium](https://getpalladium.app/) / [GitHub](https://github.com/tfourj/Palladium), [YT-DLP](https://mcgaritydotme.notion.site/Using-yt-dlp-to-download-YouTube-content-on-an-iPad-16d0f4bcaf524d41a92a0d714d4bd100), [Wrath](https://github.com/DjangoCustard225/Wrath) or [⁠SW-DLT](https://github.com/net00-1/SW-DLT) - Video / Audio Downloaders
 * [⁠Sushitrain](https://github.com/pixelspark/sushitrain) - iOS + macOS File Sync / SyncThing
 * [Sia Storage](https://sia.storage) - Cloud Storage / 50GB / [GitHub](https://github.com/siafoundation)
 * [⁠Ente Locker](https://ente.com/locker) - Document File Storage
@@ -1207,7 +1210,6 @@
 * [RoutineHub](https://routinehub.co/) - Shortcuts
 * [Color Widgets](https://apps.apple.com/app/id1531594277) or [WidgetSmith](https://apps.apple.com/app/id1523682319) - iOS Widgets
 * [Wikipedia](https://apps.apple.com/app/wikipedia/id324715238) - Wikipedia App
-* [Palladium](https://getpalladium.app/) / [GitHub](https://github.com/tfourj/Palladium), [YT-DLP](https://mcgaritydotme.notion.site/Using-yt-dlp-to-download-YouTube-content-on-an-iPad-16d0f4bcaf524d41a92a0d714d4bd100) or [⁠SW-DLT](https://github.com/net00-1/SW-DLT) - Video Downloaders
 * [Keynote](https://apps.apple.com/app/id361285480) or [Google Slides](https://apps.apple.com/us/app/google-slides/id879478102) (online) - Make Presentations
 * [WiFi Map](https://apps.apple.com/app/wifi-map-esim-internet-finder/id548925969) - Public WiFi Maps
 * [⁠Particle](https://particle.news/) - News Aggregation App
@@ -1373,6 +1375,7 @@
 * [fnd](https://fnd.io/) - App Store Search
 * [Accretion](https://getaccretion.app/) - AltStore & SideStore App Search
 * [TrollStore-IPAs](https://github.com/Neoncat-OG/TrollStore-IPAs) - Tweaked Apps
+* [⁠MercuryRepo](https://mercuryrepo.dev/) - Tweaked Apps 
 * [Moe's App Hub](https://rentry.co/FMHYB64#moes-app) - Tweaked Apps
 * [CyPwn](https://ipa.cypwn.xyz/) - Tweaked Apps / [AltStore](https://ipa.cypwn.xyz/cypwn.json) / [Telegram](https://telegram.me/cypwngroup) / [Discord](https://discord.com/invite/UvHZz3HfN9)
 * [PlatinMods](https://platinmods.com/) - Tweaked Apps / Requires Sign-Up
@@ -1570,4 +1573,5 @@
 * [⁠nemu](https://apps.apple.com/ro/app/nemu-manga-reader/id6808391831) - Manga Reader / [Extensions](https://aidoku-community.github.io/sources/) / [GitHub](https://github.com/nemu-pm/nemu)
 * [ZETSU](https://apps.apple.com/app/id1510161371) - Manga Reader / [Discord](https://discord.com/invite/NzJtsSf7t3)
 * [⁠MangaPin](https://apps.apple.com/us/app/mangapin/id6466486279) - Manga Reader
+* [Tsuzuki](https://apps.apple.com/app/id6823711193) - Light Novel Reader / [TestFlight](https://testflight.apple.com/join/UY1zBs2J) / [Plugins](https://www.lnreader.app/plugins)
 * [Libby](https://apps.apple.com/app/id1076402606) - Digital Library Books / Extend Time via Offline or Airplane Mode

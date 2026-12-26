@@ -1114,6 +1114,7 @@
 * [⁠PokeDaisy](https://pokedaisy.com/) - Companion, QOL Features, and Wide Screen / Multi-Platform / Multi-System / [Discord](https://discord.com/invite/vcmyKZZV5q) / [GitLab](https://gitlab.com/pokedaisy/pokedaisy)
 * [Project Pokémon](https://projectpokemon.org/) - Pokémon Tools, Saves, etc.
 * [Pokémon Damage Calculator](https://www.kinglercalc.com/) - Full Series Damage Calculator
+* [⁠Matchup Planner](https://scottsthoughts.ca/) - Battle Calculator + Matchup Planner / Gen 1-5
 * [⁠Smogon](https://www.smogon.com/) - Competitive Pokémon Guides / [Discord](https://discord.gg/smogon)
 * [pret](https://github.com/orgs/pret/repositories) - Pokémon Disassembly / Decompilation Projects
 * [PKMDS](https://pkmds.app/) / [GitHub](https://github.com/codemonkey85/PKMDS-Blazor) or [PKHeX](https://github.com/kwsch/PKHeX) - Pokémon Save File Editors
@@ -1314,4 +1315,3 @@
 * [DBD Randomizer](https://dbd-rando.com/) - Character / Loadout Randomizer
 * [AllMyPerks](https://allmyperks.com/) - Perk Database / Map Layouts / Quizzes
 * [LucaServers](https://dbd.lucaservers.com/) - Skill Check Simulators
-* [DBDLeague](https://www.dbdleague.com/) - Competitive DBD / Esports Tournaments

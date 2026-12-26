@@ -1,1 +1,1 @@
-Note that Hagezi does have an Anti-Piracy Blocklist, but it is totally optional, and is [disabled by default](https://i.ibb.co/mrpsX6KK/image.png) / [2](https://i.imgur.com/EXTbohV.png) in all of their blocklist versions.
+By default, HaGeZi disables its anti-piracy blocklist across all of its main blocklists; it is strictly an optional service that users can add if they prefer. Check [this image](https://i.ibb.co/mrpsX6KK/image.png) / [2](https://i.imgur.com/EXTbohV.png) for more information.
