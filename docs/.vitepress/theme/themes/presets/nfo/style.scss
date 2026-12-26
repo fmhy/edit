@@ -9,7 +9,7 @@
    Source: https://int10h.org/oldschool-pc-fonts/ (CC BY-SA 4.0). */
 @font-face {
   font-family: 'PxPlus IBM VGA8';
-  src: url('./fonts/pxplus-ibm-vga8.woff2') format('woff2');
+  src: url('./pxplus-ibm-vga8.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -184,6 +184,13 @@ html[data-theme='nfo'] {
   --fmhy-note-icon-warning-hover: var(--nfo-strong) !important;
   --fmhy-new-badge-bg: var(--nfo-surface) !important;
   --fmhy-new-badge-text: var(--nfo-strong) !important;
+  --fmhy-scrollbar-thumb: var(--nfo-strong) !important;
+  --fmhy-scrollbar-thumb-hover: var(--nfo-text) !important;
+  --fmhy-scrollbar-radius: 0;
+  --fmhy-scrollbar-category-height: 4px;
+  --fmhy-scrollbar-category-border: 1px solid var(--nfo-strong);
+  --fmhy-scrollbar-category-radius: 0;
+  --fmhy-scrollbar-category-clip: border-box;
   --appearance-panel-accent-subtle: var(--nfo-surface) !important;
   --appearance-panel-surface: var(--nfo-bg) !important;
 
@@ -259,24 +266,48 @@ html[data-theme='nfo'] ::marker {
   color: var(--nfo-strong) !important;
 }
 
-/* Scrollbars */
-html[data-theme='nfo'] {
-  scrollbar-color: var(--nfo-hairline) var(--nfo-bg);
-  scrollbar-width: thin;
-}
-
-html[data-theme='nfo'] ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-  background: var(--nfo-bg);
-}
-
+/* Scrollbars: inherit global sizing/track, crisp solid-to-hollow thumbs for NFO */
 html[data-theme='nfo'] ::-webkit-scrollbar-thumb {
-  background: var(--nfo-hairline);
+  background: var(--nfo-strong);
+  border: 1px solid var(--nfo-strong);
+  border-radius: 0;
 }
 
 html[data-theme='nfo'] ::-webkit-scrollbar-thumb:hover {
-  background: var(--nfo-muted);
+  background: var(--nfo-text);
+  border-color: var(--nfo-strong);
+}
+
+html[data-theme='nfo'] ::-webkit-scrollbar-thumb:active {
+  background: transparent;
+  border: 1px solid var(--nfo-strong);
+}
+
+html[data-theme='nfo'] .VPLocalSearchBox *::-webkit-scrollbar {
+  height: 4px;
+}
+
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .category-filters::-webkit-scrollbar-thumb {
+  border: 1px solid var(--nfo-strong) !important;
+  border-radius: 0 !important;
+  background: var(--nfo-strong) !important;
+  background-clip: border-box !important;
+}
+
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .category-filters::-webkit-scrollbar-thumb:hover {
+  background: var(--nfo-text) !important;
+  border-color: var(--nfo-strong) !important;
+}
+
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .category-filters::-webkit-scrollbar-thumb:active {
+  background: transparent !important;
+  border: 1px solid var(--nfo-strong) !important;
 }
 
 /* ==========================================================================
@@ -284,19 +315,41 @@ html[data-theme='nfo'] ::-webkit-scrollbar-thumb:hover {
    ========================================================================== */
 
 html[data-theme='nfo'] .VPNav,
-html[data-theme='nfo'] .VPNavBar,
-html[data-theme='nfo'] .VPNavBar .content-body {
+html[data-theme='nfo'] .VPNavBar {
   background: var(--nfo-bg) !important;
   border-color: var(--nfo-hairline) !important;
 }
 
+html[data-theme='nfo'] .VPNavBar .content-body {
+  background: transparent !important;
+}
+
+html[data-theme='nfo'] .VPNavBar {
+  position: relative;
+  border-bottom: 0 !important;
+}
+
+html[data-theme='nfo'] .VPNavBar::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border-bottom: 3px double var(--nfo-strong);
+  pointer-events: none;
+  z-index: 0;
+}
+
 html[data-theme='nfo'] .VPNavBar .divider-line {
-  background: var(--nfo-hairline) !important;
+  display: none !important;
 }
 
 @media (min-width: 960px) {
   html[data-theme='nfo'] .VPSidebar {
     z-index: 20 !important;
+    top: var(--vp-nav-height) !important;
+    padding-top: 16px !important;
   }
 
   html[data-theme='nfo'] .VPNavBar.has-sidebar {
@@ -335,7 +388,7 @@ html[data-theme='nfo'] .VPNavBar .divider-line {
 
   html[data-theme='nfo'] .VPNavBar.has-sidebar .content-body {
     padding-right: 0 !important;
-    background: var(--nfo-bg) !important;
+    background: transparent !important;
   }
 
   html[data-theme='nfo'] .VPNavBar.has-sidebar .divider {
@@ -353,7 +406,7 @@ html[data-theme='nfo'] .VPNavBarTitle .title {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   background: transparent !important;
-  border-color: var(--nfo-hairline) !important;
+  border-bottom-color: transparent !important;
 }
 
 html[data-theme='nfo'] .VPNavBarTitle .title:hover {
@@ -364,6 +417,18 @@ html[data-theme='nfo'] .VPNavBarSearch .DocSearch-Button {
   background: var(--nfo-surface) !important;
   border: 1px solid var(--nfo-hairline) !important;
   color: var(--nfo-text) !important;
+}
+
+@media (max-width: 767px) {
+  html[data-theme='nfo'] .VPNavBarSearch .DocSearch-Button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    padding: 0 !important;
+  }
 }
 
 html[data-theme='nfo'] .VPNavBarSearch .DocSearch-Button .DocSearch-Button-Keys,
@@ -400,7 +465,10 @@ html[data-theme='nfo'] .VPNavBarMenuGroup .button {
   filter: grayscale(1);
 }
 
-html[data-theme='nfo'] .VPMenuLink .link {
+html[data-theme='nfo'] .VPMenuLink .link,
+html[data-theme='nfo'] .VPNavScreenMenuLink,
+html[data-theme='nfo'] .VPNavScreenMenuGroup .button,
+html[data-theme='nfo'] .VPNavScreenMenuGroupLink {
   filter: grayscale(1);
 }
 
@@ -1035,16 +1103,51 @@ html[data-theme='nfo'] .appearance-panel-divider {
 
 html[data-theme='nfo'] .color-picker-container button {
   border: 1px solid var(--nfo-hairline);
+  padding: 1px;
+  background: color-mix(in srgb, var(--nfo-hairline) 40%, var(--nfo-bg));
 }
 
 html[data-theme='nfo'] .color-picker-container button[aria-pressed='true'] {
   border-color: var(--nfo-strong);
+  background: var(--nfo-hairline);
   outline: 2px solid var(--nfo-strong);
   outline-offset: 2px;
 }
 
-html[data-theme='nfo'] .color-picker-container button span {
-  border: 1px solid var(--nfo-hairline);
+html[data-theme='nfo']
+  .color-picker-container
+  button
+  > span:not(.swatch-pixel-squircle) {
+  clip-path: polygon(
+    16% 0%,
+    84% 0%,
+    84% 5%,
+    90% 5%,
+    90% 10%,
+    95% 10%,
+    95% 16%,
+    100% 16%,
+    100% 84%,
+    95% 84%,
+    95% 90%,
+    90% 90%,
+    90% 95%,
+    84% 95%,
+    84% 100%,
+    16% 100%,
+    16% 95%,
+    10% 95%,
+    10% 90%,
+    5% 90%,
+    5% 84%,
+    0% 84%,
+    0% 16%,
+    5% 16%,
+    5% 10%,
+    10% 10%,
+    10% 5%,
+    16% 5%
+  );
 }
 
 /* Popovers, menus, tooltips */
@@ -1059,6 +1162,7 @@ html[data-theme='nfo'] .tooltip-card,
 html[data-theme='nfo'] .critical-popover-card {
   background: var(--nfo-bg) !important;
   border: 1px solid var(--nfo-strong) !important;
+  border-radius: 0 !important;
   color: var(--nfo-text) !important;
 }
 
@@ -1107,6 +1211,57 @@ html[data-theme='nfo'] .VPLocalSearchBox .search-input:focus-visible {
   color: var(--nfo-strong) !important;
 }
 
+@keyframes nfo-block-pulse {
+  0% {
+    content: '░';
+  }
+
+  16.66% {
+    content: '▒';
+  }
+
+  33.33% {
+    content: '▓';
+  }
+
+  50% {
+    content: '█';
+  }
+
+  66.66% {
+    content: '▓';
+  }
+
+  83.33% {
+    content: '▒';
+  }
+}
+
+html[data-theme='nfo'] .vp-search-spinner {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--nfo-strong);
+  font-family: var(--vp-font-family-mono);
+  font-size: 16px;
+  line-height: 1;
+}
+
+html[data-theme='nfo'] .vp-search-spinner::before {
+  content: '▓';
+  animation: nfo-block-pulse 0.72s steps(1, end) infinite !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme='nfo'] .vp-search-spinner::before {
+    animation: none !important;
+  }
+}
+
 html[data-theme='nfo'] .VPLocalSearchBox button {
   color: var(--nfo-text) !important;
 }
@@ -1140,10 +1295,10 @@ html[data-theme='nfo'] .VPLocalSearchBox .result * {
   filter: grayscale(1);
 }
 
-/* Default (unfocused) search matches — low specificity so active match overrides */
-:where(html[data-theme='nfo'] .VPLocalSearchBox .result mark) {
-  background: #3a3a3a;
-  color: #ffffff;
+/* Default (unfocused) search matches */
+html[data-theme='nfo'] .VPLocalSearchBox .result mark {
+  background: var(--vp-local-search-highlight-bg);
+  color: var(--vp-local-search-highlight-textcolor);
   padding: 0 2px;
 }
 
@@ -1223,8 +1378,8 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected a {
   text-decoration-color: var(--nfo-invert-muted);
 }
 
-/* Default match inside selected white card */
-:where(html[data-theme='nfo'] .VPLocalSearchBox .result.selected mark) {
+/* Default match inside selected card */
+html[data-theme='nfo'] .VPLocalSearchBox .result.selected mark {
   background: var(--nfo-invert-soft);
   color: var(--nfo-invert-text);
   border-bottom: 1px solid var(--nfo-invert-text);
@@ -1316,11 +1471,23 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected .excerpt-actions {
   color: var(--nfo-strong) !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected .excerpt-actions span,
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  .excerpt-actions
+  span:not([class*='i-']),
 html[data-theme='nfo'] .VPLocalSearchBox .result.selected .match-nav-button {
   background: var(--nfo-invert-text) !important;
   color: var(--nfo-strong) !important;
   border-color: var(--nfo-hairline) !important;
+}
+
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  .match-nav-button
+  :is(span, svg) {
+  color: inherit !important;
 }
 
 html[data-theme='nfo']

@@ -2821,7 +2821,7 @@ svg {
   overflow-x: auto;
   overflow-y: hidden;
   overscroll-behavior-x: contain;
-  padding: 0 4px 2px;
+  padding: 0 4px 6px;
   margin-top: -6px;
 }
 
@@ -2831,7 +2831,7 @@ svg {
   }
 
   .category-filters::-webkit-scrollbar {
-    height: 8px;
+    height: var(--fmhy-scrollbar-category-height, 8px);
   }
 
   .category-filters::-webkit-scrollbar-track {
@@ -2839,14 +2839,14 @@ svg {
   }
 
   .category-filters::-webkit-scrollbar-thumb {
-    border: 2px solid transparent;
-    border-radius: 999px;
+    border: var(--fmhy-scrollbar-category-border, 2px solid transparent);
+    border-radius: var(--fmhy-scrollbar-category-radius, 999px);
     background-color: var(--fmhy-scrollbar-thumb);
-    background-clip: content-box;
+    background-clip: var(--fmhy-scrollbar-category-clip, content-box);
   }
 
   .category-filters::-webkit-scrollbar-thumb:hover {
-    background-color: var(--vp-c-text-3);
+    background-color: var(--fmhy-scrollbar-thumb-hover, var(--vp-c-text-3));
   }
 }
 

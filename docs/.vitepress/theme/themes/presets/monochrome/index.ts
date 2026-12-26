@@ -1,8 +1,15 @@
-import type { Theme } from '../types'
+import type { Theme } from '../../types'
+import heroLogoUwuUrl from './hero-logo-uwu.svg'
+import heroLogoUrl from './hero-logo.svg'
+
+import './style.scss'
 
 export const monochromeTheme: Theme = {
   displayName: 'Monochrome',
-  preview: '#808080',
+  branding: {
+    heroImage: heroLogoUrl,
+    heroUwuImage: heroLogoUwuUrl
+  },
   modes: {
     light: {
       brand: {
@@ -71,7 +78,7 @@ export const monochromeTheme: Theme = {
         heroNameColor: '#000000',
         heroNameBackground: '#FFFFFF',
         heroImageBackground:
-          'linear-gradient(135deg, #E0E0E0 0%, #FFFFFF 100%)',
+          'radial-gradient(circle, rgba(0, 0, 0, 0.58) 0%, rgba(0, 0, 0, 0.28) 46%, transparent 74%)',
         heroImageFilter: 'blur(44px)'
       }
     },
@@ -142,9 +149,11 @@ export const monochromeTheme: Theme = {
         heroNameColor: '#FFFFFF',
         heroNameBackground: '#000000',
         heroImageBackground:
-          'linear-gradient(135deg, #1A1A1A 0%, #000000 100%)',
+          'radial-gradient(circle, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.24) 46%, transparent 74%)',
         heroImageFilter: 'blur(44px)'
       }
     }
   }
 }
+
+export default monochromeTheme

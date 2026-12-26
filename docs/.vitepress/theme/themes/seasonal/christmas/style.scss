@@ -1,0 +1,166 @@
+html[data-theme='christmas'] {
+  &:not(.dark) {
+    --vp-c-brand-1: #b91c1c;
+    --vp-c-brand-2: #991b1b;
+    --vp-c-brand-3: #15803d;
+    --vp-c-brand-soft: #fee2e2;
+    --vp-c-bg: #f8fafc;
+    --vp-c-bg-alt: #eef2f5;
+    --vp-c-bg-elv: rgba(255, 255, 255, 0.85);
+    --vp-c-text-1: #1e293b;
+    --vp-c-text-2: #334155;
+    --vp-c-text-3: #64748b;
+    --vp-c-divider: #d5e2db;
+    --vp-c-border: #b8ccc1;
+    --vp-c-gutter: #dde6e1;
+    --fmhy-scrollbar-thumb: #dc2626;
+    --fmhy-scrollbar-thumb-hover: #b91c1c;
+    --christmas-stripe-light: #dce1e7;
+    --christmas-stripe-light-hover: #e5e7eb;
+    --vp-button-brand-bg: #15803d;
+    --vp-button-brand-border: #166534;
+    --vp-button-brand-text: #ffffff;
+    --vp-home-hero-name-color: transparent;
+    --vp-home-hero-name-background: -webkit-linear-gradient(
+      120deg,
+      #b91c1c 30%,
+      #15803d
+    );
+    --vp-home-hero-image-background-image: linear-gradient(
+      -45deg,
+      #dc2626 50%,
+      #16a34a 50%
+    );
+  }
+
+  &.dark {
+    --vp-c-brand-1: #4ade80;
+    --vp-c-brand-2: #22c55e;
+    --vp-c-brand-3: #ef4444;
+    --vp-c-brand-soft: #14532d;
+    --vp-c-bg: #161a18;
+    --vp-c-bg-alt: #121514;
+    --vp-c-bg-elv: rgba(24, 28, 26, 0.85);
+    --vp-c-divider: #27362e;
+    --vp-c-border: #384f43;
+    --vp-c-gutter: #1d2822;
+    --vp-button-brand-bg: #15803d;
+    --vp-button-brand-border: #16a34a;
+    --vp-button-brand-text: #ffffff;
+    --vp-home-hero-name-background: -webkit-linear-gradient(
+      120deg,
+      #fca5a5 25%,
+      #f8fafc 55%,
+      #4ade80 90%
+    );
+    --vp-home-hero-image-background-image: linear-gradient(
+      -45deg,
+      #dc2626 50%,
+      #16a34a 50%
+    );
+    --fmhy-scrollbar-thumb: #dc2626;
+    --fmhy-scrollbar-thumb-hover: #ef4444;
+    --christmas-stripe-light: #f8fafc;
+    --christmas-stripe-light-hover: #ffffff;
+  }
+
+  /* Beat global html.dark.amoled (0,2,1) so Gecko keeps crimson on AMOLED */
+  &.dark.amoled {
+    --fmhy-scrollbar-thumb: #dc2626;
+    --fmhy-scrollbar-thumb-hover: #ef4444;
+  }
+
+  /* Native 4px horizontal category bar (no hidden border/clip jump on hover) */
+  --fmhy-scrollbar-category-height: 4px;
+  --fmhy-scrollbar-category-border: 0;
+  --fmhy-scrollbar-category-radius: 999px;
+  --fmhy-scrollbar-category-clip: border-box;
+
+  /* Target only the real scroll containers (avoid wildcard * repaint cost on mobile) */
+  .VPLocalSearchBox .results::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .VPLocalSearchBox .category-filters::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  @media (pointer: coarse) {
+    .VPLocalSearchBox .results::-webkit-scrollbar {
+      width: 4px;
+    }
+  }
+
+  /* Candy-cane thumb: uses background-image so background-clip is never reset */
+  ::-webkit-scrollbar-thumb,
+  .VPLocalSearchBox .category-filters::-webkit-scrollbar-thumb {
+    border-radius: var(--fmhy-scrollbar-radius, 999px);
+    background-color: #dc2626;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      var(--christmas-stripe-light) 0px,
+      var(--christmas-stripe-light) 6px,
+      #dc2626 6px,
+      #dc2626 12px
+    );
+  }
+
+  ::-webkit-scrollbar-thumb:hover,
+  .VPLocalSearchBox .category-filters::-webkit-scrollbar-thumb:hover {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      var(--christmas-stripe-light-hover) 0px,
+      var(--christmas-stripe-light-hover) 6px,
+      #ef4444 6px,
+      #ef4444 12px
+    );
+  }
+
+  ::-webkit-scrollbar-thumb:active,
+  .VPLocalSearchBox .category-filters::-webkit-scrollbar-thumb:active {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      #dc2626 0px,
+      #dc2626 6px,
+      var(--christmas-stripe-light) 6px,
+      var(--christmas-stripe-light) 12px
+    );
+  }
+
+  /* Mini candy-cane active marker on the "On this page" outline */
+  .VPDocAsideOutline .outline-marker {
+    background-color: #dc2626;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      var(--christmas-stripe-light) 0px,
+      var(--christmas-stripe-light) 3px,
+      #dc2626 3px,
+      #dc2626 6px
+    );
+  }
+
+  /* Christmas-star gold loading bar at the top of the viewport */
+  &:not(.dark) #nprogress {
+    & .bar {
+      background: linear-gradient(90deg, #b45309 0%, #d97706 55%, #f59e0b 100%);
+    }
+
+    & .peg {
+      box-shadow:
+        0 0 8px #d97706,
+        0 0 4px #f59e0b;
+    }
+  }
+
+  &.dark #nprogress {
+    & .bar {
+      background: linear-gradient(90deg, #f59e0b 0%, #fde047 65%, #fef9c3 100%);
+    }
+
+    & .peg {
+      box-shadow:
+        0 0 10px #fbbf24,
+        0 0 6px #fde047;
+    }
+  }
+}

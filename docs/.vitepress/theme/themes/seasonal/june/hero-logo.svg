@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Generous filter bounds (-60% to 220%) prevent blur clipping at stdDeviation 25 / 40 -->
+    <filter id="june-glow-primary" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+    <filter id="june-glow-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="40" />
+    </filter>
+
+    <!-- Vivid rainbow glow matching the vertical order of the stripes -->
+    <linearGradient id="june-rainbow-glow" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FF3B5C" />
+      <stop offset="20%" stop-color="#FF8A00" />
+      <stop offset="40%" stop-color="#FFD600" />
+      <stop offset="60%" stop-color="#22C55E" />
+      <stop offset="80%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#9333EA" />
+    </linearGradient>
+
+    <clipPath id="june-triangle-clip">
+      <polygon points="146,98 146,414 420,256" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer soft rainbow ambient halo -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="url(#june-rainbow-glow)"
+    opacity="0.6"
+    filter="url(#june-glow-soft)"
+    transform="translate(-4, 4)"
+  />
+
+  <!-- Primary vivid rainbow glow shifted slightly for depth -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="url(#june-rainbow-glow)"
+    opacity="0.9"
+    filter="url(#june-glow-primary)"
+    transform="translate(-10, 8)"
+  />
+
+  <!-- 12 pastel rainbow horizontal stripes clipped to the play triangle -->
+  <g clip-path="url(#june-triangle-clip)">
+    <rect x="146" y="98" width="274" height="27.2" fill="#FF9AA2" />
+    <rect x="146" y="124.33" width="274" height="27.2" fill="#FFB08A" />
+    <rect x="146" y="150.67" width="274" height="27.2" fill="#FFCC88" />
+    <rect x="146" y="177" width="274" height="27.2" fill="#FFE699" />
+    <rect x="146" y="203.33" width="274" height="27.2" fill="#F4F79E" />
+    <rect x="146" y="229.67" width="274" height="27.2" fill="#C7F5AD" />
+    <rect x="146" y="256" width="274" height="27.2" fill="#9EF0C8" />
+    <rect x="146" y="282.33" width="274" height="27.2" fill="#8FE7DF" />
+    <rect x="146" y="308.67" width="274" height="27.2" fill="#93C5FD" />
+    <rect x="146" y="335" width="274" height="27.2" fill="#A5B4FC" />
+    <rect x="146" y="361.33" width="274" height="27.2" fill="#C4B5FD" />
+    <rect x="146" y="387.67" width="274" height="26.5" fill="#E9A8F2" />
+  </g>
+</svg>

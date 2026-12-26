@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <filter id="mono-shadow-tight" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="20" />
+    </filter>
+    <filter id="mono-shadow-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="34" />
+    </filter>
+  </defs>
+
+  <!-- Soft outer neutral shadow (no color glow) -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="#000000"
+    opacity="0.22"
+    filter="url(#mono-shadow-soft)"
+    transform="translate(-6, 6)"
+  />
+
+  <!-- Tighter directional shadow shifted left-down -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="#000000"
+    opacity="0.48"
+    filter="url(#mono-shadow-tight)"
+    transform="translate(-14, 12)"
+  />
+
+  <!-- Smooth white play triangle -->
+  <polygon points="146,98 146,414 420,256" fill="#FFFFFF" />
+</svg>

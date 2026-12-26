@@ -1,11 +1,18 @@
 <script setup lang="ts">
 import { getScrollOffset, useRoute } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
-import { nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import {
+  computed,
+  defineAsyncComponent,
+  nextTick,
+  onMounted,
+  onUnmounted,
+  ref,
+  watch
+} from 'vue'
 import Announcement from './components/Announcement.vue'
 import Base64Dialog from './components/Base64Dialog.vue'
 import CriticalDialog from './components/CriticalDialog.vue'
-import NfoBanner from './components/NfoBanner.vue'
 import Sidebar from './components/SidebarCard.vue'
 import {
   dismissCritical,
@@ -14,11 +21,18 @@ import {
 import { getCriticalNote } from './composables/criticalRegistry'
 import { useSearchFromQuery } from './composables/searchFromQuery'
 import { useSearchPrefetch } from './composables/searchPrefetch'
+import { useTheme } from './themes/themeHandler'
 
 useSearchFromQuery()
 useSearchPrefetch()
 
 const { Layout } = DefaultTheme
+const { themeName } = useTheme()
+const NfoBanner = defineAsyncComponent(
+  () => import('./themes/presets/nfo/NfoBanner.vue')
+)
+const mounted = ref(false)
+const isNfoTheme = computed(() => mounted.value && themeName.value === 'nfo')
 const showBase64Dialog = ref(false)
 const formattedUrl = ref('')
 const showCriticalDialog = ref(false)
@@ -164,8 +178,7 @@ const correctInitialHashScroll = async () => {
   if (!window.location.hash) return
 
   const navigation = performance.getEntriesByType('navigation')[0] as
-    | PerformanceNavigationTiming
-    | undefined
+    PerformanceNavigationTiming | undefined
   if (navigation?.type === 'back_forward') return
 
   const previousScrollRestoration = history.scrollRestoration
@@ -284,6 +297,7 @@ watch(
 )
 
 onMounted(() => {
+  mounted.value = true
   window.addEventListener('click', handleClick, { capture: true })
   window.addEventListener('auxclick', handleAuxClick, { capture: true })
   window.addEventListener('mousedown', handleMiddleMouseDown, {
@@ -315,7 +329,7 @@ onUnmounted(() => {
       <Sidebar />
     </template>
     <template #home-hero-before>
-      <NfoBanner />
+      <NfoBanner v-if="isNfoTheme" />
     </template>
     <template #home-hero-info-before>
       <Announcement />

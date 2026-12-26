@@ -1,8 +1,19 @@
-import type { Theme } from '../types'
+import type { Theme } from '../../types'
+import heroLogoUwuUrl from './hero-logo-uwu.svg'
+import heroLogoUrl from './hero-logo.svg'
+import navLogoUrl from './nav-logo.svg'
 
 export const halloweenTheme: Theme = {
   displayName: 'Halloween',
-  preview: 'linear-gradient(135deg, #EA580C 0%, #7C3AED 100%)',
+  branding: {
+    navLogo: navLogoUrl,
+    favicon: navLogoUrl,
+    faviconType: 'image/svg+xml',
+    appleIcon: navLogoUrl,
+    themeColor: '#EA580C',
+    heroImage: heroLogoUrl,
+    heroUwuImage: heroLogoUwuUrl
+  },
   modes: {
     light: {
       brand: {
@@ -150,3 +161,5 @@ export const halloweenTheme: Theme = {
     }
   }
 }
+
+export default halloweenTheme

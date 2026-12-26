@@ -14,12 +14,10 @@
  *  limitations under the License.
  */
 
-import type { Theme } from '../types'
+import type { Theme } from '../../types'
 
 export const catppuccinTheme: Theme = {
   displayName: 'Catppuccin',
-  preview:
-    'https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/logos/exports/1544x1544_circle.png',
   modes: {
     light: {
       brand: {
@@ -161,3 +159,5 @@ export const catppuccinTheme: Theme = {
     }
   }
 }
+
+export default catppuccinTheme
