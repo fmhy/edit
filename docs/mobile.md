@@ -1065,7 +1065,7 @@
 * [FilmPlus](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android#wiki_.25B7_modded_apks) (search) - Movies / TV / Requires BPlayer
 * [Syncler](https://syncler.net/) or [Syncler Beta](https://beta.syncler.net/) - Movies / TV / [Providers](https://www.reddit.com/r/providers4syncler/)
 * [Flixclusive](https://github.com/flixclusiveorg/Flixclusive) - Movies / TV / [Plugins](https://discord.com/invite/7yPSPveReu)
-* [Vega App](https://github.com/Zenda-Cross/vega-app) - Movies / TV
+* [Vega App](https://play.google.com/store/apps/details?id=vega.app) - Movies / TV / [GitHub](https://github.com/Zenda-Cross/vega-app) / [Plugins](https://github.com/Zenda-Cross/vega-providers)
 * [⁠Fly Stream](https://flystream.net/apps) - Movies / TV / Anime / [Discord](https://discord.gg/flystream)
 * [Nxsha](https://nxsha.app/) - Movies / TV
 * [Nexa App](https://nexa.mov/apps) - Movies / TV / Anime
