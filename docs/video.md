@@ -817,6 +817,7 @@
 * [⁠FlyStream](https://flystream.net/apps) - Streaming App / Windows, macOS, Linux / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)
 * [⁠Atlas](https://atlas.hls.lol/) - Streaming App / Windows
 * [⁠Vega-Desktop](https://github.com/vega-org/vega-desktop) - Streaming App / Windows, macOS, Linux / [Plugins](https://github.com/Zenda-Cross/vega-providers)
+* [Vega Web](https://web.vega-app.in/) - Streaming App / Web / [GitHub](https://github.com/vega-org/vega-desktop) / [Plugins](https://github.com/Zenda-Cross/vega-providers)
 * [Nexa App](https://nexa.mov/apps) - Streaming App / Windows, macOS, Linux
 * [⁠WatchWave](https://watchwave.pro/) - Streaming App / Download in Top Right / Windows
 * [⁠AIOStreams](https://aiostreams.org/) - Streaming App / Debrid or Usenet Required / Windows, macOS, Linux / [GitHub](https://github.com/Viren070/AIOStreams)
