@@ -88,6 +88,7 @@
 * [Movi47](https://movi47.site/) - 4K / Dual Audio
 * [Screenscape](https://screenscape.me/) - 1080p / Dual Audio / External Subs / [Telegram](https://t.me/ScreenScapee)
 * [Youplex](https://youplex.site/) - 1080p / Dual Audio / [Discord](https://discord.com/invite/5eWu9Vz6tQ)
+* [Eden](https://noeden.lol/) - 4K / Dual Audio / External Subs / Ad-Toggle
 
 ***
 
