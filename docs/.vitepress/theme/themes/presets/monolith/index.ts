@@ -1,11 +1,11 @@
 import type { Theme } from '../../types'
 import heroLogoUwuUrl from './hero-logo-uwu.svg'
-
-import './style.scss'
+import heroLogoUrl from './hero-logo.svg'
 
 export const monolithTheme: Theme = {
   displayName: 'Monolith',
   branding: {
+    heroImage: heroLogoUrl,
     heroUwuImage: heroLogoUwuUrl
   },
   fonts: {

@@ -27,6 +27,12 @@ import Post from './PostLayout.vue'
 import { useThemeHandler } from './themes/themeHandler'
 
 import './style.scss'
+import './themes/presets/monochrome/style.scss'
+import './themes/presets/monolith/style.scss'
+import './themes/presets/nfo/style.scss'
+import './themes/seasonal/june/style.scss'
+import './themes/seasonal/halloween/style.scss'
+import './themes/seasonal/christmas/style.scss'
 import 'virtual:uno.css'
 
 import FloatingVue from 'floating-vue'

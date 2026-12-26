@@ -1,7 +1,3 @@
-@use './themes/seasonal/june/style.scss' as june;
-@use './themes/seasonal/halloween/style.scss' as halloween;
-@use './themes/seasonal/christmas/style.scss' as christmas;
-
 html {
   scrollbar-gutter: stable;
 }
@@ -14,12 +10,16 @@ html {
   --fmhy-note-icon-hover: theme('colors.swarm.600');
   --fmhy-note-icon-warning: theme('colors.carnation.500');
   --fmhy-note-icon-warning-hover: theme('colors.carnation.600');
-  --fmhy-c-accent-subtle: color-mix(in srgb,
-      var(--vp-c-brand-1) 7%,
-      var(--vp-c-bg));
-  --fmhy-c-accent-muted: color-mix(in srgb,
-      var(--vp-c-brand-1) 13%,
-      var(--vp-c-bg));
+  --fmhy-c-accent-subtle: color-mix(
+    in srgb,
+    var(--vp-c-brand-1) 7%,
+    var(--vp-c-bg)
+  );
+  --fmhy-c-accent-muted: color-mix(
+    in srgb,
+    var(--vp-c-brand-1) 13%,
+    var(--vp-c-bg)
+  );
 
   /* Colors: Brand */
   --vp-c-brand-1: theme('colors.swarm.500');
@@ -66,13 +66,17 @@ html {
   --vp-custom-block-danger-text: theme('colors.carnation.800');
   --vp-custom-block-danger-text-deep: theme('colors.carnation.900');
   /* Currently focused search highlight */
-  --vp-focus-highlight-bg: color-mix(in srgb,
-      var(--vp-c-brand-soft) 87%,
-      black);
+  --vp-focus-highlight-bg: color-mix(
+    in srgb,
+    var(--vp-c-brand-soft) 87%,
+    black
+  );
   /* Scroll-to-match highlight */
-  --vp-scroll-match-bg: color-mix(in srgb,
-      var(--vp-c-brand-soft) 46%,
-      transparent);
+  --vp-scroll-match-bg: color-mix(
+    in srgb,
+    var(--vp-c-brand-soft) 46%,
+    transparent
+  );
   /* Selection */
   --vp-c-selection-bg: theme('colors.swarm.200');
   --fmhy-scrollbar-thumb: var(--vp-c-text-3);
@@ -122,9 +126,11 @@ html {
   --vp-custom-block-danger-text: theme('colors.carnation.200');
   --vp-custom-block-danger-text-deep: theme('colors.carnation.200');
   /* Currently focused search highlight */
-  --vp-focus-highlight-bg: color-mix(in srgb,
-      var(--vp-c-brand-soft) 87%,
-      white);
+  --vp-focus-highlight-bg: color-mix(
+    in srgb,
+    var(--vp-c-brand-soft) 87%,
+    white
+  );
   /* Scroll-to-match highlight */
   --vp-scroll-match-bg: color-mix(in srgb, var(--vp-c-brand-soft) 38%, black);
   /* Selection */
@@ -141,21 +147,27 @@ html.dark.amoled {
 
 @supports (color: color-mix(in srgb, black, transparent)) {
   :root {
-    --fmhy-scrollbar-thumb: color-mix(in srgb,
-        var(--vp-c-text-1) 24%,
-        transparent);
+    --fmhy-scrollbar-thumb: color-mix(
+      in srgb,
+      var(--vp-c-text-1) 24%,
+      transparent
+    );
   }
 
   .dark {
-    --fmhy-scrollbar-thumb: color-mix(in srgb,
-        var(--vp-c-text-1) 22%,
-        transparent);
+    --fmhy-scrollbar-thumb: color-mix(
+      in srgb,
+      var(--vp-c-text-1) 22%,
+      transparent
+    );
   }
 
   html.dark.amoled {
-    --fmhy-scrollbar-thumb: color-mix(in srgb,
-        var(--vp-c-text-1) 18%,
-        transparent);
+    --fmhy-scrollbar-thumb: color-mix(
+      in srgb,
+      var(--vp-c-text-1) 18%,
+      transparent
+    );
   }
 }
 
@@ -250,22 +262,26 @@ html[data-hero-pending='true'] .VPHero .image-src {
   text-decoration-style: solid;
 }
 
-html:not([data-theme='monolith']) .vp-doc .custom-block :not(pre)>code {
+html:not([data-theme='monolith']) .vp-doc .custom-block :not(pre) > code {
   color: inherit;
   background-color: color-mix(in srgb, currentColor 16%, transparent);
 }
 
 ::selection {
-  background-color: color-mix(in srgb,
-      var(--vp-c-selection-bg) 42%,
-      transparent);
+  background-color: color-mix(
+    in srgb,
+    var(--vp-c-selection-bg) 42%,
+    transparent
+  );
 }
 
 .VPHero .name .clip::selection {
   -webkit-text-fill-color: var(--vp-c-text-1);
-  background-color: color-mix(in srgb,
-      var(--vp-c-selection-bg) 48%,
-      transparent);
+  background-color: color-mix(
+    in srgb,
+    var(--vp-c-selection-bg) 48%,
+    transparent
+  );
 }
 
 .VPFooter a {
@@ -282,7 +298,7 @@ html:not([data-theme='monolith']) .vp-doc .custom-block :not(pre)>code {
   }
 }
 
-.VPSidebarItem.is-link>.item>.link {
+.VPSidebarItem.is-link > .item > .link {
   margin-inline: -8px;
   padding-inline: 8px;
   border-radius: 6px;
@@ -291,16 +307,16 @@ html:not([data-theme='monolith']) .vp-doc .custom-block :not(pre)>code {
     color 0.2s;
 }
 
-.VPSidebarItem.is-link>.item>.link:hover {
+.VPSidebarItem.is-link > .item > .link:hover {
   background: var(--fmhy-c-accent-subtle);
 }
 
-.VPSidebarItem.is-active>.item>.link,
-.VPSidebarItem.is-active>.item>.link:hover {
+.VPSidebarItem.is-active > .item > .link,
+.VPSidebarItem.is-active > .item > .link:hover {
   background: var(--fmhy-c-accent-muted);
 }
 
-#VPSidebarNav>.group:last-of-type>.VPSidebarItem.level-0 {
+#VPSidebarNav > .group:last-of-type > .VPSidebarItem.level-0 {
   padding-bottom: 0;
 }
 
@@ -361,13 +377,17 @@ html:not([data-theme='monolith']) .vp-doc .custom-block :not(pre)>code {
 */
 :root {
   --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: -webkit-linear-gradient(120deg,
-      #c4b5fd 30%,
-      #7bc5e4);
+  --vp-home-hero-name-background: -webkit-linear-gradient(
+    120deg,
+    #c4b5fd 30%,
+    #7bc5e4
+  );
 
-  --vp-home-hero-image-background-image: linear-gradient(-45deg,
-      #c4b5fd 50%,
-      #47caff 50%);
+  --vp-home-hero-image-background-image: linear-gradient(
+    -45deg,
+    #c4b5fd 50%,
+    #47caff 50%
+  );
   --vp-home-hero-image-filter: blur(44px);
 }
 
@@ -482,7 +502,7 @@ html.dark.amoled .VPHero .image-bg {
   position: absolute;
 }
 
-#VPContent strong>a {
+#VPContent strong > a {
   font-weight: bold;
 }
 
@@ -680,7 +700,7 @@ html.dark.amoled .VPHero .image-bg {
   display: none;
 }
 
-.VPMenu .VPMenuLink>.link {
+.VPMenu .VPMenuLink > .link {
   border-radius: 6px;
   transition:
     background-color 0.2s ease,
@@ -699,7 +719,6 @@ html.dark.amoled .VPHero .image-bg {
 }
 
 @media (max-width: 1279px) {
-
   .VPNavScreenAppearance,
   .VPNavBarExtra .item.appearance {
     display: block !important;
@@ -713,8 +732,8 @@ html.dark.amoled .VPHero .image-bg {
     padding: 4px !important;
   }
 
-  .VPNavScreenAppearance>.text,
-  .VPNavBarExtra .item.appearance>.label {
+  .VPNavScreenAppearance > .text,
+  .VPNavBarExtra .item.appearance > .label {
     display: none;
   }
 
@@ -735,7 +754,7 @@ html.dark.amoled .VPHero .image-bg {
     padding: 6px;
   }
 
-  .VPNavBarExtra .VPMenu>.group {
+  .VPNavBarExtra .VPMenu > .group {
     margin-inline: -6px;
     padding-inline: 6px;
   }

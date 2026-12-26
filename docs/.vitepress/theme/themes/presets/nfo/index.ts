@@ -1,7 +1,5 @@
 import type { Theme } from '../../types'
 
-import './style.scss'
-
 const nfoFont = "'PxPlus IBM VGA8', 'Lucida Console', 'Courier New', monospace"
 
 export const nfoTheme: Theme = {

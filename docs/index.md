@@ -121,10 +121,9 @@ features:
 <script setup>
 import { withBase } from 'vitepress'
 import { onMounted, onUnmounted, watch } from 'vue'
-import { isSeasonalTheme } from './.vitepress/theme/themes/registry'
 import { useTheme } from './.vitepress/theme/themes/themeHandler'
 
-const { themeName, branding } = useTheme()
+const { themeName, branding, themeReady } = useTheme()
 
 const defaultHeroSrc = withBase('/fmhy-logo.svg')
 const defaultUwuSrc = withBase('/logo-uwu.svg')
@@ -140,7 +139,7 @@ let heroSwapToken = 0
 
 const syncHeroImages = () => {
   if (typeof document === 'undefined') return
-  if (isSeasonalTheme(themeName.value) && !branding.value) return
+  if (!themeReady.value) return
 
   let isUwu = false
   try {
@@ -227,7 +226,7 @@ onMounted(() => {
   heroImage?.addEventListener('click', handleClick)
 })
 
-watch([themeName, branding], () => {
+watch([themeName, branding, themeReady], () => {
   syncHeroImages()
 })
 

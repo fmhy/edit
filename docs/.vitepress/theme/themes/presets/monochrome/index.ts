@@ -2,8 +2,6 @@ import type { Theme } from '../../types'
 import heroLogoUwuUrl from './hero-logo-uwu.svg'
 import heroLogoUrl from './hero-logo.svg'
 
-import './style.scss'
-
 export const monochromeTheme: Theme = {
   displayName: 'Monochrome',
   branding: {

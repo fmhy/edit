@@ -287,19 +287,25 @@ html[data-theme='nfo'] .VPLocalSearchBox *::-webkit-scrollbar {
   height: 4px;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .category-filters::-webkit-scrollbar-thumb {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .category-filters::-webkit-scrollbar-thumb {
   border: 1px solid var(--nfo-strong) !important;
   border-radius: 0 !important;
   background: var(--nfo-strong) !important;
   background-clip: border-box !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .category-filters::-webkit-scrollbar-thumb:hover {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .category-filters::-webkit-scrollbar-thumb:hover {
   background: var(--nfo-text) !important;
   border-color: var(--nfo-strong) !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .category-filters::-webkit-scrollbar-thumb:active {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .category-filters::-webkit-scrollbar-thumb:active {
   background: transparent !important;
   border: 1px solid var(--nfo-strong) !important;
 }
@@ -321,6 +327,11 @@ html[data-theme='nfo'] .VPNavBar .content-body {
 html[data-theme='nfo'] .VPNavBar {
   position: relative;
   border-bottom: 0 !important;
+}
+
+html[data-theme='nfo'] .VPNavBar .wrapper {
+  position: relative;
+  z-index: 1;
 }
 
 html[data-theme='nfo'] .VPNavBar::after {
@@ -354,12 +365,12 @@ html[data-theme='nfo'] .VPNavBar .divider-line {
     padding: 0 32px !important;
   }
 
-  html[data-theme='nfo'] .VPNavBar.has-sidebar .wrapper>.container {
+  html[data-theme='nfo'] .VPNavBar.has-sidebar .wrapper > .container {
     margin: 0 auto !important;
     max-width: calc(var(--vp-layout-max-width) - 64px) !important;
   }
 
-  html[data-theme='nfo'] .VPNavBar.has-sidebar .container>.title {
+  html[data-theme='nfo'] .VPNavBar.has-sidebar .container > .title {
     position: static !important;
     top: auto !important;
     left: auto !important;
@@ -499,12 +510,12 @@ html[data-theme='nfo'] .VPSidebarItem .text {
   filter: grayscale(1);
 }
 
-html[data-theme='nfo'] .VPSidebarItem.is-link>.item>.link:hover,
-html[data-theme='nfo'] .VPSidebarItem.is-link>.item>.link:hover .text,
-html[data-theme='nfo'] .VPSidebarItem.is-active>.item>.link,
-html[data-theme='nfo'] .VPSidebarItem.is-active>.item>.link .text,
-html[data-theme='nfo'] .VPSidebarItem.is-active>.item>.link:hover,
-html[data-theme='nfo'] .VPSidebarItem.is-active>.item>.link:hover .text {
+html[data-theme='nfo'] .VPSidebarItem.is-link > .item > .link:hover,
+html[data-theme='nfo'] .VPSidebarItem.is-link > .item > .link:hover .text,
+html[data-theme='nfo'] .VPSidebarItem.is-active > .item > .link,
+html[data-theme='nfo'] .VPSidebarItem.is-active > .item > .link .text,
+html[data-theme='nfo'] .VPSidebarItem.is-active > .item > .link:hover,
+html[data-theme='nfo'] .VPSidebarItem.is-active > .item > .link:hover .text {
   background: var(--nfo-strong) !important;
   color: var(--nfo-invert-text) !important;
 }
@@ -564,7 +575,6 @@ html[data-theme='nfo'] .VPDoc .content-container {
 }
 
 @media (min-width: 1440px) {
-
   html[data-theme='nfo'] .VPDoc .content-container::before,
   html[data-theme='nfo'] .VPDoc .content-container::after {
     content: '';
@@ -572,9 +582,9 @@ html[data-theme='nfo'] .VPDoc .content-container {
     top: 0;
     bottom: 0;
     width: 64px;
-    background-image: url('#{$nfo-pillar-capital-svg}'),
-    url('#{$nfo-pillar-plinth-svg}'),
-    url('#{$nfo-pillar-shaft-svg}');
+    background-image:
+      url('#{$nfo-pillar-capital-svg}'), url('#{$nfo-pillar-plinth-svg}'),
+      url('#{$nfo-pillar-shaft-svg}');
     background-position:
       center top,
       center bottom,
@@ -605,7 +615,6 @@ html[data-theme='nfo'] .VPHome {
 }
 
 @media (min-width: 1200px) {
-
   html[data-theme='nfo'] .VPHome .VPHero .container,
   html[data-theme='nfo'] .VPHome .VPFeatures .container {
     max-width: 920px !important;
@@ -618,9 +627,9 @@ html[data-theme='nfo'] .VPHome {
     top: 24px;
     bottom: 32px;
     width: 64px;
-    background-image: url('#{$nfo-pillar-capital-svg}'),
-    url('#{$nfo-pillar-plinth-svg}'),
-    url('#{$nfo-pillar-shaft-svg}');
+    background-image:
+      url('#{$nfo-pillar-capital-svg}'), url('#{$nfo-pillar-plinth-svg}'),
+      url('#{$nfo-pillar-shaft-svg}');
     background-position:
       center top,
       center bottom,
@@ -829,12 +838,15 @@ html[data-theme='nfo'] .vp-doc hr {
   margin: 14px 0;
   border: 0;
   background-color: transparent;
-  background-image: url('#{$nfo-hr-faith-vine}'),
-  linear-gradient(to bottom,
-    transparent 7px,
-    #444444 7px,
-    #444444 9px,
-    transparent 9px);
+  background-image:
+    url('#{$nfo-hr-faith-vine}'),
+    linear-gradient(
+      to bottom,
+      transparent 7px,
+      #444444 7px,
+      #444444 9px,
+      transparent 9px
+    );
   background-repeat: no-repeat, no-repeat;
   background-position:
     center center,
@@ -846,7 +858,7 @@ html[data-theme='nfo'] .vp-doc hr {
   filter: invert(var(--nfo-art-invert));
 }
 
-html[data-theme='nfo'] .vp-doc hr+hr {
+html[data-theme='nfo'] .vp-doc hr + hr {
   display: none !important;
 }
 
@@ -943,25 +955,29 @@ html[data-theme='nfo'] .vp-block code {
   color: var(--nfo-text) !important;
 }
 
-html[data-theme='nfo'] .vp-doc :not(pre)>code {
+html[data-theme='nfo'] .vp-doc :not(pre) > code {
   border: 1px solid var(--nfo-hairline) !important;
   background: var(--nfo-surface) !important;
   color: var(--nfo-strong) !important;
   padding: 1px 6px !important;
 }
 
-html[data-theme='nfo'] .vp-doc [class*='language-']>button.copy {
+html[data-theme='nfo'] .vp-doc [class*='language-'] > button.copy {
   border-color: var(--nfo-hairline) !important;
   background-color: var(--nfo-surface) !important;
 }
 
-html[data-theme='nfo'] .vp-doc [class*='language-']>button.copy:hover,
-html[data-theme='nfo'] .vp-doc [class*='language-']>button.copy.copied {
+html[data-theme='nfo'] .vp-doc [class*='language-'] > button.copy:hover,
+html[data-theme='nfo'] .vp-doc [class*='language-'] > button.copy.copied {
   background-color: var(--nfo-strong) !important;
   color: var(--nfo-invert-text) !important;
 }
 
-html[data-theme='nfo'] .vp-doc [class*='language-'] .has-focused-lines .line:not(.has-focus) {
+html[data-theme='nfo']
+  .vp-doc
+  [class*='language-']
+  .has-focused-lines
+  .line:not(.has-focus) {
   filter: none !important;
   opacity: 0.45 !important;
 }
@@ -1042,7 +1058,7 @@ html[data-theme='nfo'] .VPHome .VPHero .main {
   filter: grayscale(1);
 }
 
-html[data-theme='nfo'] .VPHome .VPHero .main>*:first-child {
+html[data-theme='nfo'] .VPHome .VPHero .main > *:first-child {
   margin-top: 0 !important;
 }
 
@@ -1284,8 +1300,10 @@ html[data-theme='nfo'] .switch .thumb {
 html[data-theme='nfo'] .switch.enabled,
 html[data-theme='nfo'] .switch[aria-checked='true'] {
   background-color: var(--nfo-bg) !important;
-  background-image: repeating-conic-gradient(var(--nfo-hairline) 0% 25%,
-      var(--nfo-bg) 0% 50%) !important;
+  background-image: repeating-conic-gradient(
+    var(--nfo-hairline) 0% 25%,
+    var(--nfo-bg) 0% 50%
+  ) !important;
   background-size: 4px 4px !important;
   border: 1px solid var(--nfo-strong) !important;
 }
@@ -1330,41 +1348,48 @@ html[data-theme='nfo'] .color-picker-container button[aria-pressed='true'] {
   outline-offset: 2px;
 }
 
-html[data-theme='nfo'] .color-picker-container button>span:not(.swatch-pixel-squircle) {
-  clip-path: polygon(16% 0%,
-      84% 0%,
-      84% 5%,
-      90% 5%,
-      90% 10%,
-      95% 10%,
-      95% 16%,
-      100% 16%,
-      100% 84%,
-      95% 84%,
-      95% 90%,
-      90% 90%,
-      90% 95%,
-      84% 95%,
-      84% 100%,
-      16% 100%,
-      16% 95%,
-      10% 95%,
-      10% 90%,
-      5% 90%,
-      5% 84%,
-      0% 84%,
-      0% 16%,
-      5% 16%,
-      5% 10%,
-      10% 10%,
-      10% 5%,
-      16% 5%);
+html[data-theme='nfo']
+  .color-picker-container
+  button
+  > span:not(.swatch-pixel-squircle) {
+  clip-path: polygon(
+    16% 0%,
+    84% 0%,
+    84% 5%,
+    90% 5%,
+    90% 10%,
+    95% 10%,
+    95% 16%,
+    100% 16%,
+    100% 84%,
+    95% 84%,
+    95% 90%,
+    90% 90%,
+    90% 95%,
+    84% 95%,
+    84% 100%,
+    16% 100%,
+    16% 95%,
+    10% 95%,
+    10% 90%,
+    5% 90%,
+    5% 84%,
+    0% 84%,
+    0% 16%,
+    5% 16%,
+    5% 10%,
+    10% 10%,
+    10% 5%,
+    16% 5%
+  );
 }
 
 /* Popovers, menus, tooltips */
 html[data-theme='nfo'] .v-popper--theme-tooltip .v-popper__inner,
 html[data-theme='nfo'] .v-popper--theme-theme-selector .v-popper__inner,
-html[data-theme='nfo'] .v-popper--theme-tooltip.new-badge-popper .v-popper__inner,
+html[data-theme='nfo']
+  .v-popper--theme-tooltip.new-badge-popper
+  .v-popper__inner,
 html[data-theme='nfo'] .VPMenu,
 html[data-theme='nfo'] .VPLocalNavOutlineDropdown .items,
 html[data-theme='nfo'] .tooltip-card,
@@ -1381,8 +1406,8 @@ html[data-theme='nfo'] .v-popper--theme-theme-selector .v-popper__inner {
   --appearance-panel-surface: var(--nfo-bg);
 }
 
-html[data-theme='nfo'] .VPMenu .VPMenuLink>.link:hover,
-html[data-theme='nfo'] .VPMenu .VPMenuLink>.link.active,
+html[data-theme='nfo'] .VPMenu .VPMenuLink > .link:hover,
+html[data-theme='nfo'] .VPMenu .VPMenuLink > .link.active,
 html[data-theme='nfo'] .VPLocalNavOutlineDropdown .outline-link:hover,
 html[data-theme='nfo'] .VPLocalNavOutlineDropdown .outline-link.active {
   background: var(--nfo-strong) !important;
@@ -1517,13 +1542,18 @@ html[data-theme='nfo'] .VPLocalSearchBox .result mark {
 }
 
 /* Currently cycled/active match inside unselected card */
-html[data-theme='nfo'] .VPLocalSearchBox .result :is(mark.active,
-  mark.current,
-  mark.focused,
-  mark.scroll-match,
-  mark.match-active,
-  mark[data-active='true'],
-  mark[aria-current='true']) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result
+  :is(
+    mark.active,
+    mark.current,
+    mark.focused,
+    mark.scroll-match,
+    mark.match-active,
+    mark[data-active='true'],
+    mark[aria-current='true']
+  ) {
   background: var(--nfo-strong) !important;
   color: var(--nfo-invert-text) !important;
   outline: 1px solid var(--nfo-strong);
@@ -1562,11 +1592,17 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected {
   color: var(--nfo-invert-text) !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected :is(.titles, .title-icon, .title, .text, .excerpt, li, p, a) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  :is(.titles, .title-icon, .title, .text, .excerpt, li, p, a) {
   color: var(--nfo-invert-text) !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected span:not(.new-badge):not(.VPBadge):not(.excerpt-actions *) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  span:not(.new-badge):not(.VPBadge):not(.excerpt-actions *) {
   color: var(--nfo-invert-text) !important;
 }
 
@@ -1590,13 +1626,18 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected mark {
 }
 
 /* Currently cycled/active match inside selected card */
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected :is(mark.active,
-  mark.current,
-  mark.focused,
-  mark.scroll-match,
-  mark.match-active,
-  mark[data-active='true'],
-  mark[aria-current='true']) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  :is(
+    mark.active,
+    mark.current,
+    mark.focused,
+    mark.scroll-match,
+    mark.match-active,
+    mark[data-active='true'],
+    mark[aria-current='true']
+  ) {
   background: var(--nfo-invert-text) !important;
   color: var(--nfo-strong) !important;
   border-bottom: 0;
@@ -1611,8 +1652,16 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected a:focus-visible {
   padding: 0 3px;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected a:hover :not(.new-badge):not(.VPBadge),
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected a:focus-visible :not(.new-badge):not(.VPBadge) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  a:hover
+  :not(.new-badge):not(.VPBadge),
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  a:focus-visible
+  :not(.new-badge):not(.VPBadge) {
   background: transparent !important;
   color: var(--nfo-strong) !important;
   border-color: transparent !important;
@@ -1662,7 +1711,13 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected .excerpt-actions {
 }
 
 /* Text counter (1/2) only — never overwrite masked icon spans */
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected .excerpt-actions> :is(span, div):not(.match-nav-button):not([class*='i-']):not([class*='vpi-']) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  .excerpt-actions
+  > :is(span, div):not(.match-nav-button):not([class*='i-']):not(
+    [class*='vpi-']
+  ) {
   background-color: transparent !important;
   color: var(--nfo-strong) !important;
 }
@@ -1677,7 +1732,10 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected .match-nav-button {
 }
 
 /* Ensure chevron/arrow icons stay visible for mask icons, stroke SVGs, fill SVGs, and text */
-html[data-theme='nfo'] .VPLocalSearchBox .match-nav-button :is([class*='i-'], [class*='vpi-']) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .match-nav-button
+  :is([class*='i-'], [class*='vpi-']) {
   background-color: currentColor !important;
   opacity: 1 !important;
 }
@@ -1687,16 +1745,27 @@ html[data-theme='nfo'] .VPLocalSearchBox .match-nav-button svg {
   opacity: 1 !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .match-nav-button svg [stroke]:not([stroke='none']) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .match-nav-button
+  svg
+  [stroke]:not([stroke='none']) {
   stroke: currentColor !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .match-nav-button svg [fill]:not([fill='none']) {
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .match-nav-button
+  svg
+  [fill]:not([fill='none']) {
   fill: currentColor !important;
 }
 
 html[data-theme='nfo'] .VPLocalSearchBox .match-nav-button:hover,
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected .match-nav-button:hover,
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  .match-nav-button:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .try-fuzzy-btn:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .suggestion-btn:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .show-more-btn:hover,

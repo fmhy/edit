@@ -32,6 +32,7 @@ export class ThemeHandler {
     theme: null
   })
   private amoledEnabled = ref(false)
+  private themeReady = ref(false)
   private themeCache = new Map<string, Theme>()
   private prefersDarkMql: MediaQueryList | null = null
   private initialized = false
@@ -97,6 +98,7 @@ export class ThemeHandler {
     this.state.value.currentTheme = id
     this.state.value.theme = theme
     this.applyTheme()
+    this.themeReady.value = true
   }
 
   public async initializeTheme() {
@@ -133,7 +135,11 @@ export class ThemeHandler {
     this.prefersDarkMql = window.matchMedia('(prefers-color-scheme: dark)')
     this.prefersDarkMql.addEventListener('change', this.handleSystemThemeChange)
 
-    await this.activateTheme(effectiveTheme)
+    try {
+      await this.activateTheme(effectiveTheme)
+    } finally {
+      this.themeReady.value = true
+    }
   }
 
   public applyTheme() {
@@ -436,6 +442,10 @@ export class ThemeHandler {
     return this.amoledEnabled
   }
 
+  public getThemeReadyRef() {
+    return this.themeReady
+  }
+
   public getState() {
     return this.state
   }
@@ -465,6 +475,7 @@ export function useTheme() {
     themeName: computed(() => state.value.currentTheme),
     branding: computed(() => state.value.theme?.branding ?? null),
     amoledEnabled: handler.getAmoledEnabledRef(),
+    themeReady: handler.getThemeReadyRef(),
     setTheme: (themeName: string) => handler.setTheme(themeName),
     setAppearance: (mode: DisplayMode, amoled: boolean) =>
       handler.setAppearance(mode, amoled)
