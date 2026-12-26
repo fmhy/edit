@@ -184,22 +184,15 @@ export default defineConfig({
             var baseTheme = localStorage.getItem('vitepress-theme-name') || 'color-swarm';
             if (isSeasonal(baseTheme)) baseTheme = 'color-swarm';
 
-            var unlocked = localStorage.getItem('vitepress-seasonal-unlocked') === 'true';
             var savedSeasonal = localStorage.getItem('vitepress-seasonal-theme');
             if (savedSeasonal && !isSeasonal(savedSeasonal)) savedSeasonal = null;
             var dismissed = localStorage.getItem('vitepress-seasonal-dismissed');
 
             var themeName = baseTheme;
-            if (activeSeason) {
-              if (dismissed !== activeSeason.key) {
-                themeName = activeSeason.id;
-              } else if (unlocked && savedSeasonal) {
-                themeName = savedSeasonal;
-              } else if (savedSeasonal === activeSeason.id) {
-                themeName = savedSeasonal;
-              }
-            } else if (unlocked && savedSeasonal) {
+            if (savedSeasonal) {
               themeName = savedSeasonal;
+            } else if (activeSeason && dismissed !== activeSeason.key) {
+              themeName = activeSeason.id;
             }
 
             if (mode === 'dark') {
