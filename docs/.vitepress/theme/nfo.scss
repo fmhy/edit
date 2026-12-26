@@ -20,20 +20,20 @@
 /* 1-bit pixel SVG data URIs (zero literal spaces, %23-escaped colors,
    integer 2px pixel grids; automatically inverted in .light via filter). */
 
-/* Empress/Pantheon Pillar Capital (64x56: solid bg mask + stepped cornice + scroll volutes + keystone) */
+/* Pantheon Pillar Capital (64x56: solid bg mask + stepped cornice + scroll volutes + keystone) */
 $nfo-pillar-capital-svg: "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='56'%20viewBox='0%200%2064%2056'%20shape-rendering='crispEdges'%3E%3Crect%20width='64'%20height='56'%20fill='%23000000'/%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='2'%20y='2'%20width='60'%20height='2'/%3E%3Crect%20x='6'%20y='6'%20width='52'%20height='2'/%3E%3Crect%20x='4'%20y='12'%20width='14'%20height='2'/%3E%3Crect%20x='4'%20y='14'%20width='2'%20height='12'/%3E%3Crect%20x='16'%20y='14'%20width='2'%20height='10'/%3E%3Crect%20x='6'%20y='24'%20width='10'%20height='2'/%3E%3Crect%20x='8'%20y='18'%20width='6'%20height='2'/%3E%3Crect%20x='8'%20y='20'%20width='2'%20height='4'/%3E%3Crect%20x='10'%20y='22'%20width='4'%20height='2'/%3E%3Crect%20x='46'%20y='12'%20width='14'%20height='2'/%3E%3Crect%20x='58'%20y='14'%20width='2'%20height='12'/%3E%3Crect%20x='46'%20y='14'%20width='2'%20height='10'/%3E%3Crect%20x='48'%20y='24'%20width='10'%20height='2'/%3E%3Crect%20x='50'%20y='18'%20width='6'%20height='2'/%3E%3Crect%20x='54'%20y='20'%20width='2'%20height='4'/%3E%3Crect%20x='50'%20y='22'%20width='4'%20height='2'/%3E%3Crect%20x='30'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='28'%20y='14'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='14'%20width='2'%20height='2'/%3E%3Crect%20x='26'%20y='16'%20width='2'%20height='4'/%3E%3Crect%20x='36'%20y='16'%20width='2'%20height='4'/%3E%3Crect%20x='28'%20y='20'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='20'%20width='2'%20height='2'/%3E%3Crect%20x='30'%20y='22'%20width='4'%20height='2'/%3E%3Crect%20x='14'%20y='32'%20width='36'%20height='2'/%3E%3Crect%20x='10'%20y='44'%20width='44'%20height='2'/%3E%3Crect%20x='12'%20y='50'%20width='40'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%238c8c8c'%3E%3Crect%20x='4'%20y='4'%20width='56'%20height='2'/%3E%3Crect%20x='8'%20y='8'%20width='48'%20height='2'/%3E%3Crect%20x='20'%20y='12'%20width='2'%20height='20'/%3E%3Crect%20x='42'%20y='12'%20width='2'%20height='20'/%3E%3Crect%20x='16'%20y='34'%20width='32'%20height='2'/%3E%3Crect%20x='18'%20y='36'%20width='4'%20height='8'/%3E%3Crect%20x='26'%20y='36'%20width='4'%20height='8'/%3E%3Crect%20x='34'%20y='36'%20width='4'%20height='8'/%3E%3Crect%20x='42'%20y='36'%20width='4'%20height='8'/%3E%3Crect%20x='12'%20y='46'%20width='40'%20height='4'/%3E%3Crect%20x='14'%20y='52'%20width='36'%20height='4'/%3E%3C/g%3E%3Cg%20fill='%23484848'%3E%3Crect%20x='8'%20y='14'%20width='8'%20height='4'/%3E%3Crect%20x='48'%20y='14'%20width='8'%20height='4'/%3E%3Crect%20x='30'%20y='16'%20width='4'%20height='4'/%3E%3Crect%20x='22'%20y='36'%20width='4'%20height='8'/%3E%3Crect%20x='30'%20y='36'%20width='4'%20height='8'/%3E%3Crect%20x='38'%20y='36'%20width='4'%20height='8'/%3E%3C/g%3E%3C/svg%3E";
 
-/* Empress/Pantheon Carved Runic + Vine Pillar Shaft (64x96 seamless vertical tile) */
+/* Pantheon Carved Runic + Vine Pillar Shaft (64x96 seamless vertical tile) */
 $nfo-pillar-shaft-svg: "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='96'%20viewBox='0%200%2064%2096'%20shape-rendering='crispEdges'%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='12'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='50'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='30'%20y='6'%20width='4'%20height='2'/%3E%3Crect%20x='28'%20y='8'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='8'%20width='2'%20height='2'/%3E%3Crect%20x='26'%20y='10'%20width='2'%20height='4'/%3E%3Crect%20x='36'%20y='10'%20width='2'%20height='4'/%3E%3Crect%20x='28'%20y='14'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='14'%20width='2'%20height='2'/%3E%3Crect%20x='30'%20y='16'%20width='4'%20height='2'/%3E%3Crect%20x='28'%20y='18'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='18'%20width='2'%20height='2'/%3E%3Crect%20x='26'%20y='20'%20width='2'%20height='4'/%3E%3Crect%20x='36'%20y='20'%20width='2'%20height='4'/%3E%3Crect%20x='31'%20y='38'%20width='2'%20height='20'/%3E%3Crect%20x='25'%20y='40'%20width='2'%20height='4'/%3E%3Crect%20x='37'%20y='40'%20width='2'%20height='4'/%3E%3Crect%20x='27'%20y='44'%20width='2'%20height='2'/%3E%3Crect%20x='35'%20y='44'%20width='2'%20height='2'/%3E%3Crect%20x='29'%20y='46'%20width='2'%20height='2'/%3E%3Crect%20x='33'%20y='46'%20width='2'%20height='2'/%3E%3Crect%20x='26'%20y='70'%20width='2'%20height='20'/%3E%3Crect%20x='36'%20y='70'%20width='2'%20height='20'/%3E%3Crect%20x='28'%20y='74'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='74'%20width='2'%20height='2'/%3E%3Crect%20x='30'%20y='76'%20width='4'%20height='4'/%3E%3Crect%20x='28'%20y='80'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='80'%20width='2'%20height='2'/%3E%3Crect%20x='28'%20y='84'%20width='2'%20height='2'/%3E%3Crect%20x='34'%20y='84'%20width='2'%20height='2'/%3E%3Crect%20x='4'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='2'%20y='14'%20width='4'%20height='2'/%3E%3Crect%20x='56'%20y='36'%20width='4'%20height='2'/%3E%3Crect%20x='58'%20y='38'%20width='4'%20height='2'/%3E%3Crect%20x='4'%20y='60'%20width='4'%20height='2'/%3E%3Crect%20x='2'%20y='62'%20width='4'%20height='2'/%3E%3Crect%20x='56'%20y='82'%20width='4'%20height='2'/%3E%3Crect%20x='58'%20y='84'%20width='4'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%238c8c8c'%3E%3Crect%20x='14'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='48'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='8'%20y='0'%20width='2'%20height='10'/%3E%3Crect%20x='6'%20y='10'%20width='4'%20height='2'/%3E%3Crect%20x='8'%20y='16'%20width='4'%20height='6'/%3E%3Crect%20x='10'%20y='22'%20width='2'%20height='10'/%3E%3Crect%20x='54'%20y='0'%20width='2'%20height='16'/%3E%3Crect%20x='52'%20y='16'%20width='4'%20height='12'/%3E%3Crect%20x='54'%20y='28'%20width='4'%20height='8'/%3E%3Crect%20x='54'%20y='40'%20width='4'%20height='10'/%3E%3Crect%20x='52'%20y='50'%20width='2'%20height='18'/%3E%3Crect%20x='10'%20y='38'%20width='2'%20height='16'/%3E%3Crect%20x='8'%20y='54'%20width='4'%20height='6'/%3E%3Crect%20x='6'%20y='64'%20width='4'%20height='6'/%3E%3Crect%20x='8'%20y='70'%20width='4'%20height='26'/%3E%3Crect%20x='54'%20y='68'%20width='4'%20height='14'/%3E%3Crect%20x='54'%20y='86'%20width='2'%20height='10'/%3E%3C/g%3E%3Cg%20fill='%23484848'%3E%3Crect%20x='18'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='22'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='40'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='44'%20y='0'%20width='2'%20height='96'/%3E%3Crect%20x='16'%20y='30'%20width='32'%20height='2'/%3E%3Crect%20x='16'%20y='62'%20width='32'%20height='2'/%3E%3Crect%20x='16'%20y='94'%20width='32'%20height='2'/%3E%3Crect%20x='6'%20y='2'%20width='2'%20height='4'/%3E%3Crect%20x='4'%20y='16'%20width='4'%20height='2'/%3E%3Crect%20x='56'%20y='10'%20width='4'%20height='2'/%3E%3Crect%20x='58'%20y='12'%20width='2'%20height='2'/%3E%3Crect%20x='56'%20y='42'%20width='4'%20height='2'/%3E%3Crect%20x='6'%20y='48'%20width='4'%20height='2'/%3E%3Crect%20x='4'%20y='64'%20width='2'%20height='2'/%3E%3Crect%20x='58'%20y='74'%20width='4'%20height='2'/%3E%3Crect%20x='56'%20y='88'%20width='2'%20height='2'/%3E%3C/g%3E%3C/svg%3E";
 
-/* Empress/Pantheon Pillar Plinth Base (64x32: solid bg mask + torus + stepped pedestal) */
+/* Pantheon Pillar Plinth Base (64x32: solid bg mask + torus + stepped pedestal) */
 $nfo-pillar-plinth-svg: "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='32'%20viewBox='0%200%2064%2032'%20shape-rendering='crispEdges'%3E%3Crect%20width='64'%20height='32'%20fill='%23000000'/%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='10'%20y='2'%20width='44'%20height='2'/%3E%3Crect%20x='6'%20y='10'%20width='52'%20height='2'/%3E%3Crect%20x='2'%20y='20'%20width='60'%20height='2'/%3E%3Crect%20x='2'%20y='28'%20width='60'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%238c8c8c'%3E%3Crect%20x='12'%20y='0'%20width='40'%20height='2'/%3E%3Crect%20x='8'%20y='4'%20width='48'%20height='4'/%3E%3Crect%20x='6'%20y='12'%20width='52'%20height='6'/%3E%3Crect%20x='4'%20y='22'%20width='56'%20height='6'/%3E%3C/g%3E%3Cg%20fill='%23484848'%3E%3Crect%20x='10'%20y='8'%20width='44'%20height='2'/%3E%3Crect%20x='6'%20y='18'%20width='52'%20height='2'/%3E%3Crect%20x='18'%20y='14'%20width='4'%20height='4'/%3E%3Crect%20x='30'%20y='14'%20width='4'%20height='4'/%3E%3Crect%20x='42'%20y='14'%20width='4'%20height='4'/%3E%3Crect%20x='12'%20y='24'%20width='6'%20height='4'/%3E%3Crect%20x='28'%20y='24'%20width='8'%20height='4'/%3E%3Crect%20x='46'%20y='24'%20width='6'%20height='4'/%3E%3C/g%3E%3C/svg%3E";
 
 /* TAPDAT-style checkered dither tile (8x8 repeating) */
 $nfo-checker-svg: "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='8'%20height='8'%20viewBox='0%200%208%208'%20shape-rendering='crispEdges'%3E%3Cg%20fill='%238c8c8c'%3E%3Crect%20x='0'%20y='0'%20width='2'%20height='2'/%3E%3Crect%20x='4'%20y='0'%20width='2'%20height='2'/%3E%3Crect%20x='2'%20y='2'%20width='2'%20height='2'/%3E%3Crect%20x='6'%20y='2'%20width='2'%20height='2'/%3E%3Crect%20x='0'%20y='4'%20width='2'%20height='2'/%3E%3Crect%20x='4'%20y='4'%20width='2'%20height='2'/%3E%3Crect%20x='2'%20y='6'%20width='2'%20height='2'/%3E%3Crect%20x='6'%20y='6'%20width='2'%20height='2'/%3E%3C/g%3E%3C/svg%3E";
 
-/* Paradox-style sweeping pixel wave ornament (224x20 centered crest) */
-$nfo-wave-svg: "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='224'%20height='20'%20viewBox='0%200%20224%2020'%20shape-rendering='crispEdges'%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='108'%20y='2'%20width='12'%20height='2'/%3E%3Crect%20x='104'%20y='4'%20width='10'%20height='2'/%3E%3Crect%20x='122'%20y='4'%20width='4'%20height='2'/%3E%3Crect%20x='98'%20y='6'%20width='14'%20height='2'/%3E%3Crect%20x='90'%20y='8'%20width='18'%20height='2'/%3E%3Crect%20x='76'%20y='10'%20width='28'%20height='2'/%3E%3Crect%20x='54'%20y='12'%20width='44'%20height='2'/%3E%3Crect%20x='114'%20y='12'%20width='42'%20height='2'/%3E%3Crect%20x='34'%20y='14'%20width='38'%20height='2'/%3E%3Crect%20x='128'%20y='14'%20width='52'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%238c8c8c'%3E%3Crect%20x='102'%20y='2'%20width='6'%20height='2'/%3E%3Crect%20x='120'%20y='2'%20width='6'%20height='2'/%3E%3Crect%20x='96'%20y='4'%20width='8'%20height='2'/%3E%3Crect%20x='114'%20y='4'%20width='8'%20height='2'/%3E%3Crect%20x='88'%20y='6'%20width='10'%20height='2'/%3E%3Crect%20x='112'%20y='6'%20width='10'%20height='2'/%3E%3Crect%20x='74'%20y='8'%20width='16'%20height='2'/%3E%3Crect%20x='108'%20y='8'%20width='8'%20height='2'/%3E%3Crect%20x='56'%20y='10'%20width='20'%20height='2'/%3E%3Crect%20x='104'%20y='10'%20width='14'%20height='2'/%3E%3Crect%20x='36'%20y='12'%20width='18'%20height='2'/%3E%3Crect%20x='98'%20y='12'%20width='16'%20height='2'/%3E%3Crect%20x='156'%20y='12'%20width='24'%20height='2'/%3E%3Crect%20x='18'%20y='14'%20width='16'%20height='2'/%3E%3Crect%20x='72'%20y='14'%20width='56'%20height='2'/%3E%3Crect%20x='180'%20y='14'%20width='22'%20height='2'/%3E%3Crect%20x='42'%20y='16'%20width='46'%20height='2'/%3E%3Crect%20x='140'%20y='16'%20width='48'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%23484848'%3E%3Crect%20x='8'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='16'%20y='12'%20width='8'%20height='2'/%3E%3Crect%20x='28'%20y='12'%20width='6'%20height='2'/%3E%3Crect%20x='184'%20y='12'%20width='8'%20height='2'/%3E%3Crect%20x='198'%20y='12'%20width='6'%20height='2'/%3E%3Crect%20x='210'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='6'%20y='14'%20width='8'%20height='2'/%3E%3Crect%20x='206'%20y='14'%20width='8'%20height='2'/%3E%3Crect%20x='24'%20y='16'%20width='14'%20height='2'/%3E%3Crect%20x='92'%20y='16'%20width='44'%20height='2'/%3E%3Crect%20x='192'%20y='16'%20width='14'%20height='2'/%3E%3C/g%3E%3C/svg%3E";
+/* 3-crest curling pixel-art sea wave (288x28, 2px grid: hollow barrels, breaking foam lips, spray droplets, continuous surf) */
+$nfo-wave-svg: "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='288'%20height='28'%20viewBox='0%200%20288%2028'%20shape-rendering='crispEdges'%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='56'%20y='8'%20width='6'%20height='2'/%3E%3Crect%20x='68'%20y='8'%20width='2'%20height='2'/%3E%3Crect%20x='48'%20y='10'%20width='16'%20height='2'/%3E%3Crect%20x='66'%20y='10'%20width='2'%20height='2'/%3E%3Crect%20x='42'%20y='12'%20width='8'%20height='2'/%3E%3Crect%20x='60'%20y='12'%20width='8'%20height='2'/%3E%3Crect%20x='72'%20y='12'%20width='2'%20height='2'/%3E%3Crect%20x='36'%20y='14'%20width='8'%20height='2'/%3E%3Crect%20x='62'%20y='14'%20width='6'%20height='2'/%3E%3Crect%20x='74'%20y='14'%20width='2'%20height='2'/%3E%3Crect%20x='30'%20y='16'%20width='8'%20height='2'/%3E%3Crect%20x='64'%20y='16'%20width='2'%20height='2'/%3E%3Crect%20x='24'%20y='18'%20width='8'%20height='2'/%3E%3Crect%20x='16'%20y='20'%20width='10'%20height='2'/%3E%3Crect%20x='6'%20y='22'%20width='12'%20height='2'/%3E%3Crect%20x='64'%20y='22'%20width='6'%20height='2'/%3E%3Crect%20x='146'%20y='0'%20width='6'%20height='2'/%3E%3Crect%20x='158'%20y='0'%20width='2'%20height='2'/%3E%3Crect%20x='136'%20y='2'%20width='20'%20height='2'/%3E%3Crect%20x='160'%20y='2'%20width='4'%20height='2'/%3E%3Crect%20x='168'%20y='2'%20width='2'%20height='2'/%3E%3Crect%20x='130'%20y='4'%20width='10'%20height='2'/%3E%3Crect%20x='152'%20y='4'%20width='10'%20height='2'/%3E%3Crect%20x='166'%20y='4'%20width='2'%20height='2'/%3E%3Crect%20x='126'%20y='6'%20width='8'%20height='2'/%3E%3Crect%20x='156'%20y='6'%20width='8'%20height='2'/%3E%3Crect%20x='170'%20y='6'%20width='2'%20height='2'/%3E%3Crect%20x='122'%20y='8'%20width='8'%20height='2'/%3E%3Crect%20x='156'%20y='8'%20width='6'%20height='2'/%3E%3Crect%20x='166'%20y='8'%20width='2'%20height='2'/%3E%3Crect%20x='118'%20y='10'%20width='8'%20height='2'/%3E%3Crect%20x='152'%20y='10'%20width='6'%20height='2'/%3E%3Crect%20x='170'%20y='10'%20width='2'%20height='2'/%3E%3Crect%20x='116'%20y='12'%20width='6'%20height='2'/%3E%3Crect%20x='150'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='164'%20y='12'%20width='2'%20height='2'/%3E%3Crect%20x='112'%20y='14'%20width='6'%20height='2'/%3E%3Crect%20x='172'%20y='14'%20width='2'%20height='2'/%3E%3Crect%20x='108'%20y='16'%20width='6'%20height='2'/%3E%3Crect%20x='102'%20y='18'%20width='8'%20height='2'/%3E%3Crect%20x='158'%20y='18'%20width='2'%20height='2'/%3E%3Crect%20x='94'%20y='20'%20width='10'%20height='2'/%3E%3Crect%20x='150'%20y='20'%20width='4'%20height='2'/%3E%3Crect%20x='164'%20y='20'%20width='4'%20height='2'/%3E%3Crect%20x='86'%20y='22'%20width='10'%20height='2'/%3E%3Crect%20x='146'%20y='22'%20width='14'%20height='2'/%3E%3Crect%20x='164'%20y='22'%20width='8'%20height='2'/%3E%3Crect%20x='234'%20y='6'%20width='6'%20height='2'/%3E%3Crect%20x='246'%20y='6'%20width='2'%20height='2'/%3E%3Crect%20x='224'%20y='8'%20width='18'%20height='2'/%3E%3Crect%20x='244'%20y='8'%20width='4'%20height='2'/%3E%3Crect%20x='252'%20y='8'%20width='2'%20height='2'/%3E%3Crect%20x='218'%20y='10'%20width='8'%20height='2'/%3E%3Crect%20x='238'%20y='10'%20width='8'%20height='2'/%3E%3Crect%20x='252'%20y='10'%20width='2'%20height='2'/%3E%3Crect%20x='212'%20y='12'%20width='8'%20height='2'/%3E%3Crect%20x='240'%20y='12'%20width='6'%20height='2'/%3E%3Crect%20x='250'%20y='12'%20width='2'%20height='2'/%3E%3Crect%20x='206'%20y='14'%20width='8'%20height='2'/%3E%3Crect%20x='238'%20y='14'%20width='4'%20height='2'/%3E%3Crect%20x='200'%20y='16'%20width='8'%20height='2'/%3E%3Crect%20x='194'%20y='18'%20width='8'%20height='2'/%3E%3Crect%20x='186'%20y='20'%20width='10'%20height='2'/%3E%3Crect%20x='246'%20y='20'%20width='4'%20height='2'/%3E%3Crect%20x='178'%20y='22'%20width='12'%20height='2'/%3E%3Crect%20x='240'%20y='22'%20width='12'%20height='2'/%3E%3Crect%20x='264'%20y='22'%20width='8'%20height='2'/%3E%3Crect%20x='26'%20y='24'%20width='6'%20height='2'/%3E%3Crect%20x='72'%20y='24'%20width='6'%20height='2'/%3E%3Crect%20x='138'%20y='24'%20width='8'%20height='2'/%3E%3Crect%20x='172'%20y='24'%20width='6'%20height='2'/%3E%3Crect%20x='254'%20y='24'%20width='8'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%238c8c8c'%3E%3Crect%20x='50'%20y='12'%20width='8'%20height='2'/%3E%3Crect%20x='44'%20y='14'%20width='12'%20height='2'/%3E%3Crect%20x='38'%20y='16'%20width='12'%20height='2'/%3E%3Crect%20x='32'%20y='18'%20width='14'%20height='2'/%3E%3Crect%20x='26'%20y='20'%20width='16'%20height='2'/%3E%3Crect%20x='18'%20y='22'%20width='20'%20height='2'/%3E%3Crect%20x='140'%20y='4'%20width='8'%20height='2'/%3E%3Crect%20x='134'%20y='6'%20width='8'%20height='2'/%3E%3Crect%20x='130'%20y='8'%20width='8'%20height='2'/%3E%3Crect%20x='126'%20y='10'%20width='10'%20height='2'/%3E%3Crect%20x='122'%20y='12'%20width='10'%20height='2'/%3E%3Crect%20x='118'%20y='14'%20width='12'%20height='2'/%3E%3Crect%20x='114'%20y='16'%20width='12'%20height='2'/%3E%3Crect%20x='110'%20y='18'%20width='14'%20height='2'/%3E%3Crect%20x='104'%20y='20'%20width='18'%20height='2'/%3E%3Crect%20x='96'%20y='22'%20width='20'%20height='2'/%3E%3Crect%20x='226'%20y='10'%20width='8'%20height='2'/%3E%3Crect%20x='220'%20y='12'%20width='12'%20height='2'/%3E%3Crect%20x='214'%20y='14'%20width='14'%20height='2'/%3E%3Crect%20x='208'%20y='16'%20width='14'%20height='2'/%3E%3Crect%20x='202'%20y='18'%20width='16'%20height='2'/%3E%3Crect%20x='196'%20y='20'%20width='18'%20height='2'/%3E%3Crect%20x='190'%20y='22'%20width='20'%20height='2'/%3E%3Crect%20x='272'%20y='22'%20width='8'%20height='2'/%3E%3Crect%20x='8'%20y='24'%20width='16'%20height='2'/%3E%3Crect%20x='36'%20y='24'%20width='32'%20height='2'/%3E%3Crect%20x='82'%20y='24'%20width='50'%20height='2'/%3E%3Crect%20x='150'%20y='24'%20width='20'%20height='2'/%3E%3Crect%20x='182'%20y='24'%20width='54'%20height='2'/%3E%3Crect%20x='240'%20y='24'%20width='12'%20height='2'/%3E%3Crect%20x='266'%20y='24'%20width='14'%20height='2'/%3E%3Crect%20x='16'%20y='26'%20width='14'%20height='2'/%3E%3Crect%20x='52'%20y='26'%20width='18'%20height='2'/%3E%3Crect%20x='100'%20y='26'%20width='26'%20height='2'/%3E%3Crect%20x='156'%20y='26'%20width='22'%20height='2'/%3E%3Crect%20x='204'%20y='26'%20width='26'%20height='2'/%3E%3Crect%20x='248'%20y='26'%20width='18'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%23484848'%3E%3Crect%20x='56'%20y='14'%20width='4'%20height='2'/%3E%3Crect%20x='50'%20y='16'%20width='6'%20height='2'/%3E%3Crect%20x='46'%20y='18'%20width='6'%20height='2'/%3E%3Crect%20x='42'%20y='20'%20width='8'%20height='2'/%3E%3Crect%20x='38'%20y='22'%20width='10'%20height='2'/%3E%3Crect%20x='136'%20y='10'%20width='4'%20height='2'/%3E%3Crect%20x='132'%20y='12'%20width='6'%20height='2'/%3E%3Crect%20x='130'%20y='14'%20width='6'%20height='2'/%3E%3Crect%20x='126'%20y='16'%20width='6'%20height='2'/%3E%3Crect%20x='124'%20y='18'%20width='6'%20height='2'/%3E%3Crect%20x='122'%20y='20'%20width='6'%20height='2'/%3E%3Crect%20x='116'%20y='22'%20width='10'%20height='2'/%3E%3Crect%20x='232'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='228'%20y='14'%20width='6'%20height='2'/%3E%3Crect%20x='222'%20y='16'%20width='6'%20height='2'/%3E%3Crect%20x='218'%20y='18'%20width='6'%20height='2'/%3E%3Crect%20x='214'%20y='20'%20width='8'%20height='2'/%3E%3Crect%20x='210'%20y='22'%20width='8'%20height='2'/%3E%3Crect%20x='0'%20y='24'%20width='8'%20height='2'/%3E%3Crect%20x='24'%20y='24'%20width='2'%20height='2'/%3E%3Crect%20x='32'%20y='24'%20width='4'%20height='2'/%3E%3Crect%20x='68'%20y='24'%20width='4'%20height='2'/%3E%3Crect%20x='78'%20y='24'%20width='4'%20height='2'/%3E%3Crect%20x='132'%20y='24'%20width='6'%20height='2'/%3E%3Crect%20x='146'%20y='24'%20width='4'%20height='2'/%3E%3Crect%20x='178'%20y='24'%20width='4'%20height='2'/%3E%3Crect%20x='236'%20y='24'%20width='4'%20height='2'/%3E%3Crect%20x='262'%20y='24'%20width='4'%20height='2'/%3E%3Crect%20x='280'%20y='24'%20width='8'%20height='2'/%3E%3Crect%20x='4'%20y='26'%20width='12'%20height='2'/%3E%3Crect%20x='30'%20y='26'%20width='22'%20height='2'/%3E%3Crect%20x='70'%20y='26'%20width='30'%20height='2'/%3E%3Crect%20x='126'%20y='26'%20width='30'%20height='2'/%3E%3Crect%20x='178'%20y='26'%20width='26'%20height='2'/%3E%3Crect%20x='230'%20y='26'%20width='18'%20height='2'/%3E%3Crect%20x='266'%20y='26'%20width='18'%20height='2'/%3E%3C/g%3E%3C/svg%3E";
 
 $nfo-hr-faith-vine: "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='240'%20height='16'%20viewBox='0%200%20240%2016'%20shape-rendering='crispEdges'%3E%3Cg%20fill='%23ffffff'%3E%3Crect%20x='118'%20y='2'%20width='4'%20height='2'/%3E%3Crect%20x='116'%20y='4'%20width='8'%20height='2'/%3E%3Crect%20x='114'%20y='6'%20width='4'%20height='4'/%3E%3Crect%20x='122'%20y='6'%20width='4'%20height='4'/%3E%3Crect%20x='116'%20y='10'%20width='8'%20height='2'/%3E%3Crect%20x='118'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='108'%20y='6'%20width='4'%20height='2'/%3E%3Crect%20x='104'%20y='4'%20width='4'%20height='2'/%3E%3Crect%20x='98'%20y='4'%20width='4'%20height='2'/%3E%3Crect%20x='96'%20y='6'%20width='2'%20height='4'/%3E%3Crect%20x='98'%20y='10'%20width='6'%20height='2'/%3E%3Crect%20x='86'%20y='7'%20width='8'%20height='2'/%3E%3Crect%20x='128'%20y='6'%20width='4'%20height='2'/%3E%3Crect%20x='132'%20y='4'%20width='4'%20height='2'/%3E%3Crect%20x='138'%20y='4'%20width='4'%20height='2'/%3E%3Crect%20x='142'%20y='6'%20width='2'%20height='4'/%3E%3Crect%20x='136'%20y='10'%20width='6'%20height='2'/%3E%3Crect%20x='146'%20y='7'%20width='8'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%238c8c8c'%3E%3Crect%20x='118'%20y='6'%20width='4'%20height='4'/%3E%3Crect%20x='62'%20y='7'%20width='22'%20height='2'/%3E%3Crect%20x='156'%20y='7'%20width='22'%20height='2'/%3E%3Crect%20x='102'%20y='2'%20width='4'%20height='2'/%3E%3Crect%20x='134'%20y='2'%20width='4'%20height='2'/%3E%3Crect%20x='88'%20y='10'%20width='6'%20height='2'/%3E%3Crect%20x='146'%20y='10'%20width='6'%20height='2'/%3E%3C/g%3E%3Cg%20fill='%23484848'%3E%3Crect%20x='36'%20y='7'%20width='4'%20height='2'/%3E%3Crect%20x='44'%20y='7'%20width='4'%20height='2'/%3E%3Crect%20x='52'%20y='7'%20width='6'%20height='2'/%3E%3Crect%20x='182'%20y='7'%20width='6'%20height='2'/%3E%3Crect%20x='192'%20y='7'%20width='4'%20height='2'/%3E%3Crect%20x='200'%20y='7'%20width='4'%20height='2'/%3E%3Crect%20x='110'%20y='12'%20width='4'%20height='2'/%3E%3Crect%20x='126'%20y='12'%20width='4'%20height='2'/%3E%3C/g%3E%3C/svg%3E";
 
@@ -291,7 +291,10 @@ html[data-theme='nfo'] .VPNavBar .content-body {
 }
 
 html[data-theme='nfo'] .VPNavBar .divider-line {
-  background: var(--nfo-hairline) !important;
+  height: 3px !important;
+  background: transparent !important;
+  border-top: 1px solid var(--nfo-strong) !important;
+  border-bottom: 1px solid var(--nfo-hairline) !important;
 }
 
 @media (min-width: 960px) {
@@ -423,7 +426,7 @@ html[data-theme='nfo'] .VPNavBarHamburger .bottom {
 /* Sidebar */
 html[data-theme='nfo'] .VPSidebar {
   background: var(--nfo-bg) !important;
-  border-right: 1px solid var(--nfo-hairline) !important;
+  border-right: 3px double var(--nfo-hairline) !important;
 }
 
 html[data-theme='nfo'] .VPSidebarItem .link,
@@ -466,7 +469,7 @@ html[data-theme='nfo'] .VPLocalNav .menu:hover {
 }
 
 html[data-theme='nfo'] .VPDocAsideOutline .content {
-  border-left: 1px solid var(--nfo-hairline) !important;
+  border-left: 3px double var(--nfo-hairline) !important;
 }
 
 html[data-theme='nfo'] .VPDocAsideOutline .outline-title {
@@ -487,11 +490,12 @@ html[data-theme='nfo'] .VPDocAsideOutline .outline-link.active {
 }
 
 html[data-theme='nfo'] .VPDocAsideOutline .outline-marker {
+  width: 3px !important;
   background: var(--nfo-strong) !important;
 }
 
 /* ==========================================================================
-   Empress / Pantheon Pillars (Doc Pages & Homepage)
+   Pantheon Pillars (Doc Pages & Homepage)
    ========================================================================== */
 
 html[data-theme='nfo'] .VPDoc .content-container {
@@ -586,6 +590,10 @@ html[data-theme='nfo'] .vp-doc {
   line-height: 1.5;
 }
 
+html[data-theme='nfo'] .vp-doc ul {
+  list-style-type: square;
+}
+
 html[data-theme='nfo'] .vp-doc h1,
 html[data-theme='nfo'] .vp-doc h2,
 html[data-theme='nfo'] .vp-doc h3,
@@ -605,34 +613,68 @@ html[data-theme='nfo'] .vp-doc :is(h1, h2, h3, h4, h5, h6) .header-anchor {
   background: transparent !important;
 }
 
-/* H1: FAITH / TAPDAT framed header */
+/* H1: double-ruled NFO framed header with crisp pixel corner brackets */
 html[data-theme='nfo'] .vp-doc h1 {
   font-size: 32px;
   line-height: 1.15;
-  padding: 12px 16px;
+  padding: 14px 20px;
   margin-top: 8px;
   margin-bottom: 24px;
   border-top: 3px double var(--nfo-strong);
   border-bottom: 3px double var(--nfo-strong);
+  border-left: 1px solid var(--nfo-hairline);
+  border-right: 1px solid var(--nfo-hairline);
   text-align: center;
-  background: var(--nfo-surface);
+  background-color: var(--nfo-surface);
+  background-image:
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong));
+  background-repeat: no-repeat;
+  background-size:
+    10px 2px,
+    2px 10px,
+    10px 2px,
+    2px 10px,
+    10px 2px,
+    2px 10px,
+    10px 2px,
+    2px 10px;
+  background-position:
+    left top,
+    left top,
+    right top,
+    right top,
+    left bottom,
+    left bottom,
+    right bottom,
+    right bottom;
 }
 
-/* H2: full-width NFO section bar with checkered bottom edge */
+/* H2: full-width NFO section bar with solid left block & pixel-aligned 8px checkered edge */
 html[data-theme='nfo'] .vp-doc h2 {
   font-size: 16px;
   line-height: 1.3;
   margin-top: 32px;
   margin-bottom: 16px;
-  padding: 9px 12px 15px;
+  padding: 10px 12px 16px;
   background: var(--nfo-surface);
   border-top: 1px solid var(--nfo-strong);
   border-bottom: 1px solid var(--nfo-hairline);
+  border-left: 4px solid var(--nfo-strong);
+  border-right: 1px solid var(--nfo-hairline);
   position: relative;
 }
 
 html[data-theme='nfo'] .vp-doc h2::before {
-  content: '■ ';
+  content: '\25A0';
+  display: inline-block;
+  margin-right: 8px;
   color: var(--nfo-strong);
 }
 
@@ -642,25 +684,39 @@ html[data-theme='nfo'] .vp-doc h2::after {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 6px;
+  height: 8px;
   background-image: url('#{$nfo-checker-svg}');
   background-repeat: repeat-x;
   background-position: left bottom;
   background-size: 8px 8px;
   image-rendering: pixelated;
   filter: invert(var(--nfo-art-invert));
-  opacity: 0.75;
+  opacity: 0.9;
 }
 
 html[data-theme='nfo'] .vp-doc h3 {
+  position: relative;
   font-size: 16px;
   border-bottom: 1px dashed var(--nfo-hairline);
   padding-bottom: 4px;
 }
 
 html[data-theme='nfo'] .vp-doc h3::before {
-  content: '>> ';
+  content: '\25BA';
+  display: inline-block;
+  margin-right: 8px;
   color: var(--nfo-muted);
+}
+
+html[data-theme='nfo'] .vp-doc h3::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  width: 5px;
+  height: 5px;
+  background: var(--nfo-hairline);
+  pointer-events: none;
 }
 
 html[data-theme='nfo'] .vp-doc h4,
@@ -684,6 +740,14 @@ html[data-theme='nfo'] .vp-doc strong {
   color: var(--nfo-strong);
 }
 
+html[data-theme='nfo'] .vp-doc blockquote {
+  margin: 16px 0;
+  padding: 10px 16px;
+  border-left: 3px double var(--nfo-muted) !important;
+  background: var(--nfo-surface) !important;
+  color: var(--nfo-text) !important;
+}
+
 /* Links */
 html[data-theme='nfo'] .vp-doc a {
   color: var(--nfo-strong) !important;
@@ -698,7 +762,7 @@ html[data-theme='nfo'] .vp-doc a:hover {
   text-decoration-color: transparent !important;
 }
 
-/* Horizontal rules: full-width hairline + centered Paradox pixel wave (collapse duplicate <hr>) */
+/* Horizontal rules: full-width hairline + centered vine ornament (collapse duplicate <hr>) */
 html[data-theme='nfo'] .vp-doc hr {
   height: 16px;
   margin: 14px 0;
@@ -709,9 +773,9 @@ html[data-theme='nfo'] .vp-doc hr {
     linear-gradient(
       to bottom,
       transparent 7px,
-      var(--nfo-hairline) 7px,
-      var(--nfo-hairline) 8px,
-      transparent 8px
+      #444444 7px,
+      #444444 9px,
+      transparent 9px
     );
   background-repeat: no-repeat, no-repeat;
   background-position:
@@ -754,9 +818,25 @@ html[data-theme='nfo'] .vp-doc tr:nth-child(2n) {
 
 /* Custom blocks: [ INFO ] / [ TIP ] / [ WARNING ] / [ DANGER ] */
 html[data-theme='nfo'] .custom-block {
-  background: var(--nfo-surface) !important;
+  background-color: var(--nfo-surface) !important;
+  background-image:
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong)),
+    linear-gradient(var(--nfo-strong), var(--nfo-strong));
+  background-repeat: no-repeat;
+  background-size:
+    6px 1px,
+    1px 6px,
+    6px 1px,
+    1px 6px;
+  background-position:
+    right top,
+    right top,
+    right bottom,
+    right bottom;
   border: 1px solid var(--nfo-hairline) !important;
-  border-left: 3px solid var(--nfo-strong) !important;
+  border-left: 4px solid var(--nfo-strong) !important;
   color: var(--nfo-text) !important;
 }
 
@@ -795,6 +875,7 @@ html[data-theme='nfo'] .custom-block-title::after {
 html[data-theme='nfo'] .vp-doc div[class*='language-'],
 html[data-theme='nfo'] .vp-block {
   border: 1px solid var(--nfo-hairline) !important;
+  border-top: 2px solid var(--nfo-strong) !important;
   background: var(--nfo-surface) !important;
 }
 
@@ -831,10 +912,67 @@ html[data-theme='nfo']
   opacity: 0.45 !important;
 }
 
+/* Doc footer prev/next pager links */
+html[data-theme='nfo'] .VPDocFooter .prev-next {
+  border-top: 3px double var(--nfo-hairline) !important;
+}
+
+html[data-theme='nfo'] .VPDocFooter .pager-link {
+  border: 1px solid var(--nfo-hairline) !important;
+  background-color: var(--nfo-surface) !important;
+  background-image:
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted));
+  background-repeat: no-repeat;
+  background-size:
+    5px 1px,
+    1px 5px,
+    5px 1px,
+    1px 5px,
+    5px 1px,
+    1px 5px,
+    5px 1px,
+    1px 5px;
+  background-position:
+    left top,
+    left top,
+    right top,
+    right top,
+    left bottom,
+    left bottom,
+    right bottom,
+    right bottom;
+}
+
+html[data-theme='nfo'] .VPDocFooter .pager-link .title {
+  color: var(--nfo-strong) !important;
+}
+
+html[data-theme='nfo'] .VPDocFooter .pager-link .desc {
+  color: var(--nfo-muted) !important;
+}
+
+html[data-theme='nfo'] .VPDocFooter .pager-link:hover {
+  border-color: var(--nfo-strong) !important;
+  background-color: var(--nfo-strong) !important;
+  background-image: none !important;
+}
+
+html[data-theme='nfo'] .VPDocFooter .pager-link:hover .title,
+html[data-theme='nfo'] .VPDocFooter .pager-link:hover .desc {
+  color: var(--nfo-invert-text) !important;
+}
+
 /* Homepage Hero integration */
 html[data-theme='nfo'] .VPHome .VPHero {
   margin-top: 0 !important;
-  padding-top: 20px !important;
+  padding-top: 12px !important;
   padding-bottom: 24px !important;
 }
 
@@ -856,20 +994,14 @@ html[data-theme='nfo'] .VPHome .VPHero .main > *:first-child {
 
 html[data-theme='nfo'] .VPHome .VPHero .name,
 html[data-theme='nfo'] .VPHome .VPHero .text,
+html[data-theme='nfo'] .VPHome .VPHero .tagline,
 html[data-theme='nfo'] .VPHome .VPHero .image {
   display: none !important;
 }
 
-html[data-theme='nfo'] .VPHome .VPHero .tagline {
-  color: var(--nfo-text) !important;
-  font-size: 16px !important;
-  margin: 12px auto 0 !important;
-  max-width: 72ch;
-}
-
 html[data-theme='nfo'] .VPHome .VPHero .actions {
   justify-content: center;
-  margin-top: 20px;
+  margin-top: 12px;
 }
 
 html[data-theme='nfo'] .VPAnnouncement,
@@ -877,6 +1009,36 @@ html[data-theme='nfo'] [class*='announcement'],
 html[data-theme='nfo'] [class*='Announcement'] {
   margin-top: 0 !important;
   margin-bottom: 12px !important;
+  border: 1px solid var(--nfo-hairline) !important;
+  background-color: var(--nfo-surface) !important;
+  background-image:
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted));
+  background-repeat: no-repeat;
+  background-size:
+    4px 1px,
+    1px 4px,
+    4px 1px,
+    1px 4px,
+    4px 1px,
+    1px 4px,
+    4px 1px,
+    1px 4px;
+  background-position:
+    left top,
+    left top,
+    right top,
+    right top,
+    left bottom,
+    left bottom,
+    right bottom,
+    right bottom;
   filter: grayscale(1) !important;
 }
 
@@ -918,13 +1080,64 @@ html[data-theme='nfo'] .VPButton.alt:active {
 
 /* Features, cards, badges, tags */
 html[data-theme='nfo'] .VPFeature {
+  position: relative;
   border: 1px solid var(--nfo-hairline) !important;
-  background: var(--nfo-bg) !important;
+  background-color: var(--nfo-bg) !important;
+  background-image:
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted)),
+    linear-gradient(var(--nfo-muted), var(--nfo-muted));
+  background-repeat: no-repeat;
+  background-size:
+    6px 1px,
+    1px 6px,
+    6px 1px,
+    1px 6px,
+    6px 1px,
+    1px 6px,
+    6px 1px,
+    1px 6px;
+  background-position:
+    left top,
+    left top,
+    right top,
+    right top,
+    left bottom,
+    left bottom,
+    right bottom,
+    right bottom;
+}
+
+html[data-theme='nfo'] .VPFeature::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-image: url('#{$nfo-checker-svg}');
+  background-repeat: repeat-x;
+  background-size: 8px 8px;
+  image-rendering: pixelated;
+  filter: invert(var(--nfo-art-invert));
+  opacity: 0.35;
+  pointer-events: none;
 }
 
 html[data-theme='nfo'] .VPFeature:hover {
   border-color: var(--nfo-strong) !important;
-  background: var(--nfo-surface) !important;
+  outline: 1px solid var(--nfo-strong);
+  outline-offset: -4px;
+  background-color: var(--nfo-surface) !important;
+}
+
+html[data-theme='nfo'] .VPFeature:hover::before {
+  opacity: 0.85;
 }
 
 html[data-theme='nfo'] .VPFeature .icon {
@@ -957,6 +1170,8 @@ html[data-theme='nfo'] .link-card {
 
 html[data-theme='nfo'] .link-card:hover {
   border-color: var(--nfo-strong) !important;
+  outline: 1px solid var(--nfo-strong);
+  outline-offset: -4px;
   background: var(--nfo-surface) !important;
 }
 
@@ -994,23 +1209,40 @@ html[data-theme='nfo'] .vpi-social-reddit {
   filter: grayscale(1) contrast(1.2);
 }
 
-/* Switch */
+/* Switch: dark track + muted thumb on left (OFF); checkered track + bright solid thumb on right (ON) */
 html[data-theme='nfo'] .switch {
-  background-color: var(--nfo-surface) !important;
-  border-color: var(--nfo-hairline) !important;
+  background-color: var(--nfo-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--nfo-hairline) !important;
+}
+
+html[data-theme='nfo'] .switch:hover {
+  border-color: var(--nfo-text) !important;
 }
 
 html[data-theme='nfo'] .switch .thumb {
+  box-sizing: border-box !important;
   background-color: var(--nfo-muted) !important;
+  border: 2px solid var(--nfo-bg) !important;
+  background-clip: padding-box !important;
 }
 
-html[data-theme='nfo'] .switch.enabled {
-  background-color: var(--nfo-strong) !important;
-  border-color: var(--nfo-strong) !important;
-}
-
-html[data-theme='nfo'] .switch.enabled .thumb {
+html[data-theme='nfo'] .switch.enabled,
+html[data-theme='nfo'] .switch[aria-checked='true'] {
   background-color: var(--nfo-bg) !important;
+  background-image: repeating-conic-gradient(
+    var(--nfo-hairline) 0% 25%,
+    var(--nfo-bg) 0% 50%
+  ) !important;
+  background-size: 4px 4px !important;
+  border: 1px solid var(--nfo-strong) !important;
+}
+
+html[data-theme='nfo'] .switch.enabled .thumb,
+html[data-theme='nfo'] .switch[aria-checked='true'] .thumb {
+  background-color: var(--nfo-strong) !important;
+  border: 2px solid var(--nfo-bg) !important;
+  background-clip: padding-box !important;
 }
 
 /* Appearance panel and theme picker */
@@ -1059,6 +1291,8 @@ html[data-theme='nfo'] .tooltip-card,
 html[data-theme='nfo'] .critical-popover-card {
   background: var(--nfo-bg) !important;
   border: 1px solid var(--nfo-strong) !important;
+  outline: 1px solid var(--nfo-hairline);
+  outline-offset: -4px;
   color: var(--nfo-text) !important;
 }
 
@@ -1084,6 +1318,8 @@ html[data-theme='nfo'] .VPLocalSearchBox .backdrop {
 
 html[data-theme='nfo'] .VPLocalSearchBox .shell {
   border: 1px solid var(--nfo-strong) !important;
+  outline: 1px solid var(--nfo-hairline);
+  outline-offset: -4px;
   background: var(--nfo-bg) !important;
   color: var(--nfo-text) !important;
 }
@@ -1140,10 +1376,11 @@ html[data-theme='nfo'] .VPLocalSearchBox .result * {
   filter: grayscale(1);
 }
 
-/* Default (unfocused) search matches — low specificity so active match overrides */
+/* Default (unfocused) search matches — token-driven so dark & light both stay crisp */
 :where(html[data-theme='nfo'] .VPLocalSearchBox .result mark) {
-  background: #3a3a3a;
-  color: #ffffff;
+  background: var(--vp-local-search-highlight-bg);
+  color: var(--vp-local-search-highlight-textcolor);
+  opacity: 1;
   padding: 0 2px;
 }
 
@@ -1223,7 +1460,7 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected a {
   text-decoration-color: var(--nfo-invert-muted);
 }
 
-/* Default match inside selected white card */
+/* Default match inside selected card */
 :where(html[data-theme='nfo'] .VPLocalSearchBox .result.selected mark) {
   background: var(--nfo-invert-soft);
   color: var(--nfo-invert-text);
@@ -1231,7 +1468,7 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected a {
   padding: 0 2px;
 }
 
-/* Currently cycled/active match inside selected white card */
+/* Currently cycled/active match inside selected card */
 html[data-theme='nfo']
   .VPLocalSearchBox
   .result.selected
@@ -1316,32 +1553,78 @@ html[data-theme='nfo'] .VPLocalSearchBox .result.selected .excerpt-actions {
   color: var(--nfo-strong) !important;
 }
 
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected .excerpt-actions span,
-html[data-theme='nfo'] .VPLocalSearchBox .result.selected .match-nav-button {
-  background: var(--nfo-invert-text) !important;
+/* Text counter (1/2) only — never overwrite masked icon spans */
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  .excerpt-actions
+  > :is(span, div):not(.match-nav-button):not([class*='i-']):not(
+    [class*='vpi-']
+  ) {
+  background-color: transparent !important;
   color: var(--nfo-strong) !important;
-  border-color: var(--nfo-hairline) !important;
+}
+
+html[data-theme='nfo'] .VPLocalSearchBox .result.selected .match-nav-button {
+  --vp-c-text-1: var(--nfo-strong) !important;
+  --vp-c-text-2: var(--nfo-strong) !important;
+  --vp-c-brand-1: var(--nfo-strong) !important;
+  background-color: var(--nfo-invert-text) !important;
+  color: var(--nfo-strong) !important;
+  border-color: var(--nfo-muted) !important;
+}
+
+/* Ensure chevron/arrow icons stay visible for mask icons, stroke SVGs, fill SVGs, and text */
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .match-nav-button
+  :is([class*='i-'], [class*='vpi-']) {
+  background-color: currentColor !important;
+  opacity: 1 !important;
+}
+
+html[data-theme='nfo'] .VPLocalSearchBox .match-nav-button svg {
+  color: currentColor !important;
+  opacity: 1 !important;
 }
 
 html[data-theme='nfo']
   .VPLocalSearchBox
-  .result.selected
-  .match-nav-button:hover {
-  background: var(--nfo-strong) !important;
-  color: var(--nfo-invert-text) !important;
+  .match-nav-button
+  svg
+  [stroke]:not([stroke='none']) {
+  stroke: currentColor !important;
+}
+
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .match-nav-button
+  svg
+  [fill]:not([fill='none']) {
+  fill: currentColor !important;
 }
 
 html[data-theme='nfo'] .VPLocalSearchBox .match-nav-button:hover,
+html[data-theme='nfo']
+  .VPLocalSearchBox
+  .result.selected
+  .match-nav-button:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .try-fuzzy-btn:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .suggestion-btn:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .show-more-btn:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .recent-item:hover,
 html[data-theme='nfo'] .VPLocalSearchBox .clear-all-btn:hover {
-  background: var(--nfo-strong) !important;
+  --vp-c-text-1: var(--nfo-invert-text) !important;
+  --vp-c-text-2: var(--nfo-invert-text) !important;
+  --vp-c-brand-1: var(--nfo-invert-text) !important;
+  background-color: var(--nfo-strong) !important;
   color: var(--nfo-invert-text) !important;
+  border-color: var(--nfo-strong) !important;
 }
 
 html[data-theme='nfo'] .VPLocalSearchBox .search-keyboard-shortcuts {
+  border-top: 1px solid var(--nfo-hairline) !important;
+  padding-top: 10px !important;
   color: var(--nfo-muted) !important;
 }
 
@@ -1360,6 +1643,8 @@ html[data-theme='nfo'] .critical-backdrop {
 html[data-theme='nfo'] .dialog-content,
 html[data-theme='nfo'] .critical-dialog {
   border: 1px solid var(--nfo-strong) !important;
+  outline: 1px solid var(--nfo-hairline);
+  outline-offset: -4px;
   background: var(--nfo-bg) !important;
   color: var(--nfo-text) !important;
 }
@@ -1412,10 +1697,27 @@ html[data-theme='nfo'] #nprogress .peg {
 
 /* Footer */
 html[data-theme='nfo'] .VPFooter {
-  border-top: 1px solid var(--nfo-hairline) !important;
+  position: relative;
+  border-top: 3px double var(--nfo-hairline) !important;
   background: var(--nfo-bg) !important;
   color: var(--nfo-muted) !important;
   font-size: 16px;
+}
+
+html[data-theme='nfo'] .VPFooter::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background-image: url('#{$nfo-checker-svg}');
+  background-repeat: repeat-x;
+  background-size: 8px 8px;
+  image-rendering: pixelated;
+  filter: invert(var(--nfo-art-invert));
+  opacity: 0.7;
+  pointer-events: none;
 }
 
 html[data-theme='nfo'] .VPFooter a {
@@ -1425,10 +1727,6 @@ html[data-theme='nfo'] .VPFooter a {
 html[data-theme='nfo'] .VPFooter a:hover {
   background: var(--nfo-strong) !important;
   color: var(--nfo-invert-text) !important;
-}
-
-html[data-theme='nfo'] .VPFooter .copyright::after {
-  content: ' · estd. 2018 · nfo layout';
 }
 
 /* ==========================================================================
@@ -1446,11 +1744,9 @@ html[data-theme='nfo'] .nfo-only {
 html[data-theme='nfo'] .nfo-banner.is-home {
   position: relative;
   max-width: min(92vw, 920px);
-  margin: 24px auto 16px;
-  padding: 20px 24px 16px;
-  background: var(--nfo-bg);
-  border-top: 3px double var(--nfo-strong);
-  border-bottom: 3px double var(--nfo-strong);
+  margin: 24px auto 8px;
+  padding: 16px 24px 12px;
+  background: transparent;
 }
 
 /* Checkered TAPDAT canopy strip */
@@ -1512,12 +1808,12 @@ html[data-theme='nfo'] .nfo-art {
   }
 }
 
-/* "F · M · H · Y   p r e s e n t s" strip */
+/* "p r e s e n t s" strip */
 html[data-theme='nfo'] .nfo-presents {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin: 18px 0 8px;
+  margin: 18px 0 10px;
 }
 
 html[data-theme='nfo'] .nfo-presents-dither {
@@ -1541,14 +1837,24 @@ html[data-theme='nfo'] .nfo-presents-label {
   white-space: nowrap;
 }
 
-/* Bottom Paradox wave flourish inside homepage banner */
+/* Tagline directly below "p r e s e n t s" */
+html[data-theme='nfo'] .nfo-tagline {
+  margin: 10px auto 0;
+  max-width: 72ch;
+  text-align: center;
+  color: var(--nfo-text);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* Bottom curling pixel sea wave */
 html[data-theme='nfo'] .nfo-wave-divider {
-  height: 20px;
+  height: 28px;
   margin-top: 14px;
   background-image: url('#{$nfo-wave-svg}');
   background-repeat: no-repeat;
-  background-position: center center;
-  background-size: 224px 20px;
+  background-position: center bottom;
+  background-size: 288px 28px;
   image-rendering: pixelated;
   filter: invert(var(--nfo-art-invert));
 }
