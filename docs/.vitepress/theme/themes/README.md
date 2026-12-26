@@ -94,10 +94,10 @@ Each preset and seasonal theme lives in its own folder with its config, optional
 
 ## Seasonal Themes
 
-- Seasonal themes appear in a dedicated **Seasonal Themes** row only during their active month (`seasons.ts`), auto-applying while preserving the user's `Light` / `Dark` / `AMOLED` choice, remembering per-year dismissals, and reverting to the user's saved base theme once the season ends.
+- All seasonal themes are always available in the top **Seasonal Themes** row year-round. Selecting one explicitly keeps it active until the user switches away.
+- During an active month (`seasons.ts`), the seasonal theme auto-applies for users who haven't explicitly picked a seasonal theme or dismissed that season for the year—preserving their `Light` / `Dark` / `AMOLED` choice and reverting to their saved base theme once the season ends.
 - Each seasonal theme's `style.scss` is imported via `@use` at the top of `docs/.vitepress/theme/style.scss` (scoped with `&:not(.dark)` / `&.dark`) so first-time visitors with empty `localStorage` get the seasonal palette immediately with no flash.
 - Color theme display names (`Azure`, `Lagoon`, `Scarlet`, `Cerise`, `Jade Green`, `Marigold`, `Iris`) are mapped via `COLOR_DISPLAY_NAMES` in `colors/index.ts`, keeping internal IDs intact for backward compatibility.
-- Clicking all 7 Color Themes forward (`Azure → Iris`) unlocks all seasonal themes year-round; clicking them in reverse (`Iris → Azure`) re-locks them.
 
 ## CSS Variables
 

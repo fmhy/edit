@@ -8,7 +8,6 @@ const DEFAULT_THEME = 'color-swarm'
 const STORAGE_KEY_THEME = 'vitepress-theme-name'
 const STORAGE_KEY_SEASONAL = 'vitepress-seasonal-theme'
 const STORAGE_KEY_SEASONAL_DISMISSED = 'vitepress-seasonal-dismissed'
-const STORAGE_KEY_SEASONAL_UNLOCKED = 'vitepress-seasonal-unlocked'
 const STORAGE_KEY_MODE = 'vitepress-display-mode'
 const STORAGE_KEY_AMOLED = 'vitepress-amoled-enabled'
 const STORAGE_KEY_VARS = 'vitepress-theme-vars'
@@ -33,7 +32,6 @@ export class ThemeHandler {
     theme: null
   })
   private amoledEnabled = ref(false)
-  private seasonalUnlocked = ref(false)
   private themeCache = new Map<string, Theme>()
   private prefersDarkMql: MediaQueryList | null = null
   private initialized = false
@@ -58,35 +56,22 @@ export class ThemeHandler {
       localStorage.setItem(STORAGE_KEY_THEME, baseTheme)
     }
 
-    const unlocked = this.seasonalUnlocked.value
-    const activeSeason = getActiveSeason()
     const rawSeasonal = localStorage.getItem(STORAGE_KEY_SEASONAL)
     const savedSeasonal =
       rawSeasonal && isSeasonalTheme(rawSeasonal) ? rawSeasonal : null
-    const dismissedSeason = localStorage.getItem(STORAGE_KEY_SEASONAL_DISMISSED)
-
-    if (activeSeason) {
-      if (dismissedSeason !== activeSeason.key) {
-        return activeSeason.id
-      }
-
-      if (unlocked && savedSeasonal) {
-        return savedSeasonal
-      }
-
-      if (savedSeasonal === activeSeason.id) {
-        return savedSeasonal
-      }
-
-      return baseTheme
+    if (rawSeasonal && !savedSeasonal) {
+      localStorage.removeItem(STORAGE_KEY_SEASONAL)
     }
 
-    if (unlocked && savedSeasonal) {
+    // Explicit seasonal picks stay active year-round until the user switches away
+    if (savedSeasonal) {
       return savedSeasonal
     }
 
-    if (rawSeasonal) {
-      localStorage.removeItem(STORAGE_KEY_SEASONAL)
+    const activeSeason = getActiveSeason()
+    const dismissedSeason = localStorage.getItem(STORAGE_KEY_SEASONAL_DISMISSED)
+    if (activeSeason && dismissedSeason !== activeSeason.key) {
+      return activeSeason.id
     }
 
     return baseTheme
@@ -118,8 +103,6 @@ export class ThemeHandler {
     if (typeof window === 'undefined' || this.initialized) return
     this.initialized = true
 
-    this.seasonalUnlocked.value =
-      localStorage.getItem(STORAGE_KEY_SEASONAL_UNLOCKED) === 'true'
     this.amoledEnabled.value =
       localStorage.getItem(STORAGE_KEY_AMOLED) === 'true'
 
@@ -422,10 +405,6 @@ export class ThemeHandler {
     const activeSeason = getActiveSeason()
 
     if (entry.category === 'seasonal') {
-      if (!this.seasonalUnlocked.value && activeSeason?.id !== entry.id) {
-        return
-      }
-
       localStorage.setItem(STORAGE_KEY_SEASONAL, entry.id)
       if (activeSeason) {
         if (entry.id === activeSeason.id) {
@@ -453,35 +432,8 @@ export class ThemeHandler {
     this.applyTheme()
   }
 
-  public async setSeasonalUnlocked(unlocked: boolean) {
-    this.seasonalUnlocked.value = unlocked
-    localStorage.setItem(STORAGE_KEY_SEASONAL_UNLOCKED, unlocked.toString())
-
-    if (unlocked) {
-      console.log(
-        '✨ Seasonal themes unlocked! Reverse the color sequence to lock them again.'
-      )
-    } else {
-      console.log('🔒 Seasonal themes locked.')
-    }
-
-    if (!unlocked) {
-      const current = this.state.value.currentTheme
-      const activeSeason = getActiveSeason()
-      if (isSeasonalTheme(current) && activeSeason?.id !== current) {
-        localStorage.removeItem(STORAGE_KEY_SEASONAL)
-        const fallback = this.resolveEffectiveTheme()
-        await this.activateTheme(fallback)
-      }
-    }
-  }
-
   public getAmoledEnabledRef() {
     return this.amoledEnabled
-  }
-
-  public getSeasonalUnlockedRef() {
-    return this.seasonalUnlocked
   }
 
   public getState() {
@@ -513,11 +465,8 @@ export function useTheme() {
     themeName: computed(() => state.value.currentTheme),
     branding: computed(() => state.value.theme?.branding ?? null),
     amoledEnabled: handler.getAmoledEnabledRef(),
-    seasonalUnlocked: handler.getSeasonalUnlockedRef(),
     setTheme: (themeName: string) => handler.setTheme(themeName),
     setAppearance: (mode: DisplayMode, amoled: boolean) =>
-      handler.setAppearance(mode, amoled),
-    setSeasonalUnlocked: (unlocked: boolean) =>
-      handler.setSeasonalUnlocked(unlocked)
+      handler.setAppearance(mode, amoled)
   }
 }

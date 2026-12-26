@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import type { ColorNames } from '../themes/colors'
 import type { ThemeEntry } from '../themes/types'
-import { computed, ref } from 'vue'
 import { normalizeColorName } from '../themes/colors'
 import {
   presetThemeEntries,
   seasonalThemeEntries,
   themeRegistry
 } from '../themes/registry'
-import { getActiveSeason } from '../themes/seasons'
 import { useTheme } from '../themes/themeHandler'
 import { colors } from '../utils/colors'
 
@@ -20,70 +18,16 @@ const emit = defineEmits<{
   select: [themeName: string]
 }>()
 
-const { setTheme, mode, themeName, seasonalUnlocked, setSeasonalUnlocked } =
-  useTheme()
+const { setTheme, mode, themeName } = useTheme()
 
 const colorOptions = Object.keys(colors).filter(
   (key) => typeof colors[key as keyof typeof colors] === 'object'
 ) as Array<ColorNames>
 
-const reverseColorOptions = [...colorOptions].reverse()
-const unlockStep = ref(0)
-const lockStep = ref(0)
-
-const resetSequence = () => {
-  unlockStep.value = 0
-  lockStep.value = 0
-}
-
-const handleColorSequence = (color: ColorNames) => {
-  if (!seasonalUnlocked.value) {
-    lockStep.value = 0
-    if (color === colorOptions[unlockStep.value]) {
-      unlockStep.value += 1
-      if (unlockStep.value === colorOptions.length) {
-        unlockStep.value = 0
-        void setSeasonalUnlocked(true)
-      }
-    } else {
-      unlockStep.value = color === colorOptions[0] ? 1 : 0
-    }
-    return
-  }
-
-  unlockStep.value = 0
-  if (color === reverseColorOptions[lockStep.value]) {
-    lockStep.value += 1
-    if (lockStep.value === reverseColorOptions.length) {
-      lockStep.value = 0
-      void setSeasonalUnlocked(false)
-    }
-  } else {
-    lockStep.value = color === reverseColorOptions[0] ? 1 : 0
-  }
-}
-
-const selectColorTheme = (color: ColorNames) => {
-  handleColorSequence(color)
-  const id = `color-${color}`
-  void setTheme(id)
-  emit('select', id)
-}
-
 const selectTheme = (name: string) => {
-  resetSequence()
   void setTheme(name)
   emit('select', name)
 }
-
-const visibleSeasonalThemes = computed(() => {
-  if (seasonalUnlocked.value) {
-    return seasonalThemeEntries
-  }
-  const activeSeason = getActiveSeason()
-  if (!activeSeason) return []
-  return seasonalThemeEntries.filter((entry) => entry.id === activeSeason.id)
-})
 
 const getThemePreviewStyle = (entry: ThemeEntry) => {
   const { preview } = entry
@@ -132,7 +76,7 @@ const isThemeActive = (id: string) => themeName.value === id
 
 <template>
   <div class="color-picker-container">
-    <div v-if="visibleSeasonalThemes.length > 0" class="mb-3">
+    <div class="mb-3">
       <div
         class="text-[11px] font-semibold text-[var(--vp-c-text-3)] uppercase tracking-wider mb-2"
       >
@@ -144,7 +88,7 @@ const isThemeActive = (id: string) => themeName.value === id
         role="group"
         aria-label="Seasonal Themes"
       >
-        <div v-for="entry in visibleSeasonalThemes" :key="entry.id">
+        <div v-for="entry in seasonalThemeEntries" :key="entry.id">
           <button
             type="button"
             :class="[
@@ -220,7 +164,7 @@ const isThemeActive = (id: string) => themeName.value === id
             :title="normalizeColorName(color)"
             :aria-label="normalizeColorName(color)"
             :aria-pressed="isColorActive(color)"
-            @click="selectColorTheme(color)"
+            @click="selectTheme(`color-${color}`)"
           >
             <span
               class="relative inline-flex items-center justify-center w-full h-full rounded-full shadow-inner"
