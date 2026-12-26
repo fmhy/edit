@@ -762,7 +762,7 @@
 * [desitv](https://www.desitv.to/) - TV
 * [⁠All In One Live TV](https://allinonelivetv.pages.dev/) - Live TV
 * [crickmail](https://crickmail.pages.dev/channel-13) - Live Cricket
-* [Vega App](https://play.google.com/store/apps/details?id=vega.app) - Movies / TV / Android App / [GitHub](https://github.com/Zenda-Cross/vega-app) / [Plugins](https://github.com/Zenda-Cross/vega-providers)
+* [Vega App](https://play.google.com/store/apps/details?id=vega.app) - Movies / TV / Android App / [GitHub](https://github.com/vega-org/vega-app) / [Plugins](https://github.com/Zenda-Cross/vega-providers)
 * [Indian IPTV App](https://github.com/kananinirav/Indian-IPTV-App) - IPTV Android App
 * [GPTRTV](https://gptrtv.site/) - Live TV / Android
 * [OnlineFMRadio](https://www.onlinefmradio.in/) - Radio
