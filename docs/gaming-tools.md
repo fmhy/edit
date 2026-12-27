@@ -266,6 +266,7 @@
 * [KeepTrackOfMyGames](https://keeptrackofmygames.com/) - Personal Game Collection / Backlog Tracking
 * [RankOne](https://www.rankone.global/) - Gaming Profiles / Collection Tracking
 * [EntertainMe](https://www.entertainme.fun/) - Game / Movie / TV Tracking / Recommendations
+* [Anime In Order](https://animeinorder.com/anime-checklist) - Anime Checklist Templates / Watch Order Guides / Filler Lists
 * [Yamtrack](https://github.com/FuzzyGrim/Yamtrack) - Self-Hosted Game / Media Tracker
 * [Giant Bomb](https://www.giantbomb.com/games/) - Game Database / Reviews / Community Information
 * [GameFAQs](https://gamefaqs.gamespot.com/) - Game Database / Walkthroughs / FAQs / Release Information
