@@ -79,11 +79,7 @@ html {
   );
   /* Selection */
   --vp-c-selection-bg: theme('colors.swarm.200');
-  --fmhy-scrollbar-thumb: color-mix(
-    in srgb,
-    var(--vp-c-text-1) 24%,
-    transparent
-  );
+  --fmhy-scrollbar-thumb: var(--vp-c-text-3);
   --fmhy-tooltip-shadow:
     0 8px 24px rgba(0, 0, 0, 0.16), 0 2px 6px rgba(0, 0, 0, 0.1);
 }
@@ -137,21 +133,34 @@ html {
   --vp-scroll-match-bg: color-mix(in srgb, var(--vp-c-brand-soft) 38%, black);
   /* Selection */
   --vp-c-selection-bg: theme('colors.swarm.800');
-  --fmhy-scrollbar-thumb: color-mix(
-    in srgb,
-    var(--vp-c-text-1) 22%,
-    transparent
-  );
   --fmhy-tooltip-shadow:
     0 8px 24px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 
-html.dark.amoled {
-  --fmhy-scrollbar-thumb: color-mix(
-    in srgb,
-    var(--vp-c-text-1) 18%,
-    transparent
-  );
+@supports (color: color-mix(in srgb, black, transparent)) {
+  :root {
+    --fmhy-scrollbar-thumb: color-mix(
+      in srgb,
+      var(--vp-c-text-1) 24%,
+      transparent
+    );
+  }
+
+  .dark {
+    --fmhy-scrollbar-thumb: color-mix(
+      in srgb,
+      var(--vp-c-text-1) 22%,
+      transparent
+    );
+  }
+
+  html.dark.amoled {
+    --fmhy-scrollbar-thumb: color-mix(
+      in srgb,
+      var(--vp-c-text-1) 18%,
+      transparent
+    );
+  }
 }
 
 html[data-theme='monochrome'] {
