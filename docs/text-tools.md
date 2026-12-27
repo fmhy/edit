@@ -314,7 +314,8 @@
 * [ZippyJot](https://www.zippyjot.com/) - Cloud Saves
 * [TinyList](https://tinylist.app/) - Cloud Saves / [GitHub](https://github.com/baggachipz/tinylist)
 * [TextSlave](https://www.textslave.com/) - Cloud Saves
-* [Self-Destructing Notes](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_notes)
+* [Self-Destructing Notes](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_self-destructing_messages)
+
 
 ***
 

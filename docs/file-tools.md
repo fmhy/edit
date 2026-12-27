@@ -116,8 +116,8 @@
 * [⁠Anything](https://github.com/prash-p/anything) - File Search Engine
 * [⁠Lertaro](https://lertaro.github.io/) - File Search Engine / [GitHub](https://github.com/Lertaro/Lertaro)
 * [WizFile](https://antibody-software.com/wizfile/) - File Search Engine
-* [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) or [dnGrep](https://dngrep.github.io/) - Windows GUI Grep Utilities
-* [fselect](https://github.com/jhspetersson/fselect) - SQL-like Search Engine
+* [AstroGrep](https://sourceforge.net/projects/astrogrep/), [grepWin](https://github.com/stefankueng/grepWin) or [dnGrep](https://dngrep.github.io/) / [GitHub](https://github.com/dnGrep/dnGrep) - Windows GUI Grep Utilities
+* [fselect](https://fselect.rocks/) - SQL-like Search Engine / [GitHub](https://github.com/jhspetersson/fselect)
 * [fd](https://github.com/sharkdp/fd) - User Friendly "find" Alternative
 * [sist2](https://github.com/sist2app/sist2) - Simple Incremental Search Tool
 

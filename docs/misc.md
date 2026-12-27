@@ -421,6 +421,7 @@
 * [⁠METAR-TAF](https://metar-taf.com/) - Airport Weather Tracking Tool
 * [Delay Compensation](https://www.shenouda.nl/airline/) - Flight Delay & Refund Compensation Calculator
 * [⁠ADSB.im](https://adsb.im/) - ADSB Tracking for Single Board Computers
+* [⁠SpottersGuide](https://www.spotterguide.net/) - Plane Spotting Guide / Community Images
 
 ***
 
@@ -1835,7 +1836,6 @@
 * [Middle-Earth Map](https://middle-earth-interactive-map.web.app/) - Tolkien's Middle-Earth Map
 * [QuarterMaester](https://quartermaester.info/) - Game of Thrones Map
 * [⁠Resident Evil Timeline App](https://residenteviltimelineapp.com/) - Resident Evil Franchise Timeline
-* [⁠GomiTier](https://www.gomitier.tech/) - Create Custom Anime Tier Lists w/ AniList or Mal Account
 * [Pushing Pixels](https://www.pushing-pixels.org/fui/) - Imaginary UI from Movies
 * [⁠Celery Man](https://celeryman.fun/) - Tim & Eric Celery Man Desktop / Dance Sim / [GitHub](https://github.com/turtlesoupy/celeryman-os)
 * [⁠The Courage Computer](https://the-courage-computer.vercel.app/) - Courage Style Computer
