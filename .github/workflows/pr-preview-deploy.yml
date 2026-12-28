@@ -107,8 +107,7 @@ jobs:
           accountId: '${{ vars.CLOUDFLARE_ACCOUNT_ID }}'
           command:
             "pages deploy dist --project-name=${{ vars.CF_PAGES_PROJECT ||
-            'fmhy-preview' }} --branch=pr-${{ steps.validate.outputs.pr_number
-            }}"
+            'fmhy' }} --branch=pr-${{ steps.validate.outputs.pr_number }}"
 
       - name: Comment preview URL on PR
         if: steps.validate.outputs.deploy == 'true'
