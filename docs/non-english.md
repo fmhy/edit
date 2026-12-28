@@ -466,7 +466,7 @@
 
 ## ▷ Streaming
 
-* [zagziv](https://zagziv.com/), [2](https://dadfoz.com/) - Movies / TV / Anime
+* [baktov](https://baktov.com/), [2](https://dadfoz.com/) - Movies / TV / Anime
 * [French Stream](https://fs27.lol/), [2](https://fsurl.top/) - Movies / TV / Anime / [Status](https://fstream.info/)
 * [⁠Purstream](https://purstream.bot/) - Movies / TV / Anime / [Status](https://purstream.wiki/)
 * [Aether](https://aether.ist/), [2](https://aether.cx/) - Movies / TV / Anime / Auto-Next / [Extensions](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md) / [Discord](https://discord.gg/MadMF7xb5q)

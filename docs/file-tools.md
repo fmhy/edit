@@ -92,7 +92,7 @@
 * [Yazi](https://yazi-rs.github.io/) / [GitHub](https://github.com/sxyazi/yazi) or [superfile](https://superfile.dev/) / [GitHub](https://github.com/yorukot/superfile) - Terminal File Managers
 * [OneCommander](https://www.onecommander.com/) - File Manager
 * [FreeCommander](https://freecommander.com/) - File Manager
-* [⁠Rustyfiles](https://rustyfiles.com/) - File Manager / [GitHub](https://github.com/gelenmedya/rustyfiles)
+* [rustyfiles](https://rustyfiles.com/) - File Manager / [GitHub](https://github.com/gelenmedya/rustyfiles)
 * [Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir) - File Manager
 * [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - File Manager
 * [⁠Arke](https://github.com/Koimsurai/Arke) - File Manager
@@ -130,7 +130,7 @@
 * [age](https://github.com/FiloSottile/age) or [⁠rage](https://github.com/str4d/rage) - File Encryptor
 * [Picocrypt-NG](https://github.com/Picocrypt-NG/Picocrypt-NG) - File Encryptor
 * [gocryptfs](https://github.com/bailey27/cppcryptfs) - File Encryptor
-* [Kryptor](https://www.kryptor.co.uk/) - File Encryptor
+* [Kryptor](https://www.kryptor.co.uk/) - File Encryptor / [GitHub](https://github.com/samuel-lucas6/Kryptor)
 * [⁠VERNAM](https://vernam.app/) - File Encryptor / Web / [GitHub](https://github.com/LifetimeLabsDev/VERNAM)
 * [⁠AES-256-GCM](https://d9.codeberg.page/aes-256-gcm-file-encryption.html) - AES-256-GCM File Encryptor / Web / [GitHub](https://codeberg.org/d9/aes-256-gcm-file-encryption)
 

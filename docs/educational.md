@@ -677,7 +677,7 @@
 * [⁠Anthropeum](https://anthropeum.com/) - Historical Artifact Guessing Game
 * [Time Portal](https://www.eggnog.ai/entertimeportal), [⁠WenWare](https://wen-ware.com/) or [TimeGuessr](https://timeguessr.com/) - Historical Time-Period GeoGuessr
 * [Forebears](https://forebears.io/) or [Behind the Name](https://www.behindthename.com/) - Name Etymologies
-* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Digital Reconstruction of Berlin Wall
+* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Digital Reconstruction of The Berlin Wall
 
 ***
 

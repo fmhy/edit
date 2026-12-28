@@ -1685,6 +1685,7 @@
 * [A.I. DUET](https://experiments.withgoogle.com/ai/ai-duet/view/) - AI Piano Duet
 * [Pianos.pub](https://pianos.pub/) - Find Public Pianos
 * [Pianoverse](https://pianoverse.net/) or [MultiplayerPiano](https://multiplayerpiano.com/) - Multiplayer Piano
+* [⁠Cremona](https://georgi.github.io/violin) - Browser Violin / [GitHub](https://github.com/georgi/violin)
 * [Viola the Bird](https://artsandculture.google.com/experiment/viola-the-bird/nAEJVwNkp-FnrQ?cp) - Browser Cello
 * [DJ Phonetic](https://djphonetic.brianfoo.com/) - Historical Speech Beatboxing
 * [bongo.cat](https://bongo.cat/) - Become Bongo Cat
