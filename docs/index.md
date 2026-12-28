@@ -120,6 +120,9 @@ features:
 
 <script setup>
 import { onMounted } from 'vue'
+import { useZeroGravity } from './.vitepress/theme/composables/zeroGravity'
+
+useZeroGravity()
 
 onMounted(() => {
   var preferredKawaii
@@ -185,3 +188,27 @@ onMounted(() => {
   }
 })
 </script>
+
+<style>
+.zero-gravity .VPHome {
+  pointer-events: none;
+}
+
+.zero-gravity .VPHome > p {
+  width: fit-content;
+  margin-inline: auto;
+}
+
+.zero-gravity .VPHome .floating {
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+  will-change: transform;
+  transition: none;
+}
+
+.zero-gravity .VPHome .floating:active {
+  cursor: grabbing;
+}
+</style>
