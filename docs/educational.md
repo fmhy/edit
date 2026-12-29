@@ -1884,6 +1884,7 @@
 * [⁠Free Numerade Videos](https://discord.gg/nEYfaceEcU) - Homework Help Videos
 * [Brainly](https://brainly.com/) - Homework Help Bots / Communities / [Limit Bypass](https://greasyfork.org/en/scripts/430355)
 * [StudyStream](https://www.studystream.live/) or [⁠Yeolpumta](https://www.yeolpumta.com/en) - Online Study Groups
+* [wannabeYPT](https://wannabeypt.vercel.app/) - Unofficial Yeolpumta (YPT) Web Client, Study Timers, Groups and Stats
 * [⁠Study Together](https://discord.gg/study) - Study / Productivity Focused Server
 * [⁠Studyn](https://studyn.org/) - Discord Bot w/ Study Tracking, Stats, Anki Integration and more
 * [Space Finder](https://spacefinder.lib.cam.ac.uk/) - UK Study Space Search
