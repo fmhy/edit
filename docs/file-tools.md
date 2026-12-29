@@ -450,7 +450,7 @@
 * [MrOwl](https://www.mrowl.com/) - 10GB / ~$16.67 (1TB Premium Plus)
 * [Koofr](https://koofr.eu/) - 10GB / Forever / ~$10 (1TB Suitcase)
 * [Blomp](https://www.blomp.com/) - 40GB / 1 Month / ~$1 for 10TB+
-* [Backblaze B2](https://www.backblaze.com/cloud-storage/) - 10GB / ~$6
+* [Backblaze B2](https://www.backblaze.com/cloud-storage/) - 10GB / ~$6 Per Month
 * [Cloudflare R2](https://www.cloudflare.com/products/r2/) - 10GB / Forever / ~$15
 * [FileLu](https://filelu.com/) - 1GB / Forever / ~$3.13 for 40TB / **[Expiry Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/filelu-critical.md)**
 * [⁠Tresorit](https://tresorit.com/) - 3GB / Forever / 500 Per File / ~$6.94 (4TB Personal Pro)

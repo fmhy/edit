@@ -498,7 +498,7 @@
 * [⁠Artgram](https://www.artgram.co/) - Online Art Gallery / Fanart / [Discord](https://discord.com/invite/tB227mBqfk)
 * [Artfol](https://www.artfol.app/) - Online Art Gallery / Fanart
 * [Cara](https://cara.app/) - Online Art Gallery / Fanart
-* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart / [Downloader](https://getdeviantart.com/)
+* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart / [Improved Search](https://p4.gs/dasearch/) / [Downloader](https://getdeviantart.com/)
 * [InkBlot](https://inkblot.art/) - Online Art Gallery / Fanart / Requires Sign-Up
 * [⁠Zerochan](https://www.zerochan.net/?p=1) - Japanese Fanart / Some NSFW / [Discord](https://discord.gg/HkGgX6Qs3N)
 * [⁠PidgiWiki](https://www.pidgi.net/) - Video Game PNGs / [Discord](https://discord.gg/Eg9QahqpXf)

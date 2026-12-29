@@ -378,32 +378,33 @@
 
 ## ▷ URL Shorteners
 
-* ⭐ **[spoo.me](https://spoo.me/)** - `spoo.me/ZbvUhz` / [Discord](https://spoo.me/discord) / [GitHub](https://github.com/spoo-me/spoo)
-* [is.gd](https://www.is.gd/) - `is.gd/9dkISG`
-* [SmartLnks](https://smartlnks.com/) - `smartlnks.com/pti`
-* [TinyURL](https://tinyurl.com/) - `tinyurl.com/twgf2ks` / [Reveal URL](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/tinyurl-note.md)
-* [refer.is](https://refer.is/) - `refer.is/gpdvk7zf`
-* [X.gd](https://x.gd/) - `x.gd/rcg0Z`
-* [nolog.link](https://nolog.link/) - `nolog.link/s/rITQhH`
-* [By.com.vn](https://by.com.vn/) - `byvn.net/XXty`
-* [ujeb link](https://ujeb.link/) - `ujeb.link/sqkwpd`
-* [Bly.to](https://blyto.com/) - `bly.to/3e04d1`
-* [Kurzlinks](https://kurzlinks.de/) - `kurzlinks.de/fgt6`
-* [s.id](https://home.s.id/) - `s.id/EQBsg` / [Discord](https://discord.com/invite/ghsG4M5Vmd)
-* [Linkify](https://creator.linkify.cz/) - `linkify.cz/1a0O`
-* [tny.lv](https://tny.lv/) - `tny.lv/QYg05` / [GitHub](https://github.com/YOURLS/YOURLS)
-* [⁠h1.nu](https://h1.nu/) - `h1.nu/1isSI`
-* [u.to](https://u.to/) - `u.to/jc85Ig`
-* [Walee](https://wal.ee/) - `wal.ee/zk0oh`
-* [momou](https://ige.li/) - `ige.li/gq3ig`
-* [n9.cl](https://n9.cl/) - `n9.cl/6gjfj`
-* [⁠ha.mr](https://ha.mr/) - `ha.mr/#~[I0c'H6Sgv0HA]B-b` / [GitHub](https://github.com/p2r3/ha.mr)
-* [ej.uz](https://ej.uz/), [2](https://sald.us/) - `ej.uz/t8ar`
-* [Goo.su](https://goo.su/) - `goo.su/7pNRjy7` / [Chrome Extension](https://chromewebstore.google.com/detail/free-link-shortener-goosu/clcoifeibkncgnegebeehkodandleohn)
-* [AI6](https://ai6.net/) - `ai6.net/ApPCO4z`
+* ⭐ **[spoo.me](https://spoo.me/)** / [Discord](https://spoo.me/discord) / [GitHub](https://github.com/spoo-me/spoo)
+* [is.gd](https://www.is.gd/)
+* [SmartLnks](https://smartlnks.com/)
+* [TinyURL](https://tinyurl.com/) / [Reveal URL](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/tinyurl-note.md)
+* [refer.is](https://refer.is/)
+* [X.gd](https://x.gd/)
+* [nolog.link](https://nolog.link/)
+* [By.com.vn](https://by.com.vn/)
+* [ujeb link](https://ujeb.link/)
+* [Bly.to](https://blyto.com/)
+* [Kurzlinks](https://kurzlinks.de/)
+* [s.id](https://home.s.id/) / [Discord](https://discord.com/invite/ghsG4M5Vmd)
+* [Linkify](https://creator.linkify.cz/)
+* [tny.lv](https://tny.lv/) / [GitHub](https://github.com/YOURLS/YOURLS)
+* [⁠h1.nu](https://h1.nu/)
+* [u.to](https://u.to/)
+* [⁠ShortUrl](https://urls.eu.cc/)
+* [Walee](https://wal.ee/)
+* [momou](https://ige.li/)
+* [n9.cl](https://n9.cl/)
+* [⁠ha.mr](https://ha.mr/) / [GitHub](https://github.com/p2r3/ha.mr)
+* [ej.uz](https://ej.uz/), [2](https://sald.us/)
+* [Goo.su](https://goo.su/) / [Chrome Extension](https://chromewebstore.google.com/detail/free-link-shortener-goosu/clcoifeibkncgnegebeehkodandleohn)
+* [AI6](https://ai6.net/)
 * [Kutt](https://kutt.to/) - Account Required / [GitHub](https://github.com/thedevs-network/kutt)
-* [Anon.to](https://anon.to/) - Anonymous URLs `anon.to/7SWqpG` / [GitHub](https://github.com/bhutanio/anon.to)
-* [Thinfi](https://thinfi.com/) - Password Protected Short Links / `thinfi.com/q8aw`
+* [Anon.to](https://anon.to/) - Anonymous URLs / [GitHub](https://github.com/bhutanio/anon.to)
+* [Thinfi](https://thinfi.com/) - Password Protected Short Links /
 * [Wikimedia Shortener](https://meta.wikimedia.org/wiki/Special:UrlShortener) - Shorten Wikimedia Domain Links
 * [Suri](https://github.com/surishortlink/suri), [Dub.co](https://github.com/dubinc/dub) or [Shlink](https://github.com/shlinkio/shlink) - Self-Hosted Link Shorteners
 

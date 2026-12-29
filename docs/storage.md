@@ -286,7 +286,7 @@
 
 ## SMS Verification Sites
 
-[* ⭐ **[⁠eSIM Plus](https://esimplus.me/temporary-numbers)**
+* ⭐ **[⁠eSIM Plus](https://esimplus.me/temporary-numbers)**
 * ⭐ **[gettempnumber](https://gettempnumber.com/)**
 * ⭐ **[us-phone-number](https://us-phone-number.com/)** or [mianfeijiema](https://mianfeijiema.com/)
 * ⭐ **[sms24](https://www.sms24.me/)**
