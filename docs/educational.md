@@ -1833,6 +1833,7 @@
 * ⭐ **[PirateHive](https://phantomcodex9.github.io/piratehive/)** - Guides / Study Material
 * ⭐ **[ExamSide](https://questions.examside.com/)** - PYQ Solutions
 * [JEE Hub](https://jeehub.vercel.app/) - JEE / NEET PYQs
+* [SyeJEE](https://syejee.vercel.app/) - JEE Main PYQ Analysis / Chapter Weightage
 * [JEE Books](https://t.me/+iHmGydsEO343ODk1) - JEE Books Archives
 * [Genetry](https://genetry.carrd.co/) or [Lec.Branch](https://t.me/addlist/pgaJblpaVWIwYjFl) - JEE Lectures
 * [⁠Past Year Questions](https://www.afterboards.in/past-year-question) - IPMAT & CUET Past Papers / Practice Questions
