@@ -361,7 +361,7 @@
 
 # ► Windows ISOs
 
-* ⭐ **[Windows Install / Debloat Guide](https://wispydocs.pages.dev/windows/)**
+* ⭐ **[Windows Install / Debloat Guide](https://wispy.pages.dev/windows/)**
 * ⭐ **[Genuine Installation Media](https://massgrave.dev/genuine-installation-media)** - Windows ISOs / [Clean Install Guide](https://massgrave.dev/clean_install_windows) / [Discord](https://discord.gg/4mFR9y9Snw)
 * [files.rg-adguard](https://files.rg-adguard.net/) or [MVS dump](https://awuctl.github.io/mvs/) - Verify ISO Legitimacy
 * [OS.click](https://os.click/en) - Windows ISOs
