@@ -436,6 +436,7 @@
 * [WG Tunnel](https://wgtunnel.com/) - WireGuard & AmneziaWG Client / [Android](https://github.com/wgtunnel/android) / [Desktop](https://github.com/wgtunnel/desktop) / [Telegram](https://t.me/wgtunnel) / [GitHub](https://github.com/wgtunnel)
 * [VPN Hotspot](https://github.com/Mygod/VPNHotspot) - Share VPN Connection over Hotspot / Rooted Android
 * [Gluetun](https://github.com/qdm12/gluetun) - VPN using Docker
+* [VLESS-REALITY 17-Client Matrix](https://github.com/breeznode/vless-reality-client-matrix) - Open-source (MIT) compatibility table, deep-link URI scheme reference, and minimal config guide for 17 VLESS-REALITY clients
 
 ***
 
