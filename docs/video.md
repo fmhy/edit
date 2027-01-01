@@ -151,12 +151,12 @@
 
 ***
 
-* ⭐ **[1Waves](http://1waves.gd/)**, [1Flow](http://1flow.st) or [1Tube](https://www.1tube.org/) - 8 Sources / Popup + Redirect Free / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md)
 * ⭐ **[AniCine](https://anicine.live/)** - 11 Sources / Popup + Redirect Free / [Discord](https://discord.com/invite/SVQvWm5T4r)
 * ⭐ **[AuroraScreen](https://www.aurorascreen.mov/)**, [2](https://www.aurorascreen.org/) - 4 Sources / [Discord](https://discord.com/invite/kPUWwAQCzk)
 * ⭐ **[Primeshows](https://www.primeshows.org/)**, [NetShows](https://netshows.xyz/), [YouShows](https://youshows.org/) - 9 Sources / Ad-Toggle / [Discord](https://discord.com/invite/nmtywkrZjd)
 * ⭐ **[ZetMoon](https://zetmoon.live/)** - 39 Sources / Popup + Redirect Free
 * ⭐ **[Fireflix](https://fireflix4.pages.dev/)** - 7 Sources
+* ⭐ **[1Waves](http://1waves.gd/)**, [1Flow](http://1flow.st) or [1Tube](https://www.1tube.org/) - 8 Sources / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md)
 * ⭐ **[histream](https://histream.dpdns.org/)** - 48 Sources / Pop up + Redirect Free
 * [Vidbox](https://vidbox.wtf/) - 46 Sources / Popup + Redirect Free
 * [CandleStream](https://candlestream.xyz/#home) - 21 Sources / Popup + Redirect Free
@@ -551,7 +551,7 @@
 * ⭐ **[PPV.ST](https://ppv.st/)**, [2](https://ppv.tj), [3](https://ppv.rw/), [4](https://ppv.ms/), [5](https://ppv.bi/), [6](https://ppvs.pk/), [7](https://ppv.ug/) - Live Events / [Mirrors](https://mirrors.st/) / [Discord](https://ppv.st/discord)
 * ⭐ **[SportsBite](https://sportsbite.org/)**, [2](https://sportsbite.org/) / [Telegram](https://t.me/+Zo7CoigxqRczMjRk) / [Discord](https://discord.gg/Qg7uRXWAhU)
 * ⭐ **[AuraSports](https://aurasports.live/)**, [2](https://aurasports.xyz/), [3](https://aurasports.biz/) / [Discord](https://discord.gg/NPuBAJZy7Y)
-* ⭐ **[[⁠offside.](https://offside.st/)** / [Mirrors](https://beacons.ai/offsidemirror) / [Discord](https://discord.com/invite/pyw4vQNDXC)
+* ⭐ **[⁠offside.](https://offside.st/)** / [Mirrors](https://beacons.ai/offsidemirror) / [Discord](https://discord.com/invite/pyw4vQNDXC)
 * ⭐ **[sports4u](https://sports4u.st/)**
 * ⭐ **[DaddyLive](https://thedaddy.li/)** / [Status](https://daddylive.pk/) / [Telegram](https://t.me/+8uBUT1-0B741NTll)
 * [StreamSports99](https://streamsports99.is) / [Mirrors](https://streamsports99.website/) / [Bypass Blocks](https://streamsports99.is/vpns) / [Discord](https://discord.gg/sUwU528aRn)

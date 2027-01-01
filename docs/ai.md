@@ -47,7 +47,6 @@
 * [⁠Lumo](https://lumo.proton.me/) - GLM 5.3 Flash (20 Daily) / Apertus 1.5 70B / Sign-Up / [Reasoning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/better-reasoning.md)
 * [⁠ISH](https://ish.chat/) - DeepSeek V4 Flash 0731 / GLM 5.3 Flash / 50K Tokens Daily / [Subreddit](https://www.reddit.com/r/Ishchat/) / [Discord](https://discord.gg/cwDTVKyKJz)
 * [Arena](https://arena.ai/text/direct) / [Web Seach](https://arena.ai/search/direct) - Multiple Models / Agent / Sign-Up / [Limits](https://help.arena.ai/articles/5476762589-credit-sytem) / [X](https://x.com/arena) / [Discord](https://discord.com/invite/lmarena)
-* [Chatwave](https://chat.thewave.cv/) - GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / [Discord](https://discord.gg/eC69xNTDSV)
 * [Perplexity](https://www.perplexity.ai/) - Multiple Models / [Enhancements](https://www.cplx.app/) / [Discord](https://discord.com/invite/perplexity-ai)
 * [⁠Ecosia AI](https://www.ecosia.org/ai-chat) - Mistral Small 4 / Mistral Small 3.2 / Unlimited
 * [AI Assistant](https://aiassistantbot.pages.dev/) - GLM 4.7 / gpt-oss-120b / No Sign-Up

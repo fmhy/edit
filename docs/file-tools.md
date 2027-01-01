@@ -95,7 +95,7 @@
 * [rustyfiles](https://rustyfiles.com/) - File Manager / [GitHub](https://github.com/gelenmedya/rustyfiles)
 * [Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir) - File Manager
 * [Explorer Tab Utility](https://github.com/w4po/ExplorerTabUtility) - File Manager
-* [⁠Arke](https://github.com/Koimsurai/Arke) - File Manager
+* [⁠Arke](https://arke.page/) - File Manager / [GitHub](https://github.com/Koimsurai/Arke)
 * [Files](https://files.community/) - Customizable File Manager / Use Classic Installer / [Discord](https://discord.gg/files) / [GitHub](https://github.com/files-community/Files)
 * [Explorer++](https://explorerplusplus.com/) - Lightweight Windows File Manager / [GitHub](https://github.com/derceg/explorerplusplus)
 * [Far Manager](https://www.farmanager.com/) - File / Archive Manager / [GitHub](https://github.com/FarGroup/FarManager)
@@ -413,7 +413,7 @@
 * [pasted.sh](https://pasted.sh/) - 1GB / Forever / [GitHub](https://github.com/amnexya/pasted)
 * [DropMB](https://dropmb.com/) - 512MB / 5 Years
 * [⁠2share](https://2share.su/) - 500MB / Forever
-* [⁠Lufi](https://upload.disroot.org/), [2](https://upload.adminforge.de/) - 2GB / 90 Days
+* [⁠Lufi](https://upload.adminforge.de/) - 2GB / 90 Days
 * [FileGo](https://filego.app/) - 2GB / 30 Days
 * [FilesPayouts](https://filespayouts.com/) - 10GB / Forever / Requires Sign-Up
 * [Clicknupload](https://clicknupload.click) - 10GB / 8 Days / Requires Sign-Up

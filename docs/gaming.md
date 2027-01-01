@@ -383,7 +383,7 @@
 * ⭐ **[hShop](https://hshop.erista.me/)** - ROMs / 3DS / [Discord](https://discord.gg/dYKm279)
 * ⭐ **[WiiUDownloader](https://github.com/Xpl0itU/WiiUDownloader)**, [WiiUSBHelper](https://github.com/FailedShack/USBHelperInstaller/releases) or [JNUSTool](https://gbatemp.net/threads/jnustool-nusgrabber-and-cdecrypt-combined.413179/) - ROMs / Wii U
 * ⭐ **[NesFiles](https://www.nesfiles.com/)** or [FC Gallery](https://fcpic.nesbbs.com/index_en.html) - ROMs / NES / Famicom
-* ⭐ **[Tensearch](https://tensear.ch/)** - ROMs / Switch / [Discord](https://discord.gg/9xKzzdabKC) / [GitHub](https://github.com/huulme/tensearch-web)
+* ⭐ **[tensearch](https://tensear.ch/)** - ROMs / Switch / [Discord](https://discord.gg/9xKzzdabKC) / [GitHub](https://github.com/huulme/tensearch-web)
 * ⭐ **[Sakura Shop](https://sakurashop.st/)** - ROMs / Switch
 * [Homebrew Hub](https://hh.gbdev.io/) - Homebrew ROMs / NES / Game Boy
 * [64DD.org](https://64dd.org/) - ROMs / 64DD

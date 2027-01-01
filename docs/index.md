@@ -7,8 +7,8 @@ hero:
   name: freemediaheckyeah
   tagline: The largest collection of free stuff on the internet!
   announcement:
-    title: December Updates ❄️
-    link: /posts/dec-2026
+    title: January Updates 🎇
+    link: /posts/jan-2027
   image:
     src: test.png
     alt: FMHY Icon

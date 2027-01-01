@@ -56,7 +56,6 @@
 * [wipe.photos](https://wipe.photos/) or [HAMA](https://www.hama.app/) - Object Removers / Web
 * [⁠BG0](https://bg0.dev/) - Background Remover / Web / [GitHub](https://github.com/opencoredev/bg0)
 * [Pixelcut](https://www.pixelcut.ai/background-remover) - Background Remover / Web
-* [⁠BRIA RMBG 3.0](https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0) - Background Remover / Web
 * [Adobe Express Background Remover](https://www.adobe.com/express/feature/image/remove-background) - Background Remover / Web
 * [Cutout](https://scadavide55.github.io/cutout/) - Background Remover / Web / [GitHub](https://github.com/scadavide55/cutout)
 * [⁠BrainDeadBackgroundRemover](https://github.com/BizaNator/BrainDeadBackgroundRemover) - Background Remover / Windows
@@ -838,7 +837,6 @@
 * [ThumbSnap](https://thumbsnap.com/) - 48MB / Forever
 * [⁠AnonPic](https://anonpic.net/) - 32MB / Forever
 * [⁠ImageUpload](https://imageupload.app/) - 32MB / Forever
-* [Kepkuldes](https://kepkuldes.com/) - 40MB / Forever
 * [Lutim](https://lutim.ggc-project.de/) - Forever
 * [⁠Img Fish](https://img.fish/) - 95MB / Forever
 * [imgbox](https://imgbox.com/) - 10MB / Forever
@@ -847,6 +845,7 @@
 * [imagebam](https://www.imagebam.com/) - 20MB / Forever
 * [imagevenue](https://www.imagevenue.com/) - 20MB / Forever
 * [FastPic](https://fastpic.org/) - 25MB / Forever
+* [Kepkuldes](https://kepkuldes.com/) - 40MB / 1 Week
 * [PicoShare](https://codefloe.com/mtlynch/picoshare) - Self-Hosted
 
 ***
