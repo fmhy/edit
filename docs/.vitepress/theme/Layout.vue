@@ -164,8 +164,7 @@ const correctInitialHashScroll = async () => {
   if (!window.location.hash) return
 
   const navigation = performance.getEntriesByType('navigation')[0] as
-    | PerformanceNavigationTiming
-    | undefined
+    PerformanceNavigationTiming | undefined
   if (navigation?.type === 'back_forward') return
 
   const previousScrollRestoration = history.scrollRestoration

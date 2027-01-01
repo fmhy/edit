@@ -14,31 +14,63 @@ jobs:
   changes:
     name: Changed files
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
     outputs:
       code: ${{ steps.decide.outputs.code }}
     steps:
-      - uses: actions/checkout@v6
-        with: { fetch-depth: 0 }
       - id: decide
         name: Does this PR touch code?
-        run: |
-          base="${{ github.event.pull_request.base.sha }}"
-          ref="${{ github.event.pull_request.base.ref }}"; ref="${ref:-main}"
-          git cat-file -e "${base}^{commit}" 2>/dev/null ||
-            { git fetch --no-tags origin "$ref"; base="origin/${ref}"; }
-          files=$(git diff --name-only "${base}...HEAD")
-          echo "Changed against ${base}:"; echo "$files"
-          # markdown/assets never count, so a deleted page stays false
-          code=false
-          while IFS= read -r f; do
-            case "${f:-x}" in
-              *.md|*.png|*.jpg|*.jpeg|*.gif|*.svg|*.webp|*.ico|*.woff*) ;;
-              docs/.vitepress/*|api/*|scripts/*|tests/*|.github/workflows/*|\
-              package.json|pnpm-lock.yaml|wrangler.toml|nitro.config.ts) code=true ;;
-              *.ts|*.js|*.mjs|*.vue|*.scss|*.css) code=true ;;
-            esac
-          done <<< "$files"
-          echo "code=$code" >> "$GITHUB_OUTPUT"; echo "decision: code=$code"
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            if (!pr) {
+              core.info('No pull_request payload (e.g. workflow_dispatch); running checks.');
+              core.setOutput('code', 'true');
+              return;
+            }
+
+            const files = await github.paginate(github.rest.pulls.listFiles, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: pr.number,
+              per_page: 100,
+            });
+
+            const names = files.flatMap((file) =>
+              file.previous_filename
+                ? [file.filename, file.previous_filename]
+                : [file.filename]
+            );
+            core.info(`Changed files (${names.length}):\n${names.join('\n')}`);
+
+            // markdown/assets never count, so a deleted page stays false
+            const isAssetOrMd = (f) =>
+              /\.(md|png|jpg|jpeg|gif|svg|webp|ico|woff[^/]*)$/.test(f);
+            const codeFiles = new Set([
+              'package.json',
+              'pnpm-lock.yaml',
+              'wrangler.toml',
+              'nitro.config.ts',
+            ]);
+            const isCodeFile = (f) => {
+              if (isAssetOrMd(f)) return false;
+              return (
+                f.startsWith('docs/.vitepress/') ||
+                f.startsWith('api/') ||
+                f.startsWith('scripts/') ||
+                f.startsWith('tests/') ||
+                f.startsWith('.github/workflows/') ||
+                codeFiles.has(f) ||
+                /\.(ts|js|mjs|vue|scss|css)$/.test(f)
+              );
+            };
+
+            const code = names.some(isCodeFile);
+            core.setOutput('code', String(code));
+            core.info(`decision: code=${code}`);
   checks:
     name: Checks
     needs: changes
@@ -60,14 +92,9 @@ jobs:
             for (const k of ["format:check", "lint", "test", "docs:build"])
               if (s[k]) console.log(k.replace(/[^a-z]/g, "") + "=true")' \
             >> "$GITHUB_OUTPUT"
-      # scoped to touched files: repo-wide format:check already fails on two
-      # existing upstream files, so this catches new drift without going red
       - name: Format
         if: steps.have.outputs.formatcheck == 'true'
-        run: |
-          base="${{ github.event.pull_request.base.sha }}"; base="${base:-origin/main}"
-          git diff --name-only -z --diff-filter=ACMR "${base}...HEAD" |
-            xargs -0 -r pnpm exec prettier --check --ignore-unknown
+        run: pnpm format:check
       - name: Lint # eslint breaks in theme, config and api sources
         if: steps.have.outputs.lint == 'true'
         run: pnpm lint
