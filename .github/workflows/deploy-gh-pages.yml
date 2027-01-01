@@ -33,6 +33,8 @@ jobs:
       - name: Install dependencies
         run: pnpm install
       - name: Build with VitePress
+        env:
+          VITEPRESS_BASE: /edit
         run: |
           pnpm docs:build
           touch docs/.vitepress/dist/.nojekyll

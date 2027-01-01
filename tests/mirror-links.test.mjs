@@ -11,8 +11,8 @@ import {
   resolveConfig
 } from 'vitepress'
 
-const baseUrl = process.env.GITHUB_ACTIONS ? '/edit' : '/'
-const base = process.env.GITHUB_ACTIONS ? '/edit' : ''
+const baseUrl = process.env.VITEPRESS_BASE || '/'
+const base = baseUrl.replace(/\/$/, '')
 
 async function createRenderer() {
   // Fast path: load only the markdown plugins instead of resolving the full
