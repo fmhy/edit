@@ -208,7 +208,6 @@
 * [WebGL Water](https://madebyevan.com/webgl-water/) - Water Simulation
 * [LAMMPS](https://www.lammps.org/) - Molecular Dynamics (MD) Code
 * [Avogadro](https://two.avogadro.cc/index.html), [2](https://sourceforge.net/projects/avogadro/) or [MolView](https://molview.org/) - Molecular Viewers / Editors
-* [⁠Nuclear Reactor Simulator](https://dalton-nrs.manchester.ac.uk/) - ⁠Nuclear Reactor Simulator
 
 ***
 
@@ -616,6 +615,7 @@
 * [⁠OscarLiang.com](https://oscarliang.com/) - FPV Drone Tutorials / Reviews / [X](https://x.com/OscarLiang1)
 * [RCPlanes Online](https://rcplanes.online/) - RC Plane Aerodynamics / Guides
 * [⁠My Balsa & Glass Workshop](https://balsaandglass.com/Balsa_Builds.html) - RC Model Builds
+* [DJI Goggles Mods](https://oscarliang.com/dji-goggles-mods/) - ⁠Every Analog Mod for DJI Goggles
 * [OpenDroneMap](https://www.opendronemap.org/) / [GitHub](https://github.com/OpenDroneMap/) or [WebODM](https://webodm.org/) - Drone Mapping Software
 * [Open Drone Logbook](https://opendronelog.com/) - FOSS Drone Log / [X](https://x.com/ArpanDesign) / [Discord](https://discord.gg/YKgKTmSm7B) / [GitHub](https://github.com/arpanghosh8453/drone-logbook)
 * [Stolen Drone](https://stolendrone.info/) - Stolen Drone Info
@@ -677,7 +677,7 @@
 * [⁠Anthropeum](https://anthropeum.com/) - Historical Artifact Guessing Game
 * [Time Portal](https://www.eggnog.ai/entertimeportal), [⁠WenWare](https://wen-ware.com/) or [TimeGuessr](https://timeguessr.com/) - Historical Time-Period GeoGuessr
 * [Forebears](https://forebears.io/) or [Behind the Name](https://www.behindthename.com/) - Name Etymologies
-* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Digital Reconstruction of Berlin Wall
+* [⁠The Berlin Wall Reconstructed](https://mackgrenfell.com/berlin-wall) - Digital Reconstruction of The Berlin Wall
 
 ***
 
@@ -1392,7 +1392,6 @@
 * ⭐ **[SpreadTheSign](https://spreadthesign.com/)**, [⁠Sématos](https://www.sematos.eu/en/), [⁠Dictio](https://www.dictio.info/), [Sign Dictionary](https://signacademy.org/) or [SL Dictionary](https://www.sldictionary.org/) - Multi-Language Dictionaries
 * ⭐ **[ASL Dictionary](https://www.signasl.org/)**, [Anysign](https://www.anysign.app/en/dictionary), [WhatsThatSign](https://www.whatsthatsign.com/), [StrongASL](https://www.strongasl.com/), [LifePrint](https://lifeprint.com/), [ASLDict](https://www.masterstech-home.com/ASLDict.html), [ASLCore](https://aslcore.org/), [Sign Language 101](https://www.signlanguage101.com/asl/dictionary) or [HandSpeak](https://www.handspeak.com/) - American Sign Language Dictionaries
 * ⭐ **[BSL Dictionary](https://www.signbsl.com/)**, [SignDeaf](https://www.signdeaf.com/), [BSL Signbank](https://bslsignbank.ucl.ac.uk/), [MobileSign](http://www.mobilesign.org/) or [Signd](https://signd.co.uk/) - British Sign Language Dictionaries
-* [SignWiki](http://signwiki.org/) - Sign Language Wiki Index / Multi Language
 * [Text to Sign](https://wecapable.com/tools/text-to-sign-language-converter/) - Convert Text to Fingerspelling in ASL or BSL
 * [Rochester ASL / LSF](https://projects.lib.rochester.edu/lsf-asl-app/) - ASL / LSF / Click Dictionary
 * [SignLex](https://signlex.framer.website/) - Interactive Sign Dictionary / Learning
@@ -1414,7 +1413,6 @@
 * [⁠Iltyem-iltyem](https://www.iltyemiltyem.com/) - Australian Indigenous Sign Language Learning
 * [Learn NZSL](https://learn.nzsl.nz/) - NZSL Learning Site
 * [⁠Fundacion CNSE](https://fundacioncnse-dilse.org/) - Spanish Sign Language Dictionary
-* [⁠Signbank Libras](https://signbank.libras.ufsc.br/) - Brazilian Sign Language Dictionary
 * [Diccionario de LESCO](https://diccionario.handsonlesco.com/) or [⁠Diccionario LESCO](https://lesco.cenarec.go.cr/index.php/diccionariolesco) - Costa Rican Sign Language Dictionaries
 * [⁠Danfish Gold](https://isl.danfishgold.com/#en) - Israeli Sign Language Dictionary
 * [⁠RealSASL](https://www.realsasl.com/) - South African Sign Language Dictionary
@@ -1691,7 +1689,7 @@
 ## ▷ UI / UX
 
 * [design.tips](https://www.designer.tips/) or [Utopia](https://utopia.fyi/) - Design Tips
-* [HackDesign](https://hackdesign.org/) or [Sky Design](https://github.com/josephgoksu/sky-design) - UI / Webdesign Courses
+* [HackDesign](https://hackdesign.org/) - UI / Webdesign Courses
 * [Can't Unsee](https://cantunsee.space/) - UI Design Test
 * [UXTools](https://uxtools.co/) or [UXMovement](https://uxmovement.com/) - Learn UX Design
 * [SitePoint](https://www.sitepoint.com/) - UX Design Courses & Books
@@ -1751,7 +1749,6 @@
 * [⁠20 Games Challenge](https://20_games_challenge.gitlab.io/) - Beginner Game Dev Challenges
 * [CodeWisp](https://codewisp.ai/) - Interactive Beginner Game Dev Learning
 * [⁠GameDev](https://gamedev.net/) - Game Dev Learning / Community / [Discord](https://discord.gg/tgEGVNy)
-* [Amit’s Game Programming](http://www-cs-students.stanford.edu/~amitp/gameprog.html) - Game Programming Guide
 * [GameProgramBooks](https://rentry.co/FMHYB64#gameprogrambooks) - Game Programming Books
 * [PICO-8](https://mboffin.itch.io/pico8-educational-toolset) - Basic Game Dev Concepts / [Web Version](https://www.pico-8-edu.com/)
 * [From Zero To Hero](https://therealpenaz91.itch.io/2dgd-f0th) - 2D Game Dev Book
@@ -1882,7 +1879,6 @@
 * [⁠StudyKit](https://studytoolkit.vercel.app/) - Online Study Tools
 * [⁠Schoolhouse](https://schoolhouse.world/) - Free Online Tutoring
 * [MammothMemory](https://mammothmemory.net/index.html) - Visual Memory-Based Solutions
-* [Cheatography](https://cheatography.com/) - Educational Cheat Sheets
 * [GradesFixer](https://www.gradesfixer.com/) - Essay Samples
 * [LearnedEasy](https://learnedeasy.com/) - Create Summaries / Quizzes from Books
 * [⁠LearnHarness](https://learnharness.ai/) - AI Learning Agent / [GitHub](https://github.com/amosblomqvist/learnharness)

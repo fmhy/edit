@@ -6,7 +6,7 @@ Sites generally contain ads, some of which can be harmful, often leading to unwa
 
 However, it can be hard to tell them apart, which is why we strongly recommend the use of an **[adblocker](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy/)**. For browsers, we recommend **[uBlock Origin (uBO)](https://github.com/gorhill/uBlock)**. Keep in mind we highly recommend using the full version of uBO rather than the lite version. Check the Browsers section below for our recommended ones. You can also use a **[Redirect Skipper](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools/#wiki_.25B7_redirect_bypass)** to skip annoying countdowns.
 
-For mobile, we recommend **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android/#wiki_.25B7_android_adblocking)**, which is also compatible with [iOS](https://adguard.com/en/adguard-ios/overview.html), and you can block ads in Android apps like YouTube and Reddit with **[Morphe](https://morphe.software/)**, which you can also [get precompiled](https://wispydocs.pages.dev/morphe-obtainium/). Note that uBO works on mobile browsers like Firefox too.
+For mobile, we recommend **[AdGuard Premium](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/android/#wiki_.25B7_android_adblocking)**, which is also compatible with [iOS](https://adguard.com/en/adguard-ios/overview.html), and you can block ads in Android apps like YouTube and Reddit with **[Morphe](https://morphe.software/)**, which you can also [get precompiled](https://wispy.pages.dev/morphe-obtainium/). Note that uBO works on mobile browsers like Firefox too.
 
 !!!note Using several adblockers, like uBO, AdGuard or DNS-level adblockers, at the same time can [mess things up](https://x.com/gorhill/status/1033706103782170625). This only happens with general-purpose adblockers, so it's perfectly okay to use uBO alongside something like SponsorBlock.
 
@@ -72,7 +72,7 @@ If you see a string of text that looks like this `aHR0cHM6Ly9mbWh5Lm5ldC8`, you 
 
 * **Streaming: [SpotX](https://github.com/SpotX-Official/SpotX) / [Monochrome](https://monochrome.st/)**
 * **Downloading: [lucida](https://lucida.to/) / [Nicotine+](https://nicotine-plus.org/)**
-* **Android: [Morphe](https://wispydocs.pages.dev/morphe-obtainium/) (YTM Patch) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**
+* **Android: [Morphe](https://wispy.pages.dev/morphe-obtainium/) (YTM Patch) / [⁠ArchiveTune](https://archivetune.miuka.moe/) / [Mornye](https://mornye.com/)**
 * **iOS: [⁠8SPINE](https://apps.apple.com/app/8spine-the-music-app/id6755934415) / [Modules](https://8spine-modules.pages.dev/) / [EeveeSpotifyReincarnated](https://t.me/eeveespotify_hazel)**
 * **Tracking: [RateYourMusic](https://rateyourmusic.com/) / [Last.fm](https://www.last.fm/)**
 * **Discovery: [RYM Charts](https://rateyourmusic.com/charts/) / [AnyDecentMusic](https://www.anydecentmusic.com/) / [NTS Radio](https://www.nts.live/)**
@@ -119,7 +119,7 @@ For email privacy, we recommend **[Proton](https://proton.me/mail)** and for sea
 
 > How can I download / activate Windows for free?
 
-* **[Windows Install / Debloat Guide](https://wispydocs.pages.dev/windows/)**
+* **[Windows Install / Debloat Guide](https://wispy.pages.dev/windows/)**
 
 Download an ISO from Massgrave's **[Genuine Installation Media](https://massgrave.dev/genuine-installation-media)** page, and follow the **[Clean Install Windows Guide](https://massgrave.dev/clean_install_windows)** to install it. After install, activate it with **[Microsoft Activation Scripts](https://rentry.co/FMHYB64#mas)**. If you'd like to use Windows 10 past its End-Of-Life date, follow **[Windows 10 After EOL](https://massgrave.dev/windows10_eol)**.
 
@@ -133,13 +133,13 @@ Note you can turn on file extensions for all files by opening File Explorer, cli
 
 > Do I need a VPN to torrent?
 
-Downloading files through torrenting can cause issues with your ISP, so using a **[VPN](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_vpn)** is a must in most countries. You should also **[bind your VPN](https://wispydocs.pages.dev/torrenting/)** to your torrent client. This ensures that if your VPN connection drops, your torrent client stops all traffic, preventing your real IP address from being exposed. You can also use **[Remote Torrenting Services](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent#wiki_.25B7_remote_torrenting)** to avoid the need for a VPN altogether.
+Downloading files through torrenting can cause issues with your ISP, so using a **[VPN](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/adblock-vpn-privacy#wiki_.25BA_vpn)** is a must in most countries. You should also **[bind your VPN](https://wispy.pages.dev/torrent-client/)** to your torrent client. This ensures that if your VPN connection drops, your torrent client stops all traffic, preventing your real IP address from being exposed. You can also use **[Remote Torrenting Services](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent#wiki_.25B7_remote_torrenting)** to avoid the need for a VPN altogether.
 
 ***
 
 > What is Port Forwarding? Do I need it?
 
-[Port forwarding](https://wispydocs.pages.dev/torrenting/#port-forwarding) (having an open port) is recommended for users torrenting without a VPN, or those with a VPN that supports port forwarding. While it's not strictly needed, it benefits the swarm, can sometimes boost download speeds, and improves connectivity for torrents with fewer seeds.
+[Port forwarding](https://wispy.pages.dev/torrent-client/#port-forwarding) (having an open port) is recommended for users torrenting without a VPN, or those with a VPN that supports port forwarding. While it's not strictly needed, it benefits the swarm, can sometimes boost download speeds, and improves connectivity for torrents with fewer seeds.
 
 ***
 

@@ -73,7 +73,7 @@
 * [Chocolatey](https://chocolatey.org/) - Package Manager / [GUI](https://github.com/chocolatey/ChocolateyGUI) / [GitHub](https://github.com/chocolatey/choco)
 * [Topgrade](https://github.com/topgrade-rs/topgrade) - CLI Package Updater
 * [sfsu](https://github.com/winpax/sfsu/) or [hok](https://github.com/chawyehsu/hok) - Fast Scoop Utilities
-* [Zero Install](https://0install.net/) - Decentralized Cross-Platform Package Manager
+* [Zero Install](https://0install.net/) - Decentralized Cross-Platform Package Manager / [GitHub](https://github.com/0install/0install)
 * [portableapps](https://portableapps.com/download) - Package Manager for Portable Apps
 * [Baulk](https://github.com/baulk/baulk) - Minimalist Package Manager
 * [NirLauncher](https://launcher.nirsoft.net/) - Portable Package Manager for NirSoft Utilities
@@ -361,7 +361,7 @@
 
 # ► Windows ISOs
 
-* ⭐ **[Windows Install / Debloat Guide](https://wispydocs.pages.dev/windows/)**
+* ⭐ **[Windows Install / Debloat Guide](https://wispy.pages.dev/windows/)**
 * ⭐ **[Genuine Installation Media](https://massgrave.dev/genuine-installation-media)** - Windows ISOs / [Clean Install Guide](https://massgrave.dev/clean_install_windows) / [Discord](https://discord.gg/4mFR9y9Snw)
 * [files.rg-adguard](https://files.rg-adguard.net/) or [MVS dump](https://awuctl.github.io/mvs/) - Verify ISO Legitimacy
 * [OS.click](https://os.click/en) - Windows ISOs
