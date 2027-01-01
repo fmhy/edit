@@ -220,6 +220,7 @@
 * [Fortnite.gg](https://fortnite.gg/) - Fortnite Map, Guides, Skins, etc.
 * [Hitmaps](https://www.hitmaps.com/) - Hitman Maps / [Discord](https://discord.gg/RssFsajjjX)
 * [Hallownest](https://www.hallownest.net/) or [Interactive HN Map](https://scripterswar.com/hollowknight/map) - Hollow Knight Maps
+* [TrovePin](https://trovepin.com/) - Interactive GTA 6 Map / [GitHub](https://github.com/luomoBM/gta6-leonida-open-data)
 
 ***
 
