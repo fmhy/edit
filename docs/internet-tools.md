@@ -133,7 +133,7 @@
 ## ▷ Video / Voice Chat
 
 * ⭐ **[Mumble](https://www.mumble.info/)** - Voice Chat / Windows, macOS / [GitHub](https://github.com/mumble-voip/mumble)
-* [⁠Proton Meet](https://proton.me/meet) - Video Chat / All Platforms
+* [⁠Proton Meet](https://proton.me/meet) - Video Chat / All Platforms / [GitHub](https://github.com/ProtonMeet)
 * [TeaSpeak](https://teaspeak.de/gb/) - Voice Chat / Windows, Linux, Web
 * [TeamSpeak](https://www.teamspeak.com/) - Voice Chat / Windows, macOS, Linux / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/teamspeak-critical.md)
 * [Guildbit](https://guildbit.com/) - Voice Chat Servers / Web

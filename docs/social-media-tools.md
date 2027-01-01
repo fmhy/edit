@@ -312,6 +312,7 @@
 * [MassYoutubeUnsubscriber](https://github.com/DomHeadroom/MassYoutubeUnsubscriber) - Bulk Remove YouTube Subscriptions
 * [YouTube Spammer Purge](https://github.com/ThioJoe/YT-Spammer-Purge) - Delete All YouTube Spam Comments / [Domain List](https://github.com/ThioJoe/YT-Spam-Lists)
 * [⁠AiSList](https://aisloplist.com/) - Hide YouTube AI Generated Content Creators / [GitHub](https://github.com/Override92/AiSList)
+* [YT Interruptions Fix](https://addons.mozilla.org/en-US/firefox/addon/youtube-interruptions-fix/) - Bypass YouTubes Interruptions / Delay
 * [YT Data Tools](https://ytdt.digitalmethods.net/) - ⁠YouTube Data Tools
 * [Playboard](https://playboard.co) - YouTube Channel Stats
 * [vidIQ](https://vidiq.com/extension/) - YouTube Viewership Data / [Discord](https://discord.com/invite/vidiq)
