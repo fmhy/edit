@@ -173,7 +173,10 @@ export const nav: DefaultTheme.NavItem[] = [
     text: '🛠️ Tools',
     items: [
       { text: '🔎 FMHY Search', link: '/posts/search' },
-      { text: '📱 FMHY Android', link: 'https://github.com/omeg4-dev/fmhy-android' },
+      {
+        text: '📱 FMHY Android',
+        link: 'https://github.com/omeg4-dev/fmhy-android'
+      },
       { text: '🚀 Startpage', link: '/startpage' },
       { text: '🇸 SearXNG', link: 'https://searx.fmhy.net/' },
       { text: '🛡️ SafeGuard', link: 'https://github.com/fmhy/FMHY-SafeGuard' },
@@ -192,7 +195,10 @@ export const nav: DefaultTheme.NavItem[] = [
       { text: '💬 Feedback', link: '/feedback' },
       { text: '💾 Backups', link: '/other/backups' },
       { text: '📖 Piracy Glossary', link: 'https://fluffle.cc/piracyglossary' },
-      { text: '🕊️ SFW FMHY', link: 'https://fmhy.vencat.dev/other/backups#sfw-instances' },
+      {
+        text: '🕊️ SFW FMHY',
+        link: 'https://fmhy.vencat.dev/other/backups#sfw-instances'
+      },
       {
         text: '🏷️ FMHY Badge',
         link: 'https://jmcrafter26.github.io/badges/cozy/?search=fmhy'
