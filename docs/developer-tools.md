@@ -801,7 +801,6 @@
 * [The Website Specification](https://specification.website/) / [GitHub](https://github.com/jdevalk/specification.website) - Website Design Checklist
 * [Dagu](https://github.com/dagu-org/dagu) - WebUI Job Manager
 * [xh](https://github.com/ducaale/xh) - HTTP Clients / Transfer Data with URLs / [IP Lookup](https://ifconfig.me/) / [Recipes](https://catonmat.net/cookbooks/curl)
-* [http-server](https://github.com/http-party/http-server) - No Config HTTP Server
 * [Plow](https://github.com/six-ddc/plow) - HTTP Benchmarking
 * [Transform](https://transform.tools/) - Polyglot Web Converter
 * [Media Chrome](https://www.media-chrome.org/) - Media Player Elements / [GitHub](https://github.com/muxinc/media-chrome)
@@ -814,10 +813,10 @@
 * [The SSO Wall of Shame](https://sso.tax/) - Vendors without Built-in SSO
 * [⁠TestLocally](https://testlocal.ly/) - Global Website Screenshot / Localization 
 * [Can I Email?](https://www.caniemail.com/) - Email Functionality Check
-* [Typebot](https://typebot.com/) - Embedded Chat App
+* [Typebot](https://typebot.com/) - Embedded Chat App / [GitHub](https://github.com/baptisteArno/typebot.io)
 * [uMap](https://umap-project.org/) - Custom Embeddable Maps for Websites / [GitHub](https://github.com/umap-project/umap/)
 * [Google Map Themes](https://snazzymaps.com/) - Google Map Themes for Web Developers
-* [frp](https://github.com/fatedier/frp), [GoDoxy](https://github.com/yusing/godoxy) or [YARP](https://github.com/dotnet/yarp) - Reverse Proxies
+* [frp](https://github.com/fatedier/frp) or [GoDoxy](https://github.com/yusing/godoxy) - Reverse Proxies
 * [wsrv.nl](https://wsrv.nl/) - Image Caching / Delivery / [GitHub](https://github.com/weserv/images)
 * [WhatPWACanDo](https://whatpwacando.today/) - PWA Examples
 * [PWABuilder](https://www.pwabuilder.com/) - Turn Site into Progressive Web App / [Discord](https://discord.com/invite/hXGv6HvtrK)
@@ -836,7 +835,7 @@
 
 * 🌐 **[Jamstack Generators](https://jamstack.org/generators/)** - Static Site Generator Index
 * ⭐ **[Eleventy](https://11ty.dev/)** - Static Site Generator / [Discord](https://discord.gg/GBkBy9u) / [GitHub](https://github.com/11ty/eleventy)
-* ⭐ **[Hugo](https://gohugo.io/)** - Static Site Generator
+* ⭐ **[Hugo](https://gohugo.io/)** - Static Site Generator / [GitHub](https://github.com/gohugoio/hugo)
 * ⭐ **[Webstudio](https://webstudio.is/)** - Website Builder
 * ⭐ **[VitePress](https://vitepress.dev/)** - Static Site Generator
 * ⭐ **[Astro](https://astro.build/)** - Static Site Generator / [X](https://x.com/astrodotbuild) / [Discord](https://discord.com/invite/grF4GTXXYm) / [GitHub](https://github.com/withastro/astro)
@@ -1197,7 +1196,7 @@
 * [⁠DNS.is](https://dns.is/) - DNS Resolution Check
 * [⁠DNS Coffee](https://dns.coffee/) - DNS Search History Tool
 * [MXToolBox](https://mxtoolbox.com/) - MX Record Lookup Tool
-* [DNSDumpster](https://dnsdumpster.com/), [DNS Watch](https://dnswatch.info), [DNSHistory](https://dnshistory.org/) or [WhatsMyDNS](https://whatsmydns.net/) - DNS Lookup / Security
+* [DNSDumpster](https://dnsdumpster.com/), [DNS Watch](https://dnswatch.info) or [WhatsMyDNS](https://whatsmydns.net/) - DNS Lookup / Security
 * [Web Check](https://web-check.xyz/) / [GitHub](https://github.com/Lissy93/web-check) or [NSLookup](https://www.nslookup.io/) - DNS Information Tools
 
 ***
@@ -1248,7 +1247,7 @@
 * 🌐 **[Awesome Malware Analysis](https://github.com/rshipp/awesome-malware-analysis)** - Malware Analysis Resources
 * ⭐ **[IDA Pro](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent/)** (search) - Software Disassembler / Decompiler / [Plugins](https://plugins.hex-rays.com/)
 * ⭐ **[GHIDRA](https://github.com/NationalSecurityAgency/ghidra)** - Reverse Engineering Framework / [Plugins](https://github.com/AllsafeCyberSecurity/awesome-ghidra)
-* ⭐ **[Binary Ninja](https://binary.ninja/free/)** - Decompiler / Disassembler / Debugger / [Plugins](https://github.com/vector35/community-plugins)
+* ⭐ **[Binary Ninja](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/torrent#wiki_.25BA_torrent_sites)** (search) - Decompiler / Disassembler / Debugger / [Plugins](https://github.com/vector35/community-plugins)
 * ⭐ **[Frida](https://frida.re/)** - Dynamic Instrumentation Toolkit / [GitHub](https://github.com/frida/frida)
 * ⭐ **[x64dbg](https://x64dbg.com/)** - Debugger for Reverse Engineering / [Plugins](https://github.com/x64dbg/x64dbg/wiki/Plugins)
 * [⁠Reverse Engineering](https://discord.gg/reverse-engineering-391398885819547652) (discord) - Reverse Engineering Community

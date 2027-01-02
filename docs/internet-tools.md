@@ -272,7 +272,6 @@
 * [Yandex](https://yandex.com/)
 * [Vuhuv](https://vuhuv.com/)
 * [Yahoo](https://www.yahoo.com/)
-* [AOL](https://search.aol.com/)
 * [eTools.ch](https://www.etools.ch/)
 
 ***
