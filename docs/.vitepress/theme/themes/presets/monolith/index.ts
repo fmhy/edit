@@ -1,8 +1,13 @@
-import type { Theme } from '../types'
+import type { Theme } from '../../types'
+import heroLogoUwuUrl from './hero-logo-uwu.svg'
+import heroLogoUrl from './hero-logo.svg'
 
 export const monolithTheme: Theme = {
   displayName: 'Monolith',
-  preview: '',
+  branding: {
+    heroImage: heroLogoUrl,
+    heroUwuImage: heroLogoUwuUrl
+  },
   fonts: {
     body: "'JetBrains Mono', monospace"
   },
@@ -153,3 +158,5 @@ export const monolithTheme: Theme = {
     }
   }
 }
+
+export default monolithTheme

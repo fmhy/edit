@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <filter id="monolith-glow-primary" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+    <filter id="monolith-glow-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="40" />
+    </filter>
+
+    <linearGradient id="monolith-neon-green" x1="12%" y1="88%" x2="88%" y2="12%">
+      <stop offset="0%" stop-color="#65A30D" />
+      <stop offset="50%" stop-color="#84CC16" />
+      <stop offset="100%" stop-color="#A3E635" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer soft neon-lime ambient halo -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="#84CC16"
+    opacity="0.52"
+    filter="url(#monolith-glow-soft)"
+    transform="translate(-6, 6)"
+  />
+
+  <!-- Primary directional neon-lime glow shifted left-down -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="url(#monolith-neon-green)"
+    opacity="0.92"
+    filter="url(#monolith-glow-primary)"
+    transform="translate(-14, 10)"
+  />
+
+  <!-- Crisp neon-lime edge highlight shifted up-right -->
+  <polygon
+    points="146,98 146,414 420,256"
+    fill="#BEF264"
+    opacity="0.72"
+    filter="url(#monolith-glow-primary)"
+    transform="translate(6, -10)"
+  />
+
+  <!-- Main white play triangle -->
+  <polygon points="146,98 146,414 420,256" fill="#FFFFFF" />
+</svg>
